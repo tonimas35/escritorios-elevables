@@ -39,6 +39,24 @@ type Producto = {
 
 export type Estado = "debajo" | "dentro" | "encima" | "sin_precio" | "sin_franja";
 
+/** Lo que usamos de una oferta de la respuesta (offersV2.listings[]). */
+type Listing = {
+  price?: { money?: { amount?: number | string }; amount?: number | string; displayAmount?: string };
+  availability?: { type?: string; message?: string };
+  merchantInfo?: { name?: string };
+  isBuyBoxWinner?: boolean;
+};
+type Item = { asin?: string; ASIN?: string; offersV2?: { listings?: Listing[] } };
+type Fila = {
+  asin: string;
+  nombre: string;
+  franja: string | null;
+  franja_verificada: string | null;
+  estado: Estado | "no_encontrado";
+  stock: string;
+  vendedor: string | null;
+};
+
 /** Dónde cae un precio respecto a la franja guardada. */
 export function compararConFranja(precio: number | null, min: number | null, max: number | null): Estado {
   if (min === null || max === null) return "sin_franja";
@@ -49,7 +67,7 @@ export function compararConFranja(precio: number | null, min: number | null, max
 }
 
 /** El precio de la oferta, venga en `price.money.amount` o en `price.amount`. */
-export function precioDe(listing: any): number | null {
+export function precioDe(listing: Listing | undefined): number | null {
   const p = listing?.price;
   const v = p?.money?.amount ?? p?.amount ?? p?.displayAmount;
   // «1.234,50 €» → 1234.5; «199.99» → 199.99
@@ -88,7 +106,7 @@ async function main() {
   const activos = Object.entries(catalogo).filter(([, p]) => p.estado === "activo");
 
   const acceso = await token(id, secreto, version);
-  const filas: any[] = [];
+  const filas: Fila[] = [];
   let noElegible = "";
   for (let i = 0; i < activos.length; i += 10) {
     const lote = activos.slice(i, i + 10);
@@ -117,11 +135,11 @@ async function main() {
       throw new Error(`getItems: HTTP ${r.status} ${texto.slice(0, 300)}`);
     }
     const datos = JSON.parse(texto);
-    const items: any[] = datos?.itemsResult?.items ?? datos?.ItemsResult?.Items ?? [];
+    const items: Item[] = datos?.itemsResult?.items ?? datos?.ItemsResult?.Items ?? [];
     if (i === 0 && items[0]) console.log("Campos de la respuesta:", Object.keys(items[0]).join(", "));
     for (const [asin, p] of lote) {
       const item = items.find((x) => (x.asin ?? x.ASIN) === asin);
-      const listings: any[] = item?.offersV2?.listings ?? [];
+      const listings: Listing[] = item?.offersV2?.listings ?? [];
       const l = listings.find((x) => x.isBuyBoxWinner) ?? listings[0];
       const precio = precioDe(l);
       filas.push({
@@ -145,7 +163,7 @@ async function main() {
 
   writeFileSync(`${salida}/precios.json`, JSON.stringify({ fecha: hoy, acceso: true, modelos: filas }, null, 2));
   const fuera = filas.filter((f) => f.estado !== "dentro");
-  const linea = (f: any) => `| ${f.nombre} | ${f.franja ?? "—"} | ${f.estado} | ${f.stock} | ${f.vendedor ?? "—"} |`;
+  const linea = (f: Fila) => `| ${f.nombre} | ${f.franja ?? "—"} | ${f.estado} | ${f.stock} | ${f.vendedor ?? "—"} |`;
   resumen(
     [
       `## Precios ${hoy}`,
