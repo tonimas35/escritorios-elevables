@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { affiliateLink, trackClick } from "@/lib/affiliate";
 
 interface AffiliateButtonProps {
@@ -13,6 +14,8 @@ export function AffiliateButton({
   text = "Ver precio actual en Amazon",
   size = "md",
 }: AffiliateButtonProps) {
+  // El ID de seguimiento depende del tipo de página (lib/affiliate.ts).
+  const ruta = usePathname();
   // El precio real solo es fiable en Amazon: el CTA invita a comprobarlo alli.
   const displayText = text;
 
@@ -25,7 +28,7 @@ export function AffiliateButton({
 
   return (
     <a
-      href={affiliateLink(asin)}
+      href={affiliateLink(asin, ruta)}
       onClick={() => trackClick(asin)}
       target="_blank"
       rel="nofollow sponsored noopener"

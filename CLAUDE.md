@@ -51,6 +51,12 @@ enlace, ni `rel="nofollow sponsored noopener"`, ni `target="_blank"`, ni el
 evento `trackClick`. Si algo del rediseño parece exigir cambiarlo, es que está
 mal planteado: pregunta antes.
 
+Desde el 1/12/2026, con el visto bueno de Toni, hay tres ID de seguimiento
+según el tipo de página (`tagParaRuta()` en `lib/affiliate.ts`): las fichas
+usan `escritoriosel-21`, la página de Black Friday `elevableofertas-21` y el
+resto `elevablecomp-21`. Sirven para saber en Afiliados qué tipo de página
+vende. Tocar esa lista o crear otro ID también necesita su visto bueno.
+
 ## Datos de producto
 
 **Nunca inventar datos de producto.** La fuente es `data/productos.json`. Si
