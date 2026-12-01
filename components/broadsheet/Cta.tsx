@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { affiliateLink, trackClick } from "@/lib/affiliate";
 
 /**
@@ -20,9 +21,11 @@ export function Cta({
   ancho?: boolean;
   mini?: boolean;
 }) {
+  // El ID de seguimiento depende del tipo de página (lib/affiliate.ts).
+  const ruta = usePathname();
   return (
     <a
-      href={affiliateLink(asin)}
+      href={affiliateLink(asin, ruta)}
       onClick={() => trackClick(asin)}
       target="_blank"
       rel="nofollow sponsored noopener"
