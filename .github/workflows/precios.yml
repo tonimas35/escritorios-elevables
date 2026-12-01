@@ -1,0 +1,48 @@
+# Cada mañana comprueba con la Creators API de Amazon si los modelos activos
+# siguen dentro de su franja y si hay stock (scripts/precios-amazon.ts), y lo
+# deja en la rama «analitica» (datos/precios.json), sin precios exactos.
+# Si Amazon quita el acceso (menos de 10 ventas en 30 días), termina sin error.
+name: Precios
+
+on:
+  schedule:
+    - cron: "47 6 * * *" # 07:47 en Madrid en invierno, 08:47 en verano
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rama-analitica
+  cancel-in-progress: false
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/precios-amazon.ts
+        env:
+          CREATORS_API_CREDENTIAL_ID: ${{ secrets.CREATORS_API_CREDENTIAL_ID }}
+          CREATORS_API_CREDENTIAL_SECRET: ${{ secrets.CREATORS_API_CREDENTIAL_SECRET }}
+          CREATORS_API_VERSION: ${{ secrets.CREATORS_API_VERSION }}
+      - name: Guardar en la rama analitica
+        run: |
+          [ -f salida/precios/precios.json ] || exit 0
+          cp salida/precios/precios.json "$RUNNER_TEMP/precios.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for intento in 1 2 3; do
+            git fetch --depth=1 origin analitica
+            git checkout -q -B analitica FETCH_HEAD
+            mkdir -p datos
+            cp "$RUNNER_TEMP/precios.json" datos/precios.json
+            git add datos/precios.json
+            git commit -qm "Precios del $(date -u +%F)" || exit 0
+            git push -q origin analitica && exit 0
+            sleep 5
+          done
+          exit 1

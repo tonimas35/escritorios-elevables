@@ -73,6 +73,13 @@ GitHub los ejecuta también en cada push.
 
 ### Cada mes (~1 h, el día 15): franjas de precio y stock
 
+**Desde el 1/12/2026**, el workflow «Precios» (`scripts/precios-amazon.ts`)
+hace los pasos 2 y 3 cada mañana con la Creators API de Amazon y deja en la
+rama `analitica` (`datos/precios.json`) si cada modelo está por debajo,
+dentro o por encima de su franja, si hay stock y quién lo vende, sin precios
+exactos. Mientras tenga acceso, basta con leer ese fichero; Amazon lo corta
+si hay menos de 10 ventas en 30 días, y entonces se vuelve a mirar a mano.
+
 1. `npm run validar`: lista las franjas con más de 45 días.
 2. Abre cada ASIN activo en Amazon.es. ¿Tiene stock? Si lleva más de 30 días
    sin él, es motivo de salida (METODO.md §4). Mira también quién lo vende y
