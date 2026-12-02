@@ -7,8 +7,9 @@ const NAV_ITEMS = [
   { label: "Comparador", href: "/comparador" },
   { label: "Calculadora", href: "/calculadora-altura" },
   { label: "Qué comprar", href: "/que-escritorio-elevable-comprar" },
-  { label: "Black Friday", href: "/black-friday-escritorio-elevable" },
 ];
+// «Black Friday» estuvo en el menú del 21/10 al 2/12/2026. La página sigue
+// publicada y enlazada desde las guías; vuelve al menú en noviembre.
 
 /**
  * Cabecera del tema «Ficha técnica»: una sola fila, la marca a la izquierda
