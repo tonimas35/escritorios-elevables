@@ -1,5 +1,7 @@
 name: Sonda API
-on: workflow_dispatch
+on:
+  push:
+    branches: [sonda/creators-api]
 jobs:
   sonda:
     runs-on: ubuntu-latest
