@@ -1,5 +1,150 @@
 {
-  "fecha": "2026-12-01",
-  "acceso": false,
-  "motivo": "AssociateNotEligible"
+  "fecha": "2026-12-03",
+  "acceso": true,
+  "modelos": [
+    {
+      "asin": "B0FSQ8W2C1",
+      "nombre": "VASAGLE Escritorio Elevable Eléctrico 100x60cm",
+      "franja": "70-90",
+      "franja_verificada": "2026-12-02",
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "Amazon"
+    },
+    {
+      "asin": "B0D9MGDDHD",
+      "nombre": "ErGear Escritorio Elevable Eléctrico 120x60cm",
+      "franja": "90-120",
+      "franja_verificada": "2026-12-02",
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "BSQ Technology EU"
+    },
+    {
+      "asin": "B0CKVPFSTD",
+      "nombre": "Devoko Escritorio Elevable Eléctrico 120x60cm",
+      "franja": "100-130",
+      "franja_verificada": "2026-12-02",
+      "estado": "sin_precio",
+      "stock": "OUT_OF_STOCK",
+      "vendedor": null
+    },
+    {
+      "asin": "B0DZCV1MVF",
+      "nombre": "FEZIBO Escritorio Elevable Eléctrico 120x60cm",
+      "franja": "100-160",
+      "franja_verificada": "2026-12-02",
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "YNV Supplies"
+    },
+    {
+      "asin": "B0CV4V22XL",
+      "nombre": "SONGMICS Escritorio Elevable Eléctrico 160x70cm",
+      "franja": "120-160",
+      "franja_verificada": "2026-12-02",
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "Amazon"
+    },
+    {
+      "asin": "B0CDLBJ1VW",
+      "nombre": "SANODESK Escritorio Elevable Eléctrico 140x60cm",
+      "franja": "140-180",
+      "franja_verificada": "2026-12-02",
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "SANODESK"
+    },
+    {
+      "asin": "B0G4MLM62V",
+      "nombre": "FLEXISPOT EG1 Marco de Escritorio Elevable Eléctrico",
+      "franja": "100-140",
+      "franja_verificada": "2026-12-02",
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "FLEXISPOT GmbH"
+    },
+    {
+      "asin": "B09TQR3MMM",
+      "nombre": "MAIDeSITe S2 Pro Escritorio Elevable 140x70 Doble Motor con Tablero",
+      "franja": "370-490",
+      "franja_verificada": "2026-12-02",
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "Maidesite Office"
+    },
+    {
+      "asin": "B0CQNV8WBS",
+      "nombre": "ErGear Marco de Escritorio Elevable Eléctrico con 2 Motores",
+      "franja": "140-180",
+      "franja_verificada": "2026-12-02",
+      "estado": "no_encontrado",
+      "stock": "sin oferta",
+      "vendedor": null
+    },
+    {
+      "asin": "B08DXZ6JJ5",
+      "nombre": "MAIDeSITe T1 Marco de Escritorio Elevable Eléctrico de Motor Único",
+      "franja": "150-210",
+      "franja_verificada": "2026-12-02",
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "Maidesite Office"
+    },
+    {
+      "asin": "B083T9Z4SG",
+      "nombre": "MAIDeSITe T2 Pro Marco de Escritorio Elevable Eléctrico con Motor Dual",
+      "franja": "250-340",
+      "franja_verificada": "2026-12-02",
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "Maidesite Office"
+    },
+    {
+      "asin": "B087JF3B5S",
+      "nombre": "MAIDeSITe T2 Pro Plus Marco de Escritorio Elevable Eléctrico Doble Motor 3 Secciones",
+      "franja": "290-390",
+      "franja_verificada": "2026-12-02",
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "Maidesite Office"
+    },
+    {
+      "asin": "B0727PTRVL",
+      "nombre": "FLEXISPOT E1 Pro, marco de escritorio elevable eléctrico de 2 motores",
+      "franja": "170-230",
+      "franja_verificada": "2026-12-02",
+      "estado": "dentro",
+      "stock": "AVAILABLE_DATE",
+      "vendedor": "FLEXISPOT GmbH"
+    },
+    {
+      "asin": "B0D9B2ST4N",
+      "nombre": "FLEXISPOT escritorio elevable eléctrico 140x70 de doble motor",
+      "franja": "210-280",
+      "franja_verificada": "2026-12-02",
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "FLEXISPOT GmbH"
+    },
+    {
+      "asin": "B0GQKLHPZZ",
+      "nombre": "WOLTU escritorio elevable eléctrico 80x48",
+      "franja": "80-100",
+      "franja_verificada": "2026-12-02",
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "WOLTU GmbH"
+    },
+    {
+      "asin": "B0FQBQFZR5",
+      "nombre": "ErGear escritorio elevable eléctrico 160x80",
+      "franja": "120-160",
+      "franja_verificada": "2026-12-02",
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "BSQ Technology EU"
+    }
+  ]
 }
