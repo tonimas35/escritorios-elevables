@@ -166,6 +166,48 @@ Apuntada para la revisión de los 60 días (24–30/11), con estos límites:
 - Consultas genéricas ("escritorio elevable"): no se persiguen de frente; llegan
   con la autoridad (B5).
 
+### Auditoría SEO del 3/12, de cara a Navidad y 2027
+
+**Datos:** Search Console a 1/12, GA4 a 2/12, Afiliados a 2/12 y Semrush
+(base `es`, 3/12, 360 unidades de API).
+
+- **Tendencia:** las impresiones semanales pasan de 315 a 698, 951 y 1.094,
+  y los clics de 6 a 16, 18 y 31 (semanas 45 a 48). Las 29 URLs están
+  indexadas. Tras el Cyber Monday baja a unos 2 clics al día desde Google y
+  3 a Amazon: es estacional.
+- **Ingresos:** noviembre cerró en 73,97 € (27 productos pedidos). Del 1 al
+  2/12, ningún pedido. Riesgo: si diciembre baja de 10 ventas en 30 días,
+  Amazon corta la Creators API (la web vuelve sola a las franjas).
+- **Fuentes, 28 días:** Google 82 sesiones y 54 clics a Amazon, ChatGPT 54 y
+  34, directo 66 y 24, y Gemini 9. Desde el 3/12, GA4 solo cuenta a quien
+  acepta cookies.
+- **Técnico:** robots y sitemap bien, canonical en cada página, sin errores
+  de indexación. Faltaba el consentimiento de cookies: se arregló el 3/12.
+
+**Hecho el 3/12:** precio de hoy, fotos, oferta y ranking de la Creators API;
+aviso de cookies; títulos de ficha «opiniones y precio hoy» (CTR casi nulo
+en fichas de la posición 7 a 10: SANODESK 140 con 239 impresiones y ningún
+clic); el año de los títulos sale de `REVISION` y pasará a 2027 con la
+primera revisión de enero; Devoko y EG1 movidos al ASIN que vende Amazon.
+
+**Volumen en Semrush (3/12, ES):** «escritorio elevable», 8.100 (KD 25);
+«flexispot», 9.900; «escritorio elevable ikea», 1.300 (KD 39, no salimos);
+«flexispot e7», 720; «mesa elevable eléctrica», 590; «mejor escritorio
+elevable», 210; «escritorio elevable amazon», 170; «escritorio de pie», 140;
+«escritorio elevable manual» y «cinta de andar escritorio», 110;
+«escritorio elevable en l», 90; los de medida (140x70 y 160x80), 70.
+
+| Idea | Decisión | Motivo |
+|---|---|---|
+| Medir el efecto de los títulos nuevos en el CTR de las fichas | **Hacer** (revisión del 15/12) | Si en dos semanas no sube el CTR de las fichas en el top 10, se prueba otra fórmula |
+| FLEXISPOT E7 en el catálogo | **Más adelante** (barrido de enero) | 720 búsquedas al mes y no lo tenemos; entra por METODO.md como cualquier otro |
+| Escritorio elevable manual, en L y cinta de andar | **Más adelante** | 90–110 búsquedas cada una; contenido en pausa |
+| Escritorio elevable de IKEA | **Más adelante** | 1.300 búsquedas y KD 39, pero hoy no salimos en ninguna consulta con «ikea»: la página existe y falta autoridad |
+| «Mesa elevable» (9.900) | **Descartar** | El top 10 son mesas de centro elevables (Leroy Merlin, Norykhome), no escritorios |
+| Páginas de «oferta» o «rebajas» de escritorio elevable | **Descartar** | Semrush no les da volumen; la de Black Friday ya cubre esa intención |
+| «Regalo teletrabajo» para Navidad | **Descartar** | 30 búsquedas al mes |
+| Genéricas («escritorio elevable», posición 26; «mejor escritorio elevable», 19) | **Más adelante** | Es cuestión de autoridad, no de contenido; Toni no quiere correos, así que la vía es que nos citen las IAs y que alguien enlace los datos propios |
+
 ### Estado del 24/11 y pausa de contenido
 
 **Contenido en pausa desde el 24/11, hasta nuevo aviso de Toni:** no se
