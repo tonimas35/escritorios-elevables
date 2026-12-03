@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { getProductBySlug, getAllProducts } from "@/lib/products";
-import { FECHA, FECHA_EN_FRASE } from "@/lib/fecha";
+import { FECHA, FECHA_EN_FRASE, ANIO } from "@/lib/fecha";
 import { coma, nota } from "@/lib/format";
 import { AffiliateButton } from "@/components/AffiliateButton";
 import { AvisoAfiliadoPagina, AvisoAfiliadoTabla } from "@/components/AvisoAfiliado";
@@ -15,7 +15,7 @@ import { PosicionNota } from "@/components/broadsheet/PosicionNota";
 import { franja, NOMBRE_FRANJA, posicionEnFranja } from "@/lib/nota";
 
 export const metadata: Metadata = {
-  title: "Fezibo escritorio elevable opiniones y review 2026 — ¿Merece la pena?",
+  title: `Fezibo escritorio elevable opiniones y review ${ANIO} — ¿Merece la pena?`,
   description:
     "Review honesta del Fezibo 120x60, un escritorio elevable eléctrico de gama de entrada. Analizamos si merece la pena, para quién es y para quién no.",
   alternates: { canonical: "/fezibo-opiniones" },
@@ -329,7 +329,7 @@ export default function FeziboReviewPage() {
             <Link href="/escritorio-elevable-barato" className="underline" style={{ color: 'var(--verde-estructura)' }}>Escritorios elevables baratos</Link> — Toda la gama de entrada, comparada.
           </p>
           <p>
-            <Link href="/mejor-escritorio-elevable" className="underline" style={{ color: 'var(--verde-estructura)' }}>Los mejores escritorios elevables de 2026</Link> — Si puedes estirar el presupuesto, aquí están todos.
+            <Link href="/mejor-escritorio-elevable" className="underline" style={{ color: 'var(--verde-estructura)' }}>Los mejores escritorios elevables de {ANIO}</Link> — Si puedes estirar el presupuesto, aquí están todos.
           </p>
           <p>
             <Link href="/comparador" className="underline" style={{ color: 'var(--verde-estructura)' }}>Comparador interactivo</Link> — Filtra por precio, altura y motor para encontrar tu escritorio.

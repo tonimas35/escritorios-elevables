@@ -34,6 +34,7 @@ import { PosicionNota, RotuloFranja } from "@/components/broadsheet/PosicionNota
 import { CtaFijo } from "@/components/broadsheet/CtaFijo";
 import { Cuadros, PASTEL } from "@/components/broadsheet/Cuadros";
 import { rutaFicha } from "@/lib/rutas";
+import { ANIO } from "@/lib/fecha";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -127,7 +128,7 @@ export default function Home() {
     "@graph": [
       {
         "@type": "ItemList",
-        name: "Los mejores escritorios elevables de 2026, franja a franja",
+        name: `Los mejores escritorios elevables de ${ANIO}, franja a franja`,
         // Franjas distintas no se ordenan entre si (METODO.md §5).
         itemListOrder: "https://schema.org/ItemListUnordered",
         numberOfItems: primeros.length,
@@ -196,7 +197,7 @@ export default function Home() {
             comparan, así que el veredicto es el primero de cada franja
             (METODO.md §5, "Cómo se publica la nota"). */}
         <h1 className="bs-h1" style={{ marginTop: 14, maxWidth: "30ch" }}>
-          Los mejores escritorios elevables de 2026,{" "}
+          Los mejores escritorios elevables de {ANIO},{" "}
           <span className="bs-fluor">franja a franja</span>
         </h1>
 

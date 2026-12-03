@@ -5,7 +5,7 @@ import { getAvailableProducts } from "@/lib/products";
 import { rutaFicha } from "@/lib/rutas";
 import { nota } from "@/lib/format";
 import { NOMBRE_FRANJA, posicionEnFranja, type Franja } from "@/lib/nota";
-import { FECHA_EN_FRASE } from "@/lib/fecha";
+import { FECHA_EN_FRASE, ANIO } from "@/lib/fecha";
 import { franjaPrecio, notaFranjas } from "@/lib/ficha";
 import { productSchema } from "@/lib/schema";
 import type { Product } from "@/lib/types";
@@ -334,7 +334,7 @@ export default function BlackFridayPage() {
           </h3>
           <ul className="flex flex-col" style={{ gap: 10, marginTop: 14, fontSize: 16 }}>
             <li>
-              <Link href="/mejor-escritorio-elevable">Los mejores escritorios elevables de 2026</Link>: todo el catálogo, modelo a modelo.
+              <Link href="/mejor-escritorio-elevable">Los mejores escritorios elevables de {ANIO}</Link>: todo el catálogo, modelo a modelo.
             </li>
             <li>
               <Link href="/escritorio-elevable-barato">Escritorios elevables baratos</Link>: los de las franjas más bajas.

@@ -30,6 +30,14 @@ export function fechaCorta(iso: string): string {
  */
 export const REVISION = "2026-12-02";
 
+/**
+ * Año de los títulos («mejores escritorios elevables de 2026»). Sale de
+ * REVISION, no del reloj: cambia a 2027 cuando se revise el contenido en
+ * enero (la revisión mensual del 15 sube REVISION si cambian precios), no
+ * sola el 1 de enero sin que nadie haya mirado nada.
+ */
+export const ANIO = REVISION.slice(0, 4);
+
 /** "octubre de 2026", para cuando va dentro de una frase. */
 export const FECHA_EN_FRASE = `${MESES[Number(REVISION.slice(5, 7)) - 1]} de ${REVISION.slice(0, 4)}`;
 

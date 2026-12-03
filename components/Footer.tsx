@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getAvailableProducts } from "@/lib/products";
 import { firmaMetodologia } from "@/lib/metodologia";
+import { ANIO } from "@/lib/fecha";
 
 export function Footer() {
   // Solo los disponibles: un modelo retirado sigue en el JSON (METODO.md §6)
@@ -38,7 +39,7 @@ export function Footer() {
             <h3 className="section-label mb-4" style={{ color: 'rgba(255,255,255,0.4)' }}>Contenido</h3>
             <ul className="space-y-2.5">
               {[
-                { label: "Mejores escritorios 2026", href: "/mejor-escritorio-elevable" },
+                { label: `Mejores escritorios ${ANIO}`, href: "/mejor-escritorio-elevable" },
                 { label: "Escritorios baratos", href: "/escritorio-elevable-barato" },
                 { label: "Bases elevables", href: "/bases-elevables" },
                 { label: "Flexispot EG1", href: "/flexispot-eg1-opiniones" },
