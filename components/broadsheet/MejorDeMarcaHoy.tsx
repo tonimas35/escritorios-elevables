@@ -1,11 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import { nota } from "@/lib/format";
-import { carga, franjaPrecio, garantiaFrase, motorCorto } from "@/lib/ficha";
+import { carga, garantiaFrase, motorCorto } from "@/lib/ficha";
 import { NOMBRE_FRANJA, posicionEnFranja } from "@/lib/nota";
 import { rutaFicha } from "@/lib/rutas";
 import type { Product } from "@/lib/types";
 import { Cta } from "./Cta";
+import { PrecioHoy } from "@/components/broadsheet/PrecioHoy";
 
 /**
  * El modelo de una marca que hoy tiene mejor posición en su franja.
@@ -98,7 +99,7 @@ export function MejorDeMarcaHoy({
         <p style={{ fontSize: 15, lineHeight: 1.55, color: "var(--bs-neutro-800)" }}>
           {contexto} {datos.join(" · ")}.
         </p>
-        {franjaPrecio(p) && <p className="bs-afiliado bs-afiliado-mini">{franjaPrecio(p)}</p>}
+        <PrecioHoy producto={p} />
         <div>
           <Cta asin={asin} mini />
         </div>

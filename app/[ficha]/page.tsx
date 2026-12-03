@@ -13,6 +13,7 @@ import { rutaFicha } from "@/lib/rutas";
 import { CRITERIOS } from "@/lib/metodologia";
 import Link from "next/link";
 import { Cta } from "@/components/broadsheet/Cta";
+import { PrecioHoy } from "@/components/broadsheet/PrecioHoy";
 import { Afiliado } from "@/components/broadsheet/Afiliado";
 import { Firma } from "@/components/broadsheet/Firma";
 import { PosicionNota } from "@/components/broadsheet/PosicionNota";
@@ -141,11 +142,7 @@ export default async function FichaModelo({ params }: Props) {
               {standfirst(p)}
             </p>
 
-            {franja && (
-              <p className="bs-afiliado" style={{ marginTop: 22 }}>
-                {franja}
-              </p>
-            )}
+            <PrecioHoy producto={p} ficha style={{ marginTop: 22 }} />
             <div style={{ marginTop: franja ? 10 : 24 }}>
               <Afiliado />
             </div>

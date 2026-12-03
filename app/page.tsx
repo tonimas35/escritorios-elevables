@@ -23,6 +23,7 @@ import {
 } from "@/lib/ficha";
 import { Cifra } from "@/components/broadsheet/Cifra";
 import { Cta } from "@/components/broadsheet/Cta";
+import { PrecioHoy } from "@/components/broadsheet/PrecioHoy";
 import { Afiliado } from "@/components/broadsheet/Afiliado";
 import { Firma } from "@/components/broadsheet/Firma";
 import { Comparativa, type FilaComparativa } from "@/components/broadsheet/Comparativa";
@@ -319,11 +320,7 @@ export default function Home() {
 
                 <p style={{ fontSize: 16, lineHeight: 1.55 }}>{camino.texto}</p>
 
-                {franjaPrecio(camino.producto) && (
-                  <p className="bs-afiliado bs-afiliado-mini">
-                    {franjaPrecio(camino.producto)}
-                  </p>
-                )}
+                <PrecioHoy producto={camino.producto} />
 
                 <Cta asin={camino.asin} ancho mini />
               </div>

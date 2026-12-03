@@ -10,7 +10,6 @@ import {
   anticolision,
   carga,
   franjaCorta,
-  franjaPrecio,
   garantia,
   garantiaFrase,
   motorLargo,
@@ -22,6 +21,7 @@ import {
 import { productSchema } from "@/lib/schema";
 import type { Product } from "@/lib/types";
 import { Cta } from "@/components/broadsheet/Cta";
+import { PrecioHoy } from "@/components/broadsheet/PrecioHoy";
 import { Afiliado } from "@/components/broadsheet/Afiliado";
 import { Firma } from "@/components/broadsheet/Firma";
 import { PosicionNota } from "@/components/broadsheet/PosicionNota";
@@ -312,7 +312,7 @@ export default function FlexispotVsMaidesitePage() {
                     </div>
                     <h3 className="bs-h3">{ruta ? <Link href={ruta}>{nombre(p)}</Link> : nombre(p)}</h3>
                     <PosicionNota producto={p} catalogo={catalogo} tamano="44px" />
-                    {franjaPrecio(p) && <p className="bs-afiliado bs-afiliado-mini">{franjaPrecio(p)}</p>}
+                    <PrecioHoy producto={p} />
                     <Cta asin={asin} ancho mini />
                   </div>
                 );
