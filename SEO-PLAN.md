@@ -516,6 +516,26 @@ España.
 - **Más adelante:** una nota de prensa con datos propios, como la de efisio
   (octubre de 2025, recogida por Qué! y Emprendedores), cuando el catálogo o
   la calculadora den un dato más largo.
+- **Correos desde el 3/12, los lleva Claude.** Toni no quiere hacer de
+  intermediario. Montaje:
+  - El conector de Gmail está en la cuenta personal de Toni.
+  - escritorioelevable@gmail.com está verificada como «Enviar como» (nombre
+    «Escritorio Elevable»), y las respuestas salen desde la dirección que
+    recibió el correo.
+  - Lo que llega a elevable se reenvía a la personal y la copia se queda en
+    elevable.
+  - Procedimiento:
+    1. Claude crea el borrador con el conector. Sale como «Toni Mas».
+    2. En el Chrome de Toni, Claude cambia «De» a Escritorio Elevable y
+       escribe algo en el cuerpo, porque si solo cambia el remitente Gmail
+       no guarda.
+    3. Comprueba con `list_drafts` que el `sender` es escritorioelevable.
+    4. Envía con `send_message` y el `draftId`, solo tras el «sí» de Toni a
+       ese correo.
+  - Nunca se envía ni se responde directamente con el conector: saldría con
+    el nombre de Toni.
+  - Enfoque: pocos sitios muy concretos y con un dato que solo tenemos
+    nosotros. Nada de rondas de correos fríos genéricos.
 
 ### Revisión del 2/11: Amazon, GA4 y Search Console
 
