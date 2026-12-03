@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CORREO } from "@/lib/contacto";
+import { CambiarCookies } from "@/components/Cookies";
 
 export const metadata: Metadata = {
   title: "Aviso legal",
@@ -62,19 +63,31 @@ export default function AvisoLegalPage() {
           no garantizamos la exactitud completa de todos los datos.
         </p>
 
-        <h2>Politica de privacidad</h2>
+        <h2>Política de privacidad</h2>
         <p>
-          Este sitio utiliza Google Analytics para analizar el trafico web. Esta
-          herramienta utiliza cookies para recopilar información anonima sobre
-          como los usuarios utilizan el sitio. No recopilamos datos personales
-          identificables.
+          Este sitio no pide datos personales ni tiene registro de usuarios.
         </p>
 
-        <h2>Cookies</h2>
+        <h2 id="cookies">Cookies</h2>
         <p>
-          Este sitio utiliza cookies técnicas necesarias para su funcionamiento
-          y cookies analíticas de Google Analytics. Puedes desactivar las
-          cookies en la configuración de tu navegador.
+          Si lo aceptas en el aviso, usamos Google Analytics 4 para saber qué
+          páginas se visitan y qué enlaces se pulsan. Guarda cookies propias de
+          medición (las que empiezan por _ga) durante un máximo de dos años. Si
+          lo rechazas, no se carga nada de Google y el sitio funciona igual.
+        </p>
+        <p>
+          Tu elección se guarda en tu navegador, no en una cookie, y la puedes
+          cambiar cuando quieras.
+        </p>
+        <p style={{ marginTop: 12 }}>
+          <CambiarCookies />
+        </p>
+        <p>
+          Al pulsar un enlace a Amazon sales de este sitio. Amazon y otros
+          terceros pueden colocar y leer cookies en tu navegador, o usar
+          tecnologías parecidas, para atribuir la compra y por sus propios
+          motivos; se aplican las condiciones y la política de privacidad de
+          Amazon.
         </p>
 
         <h2>Contacto</h2>

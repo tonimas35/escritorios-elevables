@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import { Inter, Inter_Tight } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { AvisoCookies } from "@/components/Cookies";
 import { ORGANIZACION } from "@/lib/schema";
 
-const GA_ID = "G-DYSVBYSJN7";
 
 // Tema «Ficha técnica»: Inter para el cuerpo e Inter Tight para los
 // titulares (app/globals.css, al final).
@@ -51,20 +50,6 @@ export default function RootLayout({
       lang="es"
       className={`${inter.variable} ${interTight.variable}`}
     >
-      <head>
-        <Script
-          src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-          strategy="afterInteractive"
-        />
-        <Script id="ga4-init" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', '${GA_ID}');
-          `}
-        </Script>
-      </head>
       <body className="min-h-screen flex flex-col">
         <script
           type="application/ld+json"
@@ -87,6 +72,7 @@ export default function RootLayout({
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <AvisoCookies />
       </body>
     </html>
   );
