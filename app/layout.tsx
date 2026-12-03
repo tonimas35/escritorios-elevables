@@ -22,6 +22,10 @@ const interTight = Inter_Tight({
   variable: "--font-inter-tight",
 });
 
+// Toda la web se regenera cada hora: el precio de hoy viene de la Creators
+// API de Amazon (lib/precios-hoy.ts) y no puede tener más de una hora.
+export const revalidate = 3600;
+
 export const metadata: Metadata = {
   title: {
     default: "Escritorios elevables 2026: comparativa y guía de compra — Elevable",
