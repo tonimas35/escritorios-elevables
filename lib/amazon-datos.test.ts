@@ -1,0 +1,52 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { leerItem } from "./amazon-datos.ts";
+
+// Forma real de la respuesta de la Creators API (3/12/2026), con importes de ejemplo.
+const item = {
+  asin: "B0G4MLM62V",
+  browseNodeInfo: {
+    browseNodes: [
+      { contextFreeName: "Escritorios de oficina", displayName: "Escritorios", salesRank: 183 },
+      { contextFreeName: "Paid Social", displayName: "Paid Social" },
+    ],
+  },
+  images: {
+    primary: { large: { url: "https://m.media-amazon.com/images/I/a.jpg" } },
+    variants: [{ large: { url: "https://m.media-amazon.com/images/I/b.jpg" } }, { large: { url: "https://m.media-amazon.com/images/I/a.jpg" } }],
+  },
+  offersV2: {
+    listings: [
+      { condition: { value: "Used" }, isBuyBoxWinner: false, price: { money: { amount: 50 } } },
+      {
+        availability: { type: "IN_STOCK" },
+        condition: { value: "New" },
+        dealDetails: { badge: "Oferta flash", endTime: "2026-12-06T22:59:59Z" },
+        isBuyBoxWinner: true,
+        merchantInfo: { name: "FLEXISPOT GmbH" },
+        price: {
+          money: { amount: 123.49, displayAmount: "123,49 €" },
+          savingBasis: { money: { amount: 129.99 }, savingBasisType: "LOWEST_PRICE_STRIKETHROUGH" },
+        },
+      },
+    ],
+  },
+};
+
+test("lee precio, stock, oferta, mínimo de 30 días, ranking y fotos", () => {
+  const d = leerItem(item, "2026-12-03T10:00:00Z");
+  assert.equal(d.precio, 123.49);
+  assert.equal(d.stock, "IN_STOCK");
+  assert.equal(d.vendedor, "FLEXISPOT GmbH");
+  assert.deepEqual(d.oferta, { etiqueta: "Oferta flash", hasta: "2026-12-06T22:59:59Z" });
+  assert.equal(d.minimo30, 129.99);
+  assert.deepEqual(d.ranking, { puesto: 183, categoria: "Escritorios de oficina" });
+  assert.deepEqual(d.imagenes, ["https://m.media-amazon.com/images/I/a.jpg", "https://m.media-amazon.com/images/I/b.jpg"]);
+});
+
+test("sin ofertas nuevas no hay precio, y nunca se usa la de segunda mano", () => {
+  const d = leerItem({ asin: "X", offersV2: { listings: [{ condition: { value: "Used" }, price: { money: { amount: 50 } } }] } }, "t");
+  assert.equal(d.precio, null);
+  assert.equal(d.ranking, null);
+  assert.deepEqual(d.imagenes, []);
+});
