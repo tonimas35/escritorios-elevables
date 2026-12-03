@@ -41,15 +41,22 @@ type Props = { params: Promise<{ ficha: string }> };
  * llevan la medida del tablero, porque se busca así («escritorio elevable
  * 140x70»: Semrush, 2/11/2026). Los marcos empiezan por el modelo, que es
  * como se buscan («flexispot e1 pro»).
+ *
+ * Desde el 3/12/2026 terminan en «opiniones y precio hoy» en vez de
+ * «opiniones 2026»: la ficha enseña el precio de hoy de la Creators API, y
+ * fichas en primera página de Google con un CTR muy bajo (SANODESK 140: 239
+ * impresiones, posición 8,2 y ningún clic en 28 días) necesitaban un motivo
+ * para pulsar. El precio no va en el título ni en la descripción: Google los
+ * guarda días y Amazon exige la hora junto a cada precio.
  */
 function tituloSeo(p: Product): string {
   if (p.incluye_tablero) {
     const medida = `${p.specs.ancho_tablero_cm}x${p.specs.profundidad_tablero_cm}`;
     const modelo = p.modelo.includes(medida) ? p.modelo : `${p.modelo} ${medida}`;
-    return `Escritorio elevable ${p.marca} ${modelo}: opiniones 2026`;
+    return `Escritorio elevable ${p.marca} ${modelo}: opiniones y precio hoy`;
   }
   const tipo = /marco/i.test(p.modelo) ? "" : ": marco elevable,";
-  return `${p.marca} ${p.modelo}${tipo || ":"} opiniones 2026`;
+  return `${p.marca} ${p.modelo}${tipo || ":"} opiniones y precio hoy`;
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
