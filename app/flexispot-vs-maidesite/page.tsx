@@ -4,7 +4,7 @@ import Link from "next/link";
 import { getAvailableProducts, getProductBySlug } from "@/lib/products";
 import { rutaFicha } from "@/lib/rutas";
 import { coma, nota } from "@/lib/format";
-import { FECHA_EN_FRASE } from "@/lib/fecha";
+import { FECHA_EN_FRASE, ANIO } from "@/lib/fecha";
 import { NOMBRE_FRANJA, posicionEnFranja } from "@/lib/nota";
 import {
   anticolision,
@@ -43,7 +43,7 @@ const SITE = "https://elevable.es";
 const RUTA = "/flexispot-vs-maidesite";
 
 export const metadata: Metadata = {
-  title: "FLEXISPOT vs MAIDeSITe 2026: cuál comprar, pareja a pareja",
+  title: `FLEXISPOT vs MAIDeSITe ${ANIO}: cuál comprar, pareja a pareja`,
   description:
     "FLEXISPOT o MAIDeSITe comparando lo comparable: marco de un motor, marco de doble motor y mesa completa con tablero. Carga, altura, garantía, ruido y franja de precio, con los datos de cada ficha.",
   alternates: { canonical: RUTA },
@@ -392,7 +392,7 @@ export default function FlexispotVsMaidesitePage() {
           </h3>
           <ul className="flex flex-col" style={{ gap: 10, marginTop: 14, fontSize: 16 }}>
             <li>
-              <Link href="/mejor-escritorio-elevable">Los mejores escritorios elevables de 2026</Link>: todo el catálogo, franja a franja.
+              <Link href="/mejor-escritorio-elevable">Los mejores escritorios elevables de {ANIO}</Link>: todo el catálogo, franja a franja.
             </li>
             <li>
               <Link href="/sanodesk-vs-flexispot">SANODESK vs FLEXISPOT</Link>: la otra comparativa de marcas.

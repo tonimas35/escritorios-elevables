@@ -5,7 +5,7 @@ import { getAvailableProducts } from "@/lib/products";
 import { rutaFicha } from "@/lib/rutas";
 import { coma, nota } from "@/lib/format";
 import { NOMBRE_FRANJA, posicionEnFranja, type Franja } from "@/lib/nota";
-import { FECHA_EN_FRASE } from "@/lib/fecha";
+import { FECHA_EN_FRASE, ANIO } from "@/lib/fecha";
 import { etiquetasSpec, exclusion, notaFranjas, publicable } from "@/lib/ficha";
 import { casosMarcos } from "@/lib/casos";
 import { productSchema } from "@/lib/schema";
@@ -30,7 +30,7 @@ const RUTA = "/bases-elevables";
 const FRANJAS_MARCO: Franja[] = ["M1", "M2"];
 
 export const metadata: Metadata = {
-  title: "Bases elevables 2026: qué marco de escritorio elevable comprar",
+  title: `Bases elevables ${ANIO}: qué marco de escritorio elevable comprar`,
   description:
     "Las bases (marcos) de escritorio elevable del catálogo, por franja de precio y con nota calculada con método público: cuál elegir si quieres doble motor, más altura, más carga o más garantía.",
   alternates: { canonical: RUTA },
@@ -177,7 +177,7 @@ export default function BasesElevablesPage() {
       <section className="bs-contenido bs-seccion">
         <p className="bs-kicker">Nº 01 · Bases elevables</p>
         <h1 className="bs-h1" style={{ marginTop: 14, maxWidth: "22ch" }}>
-          Bases elevables: <span className="bs-fluor">cuál comprar</span> en 2026
+          Bases elevables: <span className="bs-fluor">cuál comprar</span> en {ANIO}
         </h1>
         <p className="bs-standfirst" style={{ maxWidth: "52ch", marginTop: 18 }}>
           Una base elevable es la estructura con motor, sin tablero: el tablero
@@ -427,7 +427,7 @@ export default function BasesElevablesPage() {
           </h3>
           <ul className="flex flex-col" style={{ gap: 10, marginTop: 14, fontSize: 16 }}>
             <li>
-              <Link href="/mejor-escritorio-elevable">Los mejores escritorios elevables de 2026</Link>: todo el catálogo, con y sin tablero.
+              <Link href="/mejor-escritorio-elevable">Los mejores escritorios elevables de {ANIO}</Link>: todo el catálogo, con y sin tablero.
             </li>
             <li>
               <Link href="/flexispot-vs-maidesite">Flexispot vs MAIDeSITe</Link>: las dos marcas de bases, cara a cara.

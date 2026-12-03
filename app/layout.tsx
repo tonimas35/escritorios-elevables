@@ -5,6 +5,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { AvisoCookies } from "@/components/Cookies";
 import { ORGANIZACION } from "@/lib/schema";
+import { ANIO } from "@/lib/fecha";
 
 
 // Tema «Ficha técnica»: Inter para el cuerpo e Inter Tight para los
@@ -27,11 +28,11 @@ export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: {
-    default: "Escritorios elevables 2026: comparativa y guía de compra — Elevable",
+    default: `Escritorios elevables ${ANIO}: comparativa y guía de compra — Elevable`,
     template: "%s — Elevable",
   },
   description:
-    "Qué escritorio elevable comprar en 2026: comparativa por especificaciones de fabricante, franjas de precio con fecha de verificación y herramientas para elegir.",
+    `Qué escritorio elevable comprar en ${ANIO}: comparativa por especificaciones de fabricante, franjas de precio con fecha de verificación y herramientas para elegir.`,
   metadataBase: new URL("https://elevable.es"),
   openGraph: {
     type: "website",

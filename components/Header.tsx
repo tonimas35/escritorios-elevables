@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { MobileMenuButton } from "@/components/MobileMenuButton";
+import { ANIO } from "@/lib/fecha";
 
 const NAV_ITEMS = [
-  { label: "Mejores 2026", href: "/mejor-escritorio-elevable" },
+  { label: `Mejores ${ANIO}`, href: "/mejor-escritorio-elevable" },
   { label: "Baratos", href: "/escritorio-elevable-barato" },
   { label: "Comparador", href: "/comparador" },
   { label: "Calculadora", href: "/calculadora-altura" },

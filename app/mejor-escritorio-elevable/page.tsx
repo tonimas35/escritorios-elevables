@@ -6,7 +6,7 @@ import { rutaFicha } from "@/lib/rutas";
 import { coma, nota } from "@/lib/format";
 import { NOMBRE_FRANJA, posicionEnFranja, type Franja } from "@/lib/nota";
 import { infoFranja } from "@/lib/comparativa";
-import { FECHA_EN_FRASE } from "@/lib/fecha";
+import { FECHA_EN_FRASE, ANIO } from "@/lib/fecha";
 import {
   carga,
   etiquetasSpec,
@@ -45,8 +45,8 @@ const SITE = "https://elevable.es";
 const RUTA = "/mejor-escritorio-elevable";
 
 export const metadata: Metadata = {
-  title: `${N} mejores escritorios elevables 2026 — Guía de compra`,
-  description: `Qué escritorio elevable eléctrico o regulable en altura comprar en Amazon en 2026: los ${N} del catálogo por franja de precio, con nota y método público.`,
+  title: `${N} mejores escritorios elevables ${ANIO} — Guía de compra`,
+  description: `Qué escritorio elevable eléctrico o regulable en altura comprar en Amazon en ${ANIO}: los ${N} del catálogo por franja de precio, con nota y método público.`,
   alternates: { canonical: RUTA },
 };
 
@@ -157,7 +157,7 @@ export default function MejorEscritorioPage() {
       },
       {
         "@type": "ItemList",
-        name: `Los ${N} mejores escritorios elevables de 2026, por franja de precio`,
+        name: `Los ${N} mejores escritorios elevables de ${ANIO}, por franja de precio`,
         // Franjas distintas no se ordenan entre si (METODO.md §5).
         itemListOrder: "https://schema.org/ItemListUnordered",
         numberOfItems: ordenPagina.length,
@@ -193,7 +193,7 @@ export default function MejorEscritorioPage() {
       <section className="bs-contenido bs-seccion">
         <p className="bs-kicker">Nº 01 · Guía de compra</p>
         <h1 className="bs-h1" style={{ marginTop: 14, maxWidth: "22ch" }}>
-          Los {N} <span className="bs-fluor">mejores escritorios elevables</span> de 2026
+          Los {N} <span className="bs-fluor">mejores escritorios elevables</span> de {ANIO}
         </h1>
         <p className="bs-standfirst" style={{ maxWidth: "50ch", marginTop: 18 }}>
           Qué escritorio elevable eléctrico comprar según tu presupuesto y tu

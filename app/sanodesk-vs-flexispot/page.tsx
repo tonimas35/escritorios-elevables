@@ -4,7 +4,7 @@ import Link from "next/link";
 import { getAvailableProducts, getProductBySlug } from "@/lib/products";
 import { rutaFicha } from "@/lib/rutas";
 import { coma, nota } from "@/lib/format";
-import { FECHA_EN_FRASE } from "@/lib/fecha";
+import { FECHA_EN_FRASE, ANIO } from "@/lib/fecha";
 import { NOMBRE_FRANJA, franja, posicionEnFranja } from "@/lib/nota";
 import {
   anticolision,
@@ -40,7 +40,7 @@ const SITE = "https://elevable.es";
 const RUTA = "/sanodesk-vs-flexispot";
 
 export const metadata: Metadata = {
-  title: "SANODESK vs FLEXISPOT 2026: cuál comprar",
+  title: `SANODESK vs FLEXISPOT ${ANIO}: cuál comprar`,
   description:
     "SANODESK o FLEXISPOT: el SANODESK 140x60 frente al marco FLEXISPOT EG1 y al FLEXISPOT 160x80. Motor, carga, altura, tablero, garantía y franja de precio, con los datos de cada ficha.",
   alternates: { canonical: RUTA },
@@ -368,7 +368,7 @@ export default function SanodeskVsFlexispotPage() {
           </h3>
           <ul className="flex flex-col" style={{ gap: 10, marginTop: 14, fontSize: 16 }}>
             <li>
-              <Link href="/mejor-escritorio-elevable">Los mejores escritorios elevables de 2026</Link>: todo el catálogo, franja a franja.
+              <Link href="/mejor-escritorio-elevable">Los mejores escritorios elevables de {ANIO}</Link>: todo el catálogo, franja a franja.
             </li>
             <li>
               <Link href="/flexispot-vs-maidesite">Flexispot vs MAIDeSITe</Link>: la otra comparativa de marcas.

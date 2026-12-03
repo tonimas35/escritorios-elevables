@@ -6,7 +6,7 @@ import { rutaFicha } from "@/lib/rutas";
 import { garantiaFrase } from "@/lib/ficha";
 import { coma, nota } from "@/lib/format";
 import { NOMBRE_FRANJA, posicionEnFranja } from "@/lib/nota";
-import { FECHA, FECHA_EN_FRASE } from "@/lib/fecha";
+import { FECHA, FECHA_EN_FRASE, ANIO } from "@/lib/fecha";
 import { AffiliateButton } from "@/components/AffiliateButton";
 import { AvisoAfiliadoPagina, AvisoAfiliadoTabla } from "@/components/AvisoAfiliado";
 import { FranjaPrecio } from "@/components/FranjaPrecio";
@@ -16,7 +16,7 @@ import { FadeIn } from "@/components/FadeIn";
 import { productSchema, itemListSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Mejores escritorios elevables baratos 2026",
+  title: `Mejores escritorios elevables baratos ${ANIO}`,
   description:
     "Los 6 mejores escritorios elevables baratos en Amazon. Comparativa actualizada de la gama de entrada. Analizamos calidad, motor, estabilidad y garantía.",
   alternates: { canonical: "/escritorio-elevable-barato" },
@@ -165,7 +165,7 @@ export default function EscritorioBaratoPage() {
           Guía de compra &middot; {FECHA}
         </p>
         <h1 className="text-3xl md:text-5xl heading-accent" >
-          Mejores escritorios elevables <span className="bs-fluor">baratos</span> 2026
+          Mejores escritorios elevables <span className="bs-fluor">baratos</span> {ANIO}
         </h1>
         <p className="mt-4 text-sm" style={{ color: 'var(--text-muted)' }}>
           Actualizado: {FECHA_EN_FRASE} &middot; {cheapProducts.length} modelos analizados de la gama de entrada
@@ -396,7 +396,7 @@ export default function EscritorioBaratoPage() {
               <Link href="/black-friday-escritorio-elevable" className="underline" style={{ color: 'var(--verde-estructura)' }}>Escritorio elevable en Black Friday</Link> — La franja de precio de cada modelo, para saber si una oferta es una rebaja de verdad.
             </p>
             <p>
-              <Link href="/mejor-escritorio-elevable" className="underline" style={{ color: 'var(--verde-estructura)' }}>Los mejores escritorios elevables de 2026</Link> — Incluye modelos premium si decides subir de presupuesto.
+              <Link href="/mejor-escritorio-elevable" className="underline" style={{ color: 'var(--verde-estructura)' }}>Los mejores escritorios elevables de {ANIO}</Link> — Incluye modelos premium si decides subir de presupuesto.
             </p>
             <p>
               <Link href="/flexispot-eg1-opiniones" className="underline" style={{ color: 'var(--verde-estructura)' }}>FLEXISPOT EG1: ficha completa</Link> — El marco más asequible de los que declaran anticolisión.

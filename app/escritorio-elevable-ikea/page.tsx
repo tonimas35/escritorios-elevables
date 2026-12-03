@@ -10,6 +10,7 @@ import ikea from "@/data/ikea.json";
 import { Cta } from "@/components/broadsheet/Cta";
 import { Afiliado } from "@/components/broadsheet/Afiliado";
 import { Firma } from "@/components/broadsheet/Firma";
+import { ANIO } from "@/lib/fecha";
 
 /**
  * «Escritorio elevable IKEA» (SEO-PLAN.md §0, P8): 1.300 búsquedas al mes en
@@ -29,7 +30,7 @@ const RUTA = "/escritorio-elevable-ikea";
 type ModeloIkea = (typeof ikea.modelos)[number];
 
 export const metadata: Metadata = {
-  title: "Escritorio elevable de IKEA o de Amazon: cuál comprar en 2026",
+  title: `Escritorio elevable de IKEA o de Amazon: cuál comprar en ${ANIO}`,
   description:
     "Los escritorios elevables de IKEA (TROTTEN, MITTZON, IDÅSEN y los manuales) frente a los de Amazon: carga, motores, altura, garantía y franja de precio de cada uno, con los datos de sus fichas.",
   alternates: { canonical: RUTA },
@@ -357,7 +358,7 @@ export default function IkeaPage() {
           </h3>
           <ul className="flex flex-col" style={{ gap: 10, marginTop: 14, fontSize: 16 }}>
             <li>
-              <Link href="/mejor-escritorio-elevable">Los mejores escritorios elevables de 2026</Link>: todo el catálogo, modelo a modelo.
+              <Link href="/mejor-escritorio-elevable">Los mejores escritorios elevables de {ANIO}</Link>: todo el catálogo, modelo a modelo.
             </li>
             <li>
               <Link href="/escritorio-elevable-barato">Escritorios elevables baratos</Link>: los de las franjas más bajas.
