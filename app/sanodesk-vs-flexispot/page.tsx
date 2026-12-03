@@ -10,7 +10,6 @@ import {
   anticolision,
   carga,
   franjaCorta,
-  franjaPrecio,
   garantia,
   motorCorto,
   motorLargo,
@@ -22,6 +21,7 @@ import {
 import { productSchema } from "@/lib/schema";
 import type { Product } from "@/lib/types";
 import { Cta } from "@/components/broadsheet/Cta";
+import { PrecioHoy } from "@/components/broadsheet/PrecioHoy";
 import { Afiliado } from "@/components/broadsheet/Afiliado";
 import { Firma } from "@/components/broadsheet/Firma";
 import { PosicionNota } from "@/components/broadsheet/PosicionNota";
@@ -236,7 +236,7 @@ export default function SanodeskVsFlexispotPage() {
                 <h2 className="bs-h3">{ruta ? <Link href={ruta}>{nombre(p)}</Link> : nombre(p)}</h2>
                 <PosicionNota producto={p} catalogo={catalogo} tamano="44px" />
                 <p style={{ fontSize: 16, lineHeight: 1.55 }}>{paraQuien(p)}</p>
-                {franjaPrecio(p) && <p className="bs-afiliado bs-afiliado-mini">{franjaPrecio(p)}</p>}
+                <PrecioHoy producto={p} />
                 <Cta asin={asin} ancho mini />
               </div>
             );

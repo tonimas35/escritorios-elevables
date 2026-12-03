@@ -12,7 +12,6 @@ import {
   etiquetasSpec,
   exclusion,
   franjaCorta,
-  franjaPrecio,
   garantia,
   motorCorto,
   notaFranjas,
@@ -24,6 +23,7 @@ import { casos } from "@/lib/casos";
 import { productSchema } from "@/lib/schema";
 import type { Product } from "@/lib/types";
 import { Cta } from "@/components/broadsheet/Cta";
+import { PrecioHoy } from "@/components/broadsheet/PrecioHoy";
 import { Afiliado } from "@/components/broadsheet/Afiliado";
 import { Firma } from "@/components/broadsheet/Firma";
 import { PosicionNota, RotuloFranja } from "@/components/broadsheet/PosicionNota";
@@ -236,7 +236,7 @@ export default function MejorEscritorioPage() {
                 </h2>
               </div>
               <PosicionNota producto={p} catalogo={productos} sinCifra />
-              {franjaPrecio(p) && <p className="bs-afiliado bs-afiliado-mini">{franjaPrecio(p)}</p>}
+              <PrecioHoy producto={p} />
               <Cta asin={asin} ancho mini />
             </div>
           ))}
@@ -397,11 +397,7 @@ export default function MejorEscritorioPage() {
                               {excl.arranque && <strong>{excl.arranque}</strong>} {excl.motivo}
                             </p>
                           )}
-                          {franjaPrecio(p) && (
-                            <p className="bs-afiliado bs-afiliado-mini" style={{ marginTop: 18 }}>
-                              {franjaPrecio(p)}
-                            </p>
-                          )}
+                          <PrecioHoy producto={p} style={{ marginTop: 18 }} />
                           <div className="flex flex-wrap items-center" style={{ gap: "12px 24px", marginTop: 12 }}>
                             <div style={{ flex: "1 1 260px", maxWidth: 340 }}>
                               <Cta asin={asin} ancho />
