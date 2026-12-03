@@ -4,6 +4,18 @@ import { getProductBySlug } from "@/lib/products";
 import { precioHoy } from "@/lib/precios-hoy";
 import type { Product } from "@/lib/types";
 
+/** «Nº 2 en ventas en Escritorios de oficina de Amazon», solo en el top 100. */
+export async function RankingAmazon({ producto, style }: { producto: Product; style?: React.CSSProperties }) {
+  const asin = getProductBySlug(producto.slug)?.[0];
+  const r = asin ? (await precioHoy(asin))?.ranking : null;
+  if (!r || r.puesto > 100) return null;
+  return (
+    <p className="bs-kicker" style={{ color: "var(--bs-verde-botella)", ...style }}>
+      Nº {r.puesto} en ventas en {r.categoria} de Amazon
+    </p>
+  );
+}
+
 /**
  * Lo que se enseña del precio junto al CTA.
  *
@@ -64,6 +76,20 @@ export async function PrecioHoy({
           ? `Dentro de su precio habitual (${habitual}).`
           : null;
 
+  // Lo que dice la propia Amazon: oferta en curso y precio más bajo de 30 días.
+  const hasta = hoy.oferta?.hasta
+    ? new Date(hoy.oferta.hasta).toLocaleDateString("es-ES", { timeZone: "Europe/Madrid", day: "numeric", month: "numeric" })
+    : null;
+  const amazon = [
+    hoy.oferta && `${hoy.oferta.etiqueta} de Amazon${hasta ? ` hasta el ${hasta}` : ""}`,
+    hoy.minimo30 !== null &&
+      (hoy.precio < hoy.minimo30
+        ? `más barato que su mínimo de los últimos 30 días (${euros(hoy.minimo30)})`
+        : hoy.precio === hoy.minimo30
+          ? "igual que su mínimo de los últimos 30 días"
+          : null),
+  ].filter(Boolean);
+
   return (
     <p className={clase} style={style}>
       <strong style={{ color: "var(--bs-tinta, inherit)", fontSize: ficha ? "1.15em" : "1.1em" }}>{euros(hoy.precio)}</strong> en
@@ -73,6 +99,12 @@ export async function PrecioHoy({
         <>
           <br />
           {c === "debajo" ? <strong>{frase}</strong> : frase}
+        </>
+      )}
+      {amazon.length > 0 && (
+        <>
+          <br />
+          {amazon.join(", ").replace(/^./, (x) => x.toUpperCase())}.
         </>
       )}
     </p>

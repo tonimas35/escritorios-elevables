@@ -13,7 +13,9 @@ import { rutaFicha } from "@/lib/rutas";
 import { CRITERIOS } from "@/lib/metodologia";
 import Link from "next/link";
 import { Cta } from "@/components/broadsheet/Cta";
-import { PrecioHoy } from "@/components/broadsheet/PrecioHoy";
+import { PrecioHoy, RankingAmazon } from "@/components/broadsheet/PrecioHoy";
+import { Galeria } from "@/components/broadsheet/Galeria";
+import { precioHoy } from "@/lib/precios-hoy";
 import { Afiliado } from "@/components/broadsheet/Afiliado";
 import { Firma } from "@/components/broadsheet/Firma";
 import { PosicionNota } from "@/components/broadsheet/PosicionNota";
@@ -70,6 +72,7 @@ export default async function FichaModelo({ params }: Props) {
   const disponibles = catalogo.filter((q) => q.disponible);
   const enFranja = posicionEnFranja(p, catalogo);
   const franja = franjaPrecio(p);
+  const hoy = await precioHoy(asin);
 
   const tecnica: [string, string][][] = [
     [
@@ -156,20 +159,10 @@ export default async function FichaModelo({ params }: Props) {
           </div>
 
           <div style={{ flex: "0 1 340px" }}>
-            <div className="bs-marco" style={{ padding: 16 }}>
-              <div style={{ height: "clamp(180px, 22vw, 250px)" }}>
-                <Image
-                  src={p.imagen}
-                  alt={p.imagen_alt}
-                  width={340}
-                  height={250}
-                  priority
-                  style={{ width: "100%", height: "100%", objectFit: "contain" }}
-                />
-              </div>
-            </div>
+            <Galeria principal={p.imagen} alt={p.imagen_alt} fotos={hoy?.imagenes ?? []} />
 
             <div style={{ marginTop: 22 }}>
+              <RankingAmazon producto={p} style={{ marginBottom: 10 }} />
               <PosicionNota producto={p} catalogo={catalogo} />
             </div>
           </div>
