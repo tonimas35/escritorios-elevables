@@ -7,6 +7,11 @@ name: Precios
 on:
   schedule:
     - cron: "47 6 * * *" # 07:47 en Madrid en invierno, 08:47 en verano
+  # El horario no llegó a dispararse el 2 y el 3/12; como respaldo, también
+  # corre en cuanto termina «Analítica», que sí sale cada mañana.
+  workflow_run:
+    workflows: ["Analítica"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:

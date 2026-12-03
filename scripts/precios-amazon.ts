@@ -136,6 +136,9 @@ async function main() {
     }
     const datos = JSON.parse(texto);
     const items: Item[] = datos?.itemsResult?.items ?? datos?.ItemsResult?.Items ?? [];
+    // Los ASIN que Amazon no devuelve vienen con su motivo en `errors`.
+    for (const e of (datos?.errors ?? datos?.Errors ?? []) as { code?: string; Code?: string; message?: string; Message?: string }[])
+      console.log(`Aviso de Amazon: ${e.code ?? e.Code} ${(e.message ?? e.Message ?? "").slice(0, 200)}`);
     if (i === 0 && items[0]) console.log("Campos de la respuesta:", Object.keys(items[0]).join(", "));
     for (const [asin, p] of lote) {
       const item = items.find((x) => (x.asin ?? x.ASIN) === asin);
