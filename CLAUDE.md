@@ -69,14 +69,22 @@ Necesita revisión y visto bueno antes de entrar en el JSON.
 
 ## Precios
 
-**Precio exacto: nunca. Franja amplia con fecha de verificación: sí, en el
-formato `franjaPrecio()` ya implementado.** La función vive en `lib/ficha.ts` y
-solo publica algo cuando los tres campos del modelo están rellenos
-(`precio_min`, `precio_max`, `precio_verificado` en `data/productos.json`); si
-falta uno, no se enseña franja. Ninguna cifra suelta fuera de ese formato: ni en
-componentes, ni en prosa, ni en `pros`/`contras`/`veredicto` del JSON, ni en
-datos estructurados. El CTA sigue siendo "Ver precio actual en Amazon": el
-precio al céntimo vive en Amazon.
+**Precio exacto: solo el de la Creators API de Amazon, con su hora.** Desde el
+3/12/2026 (decidido con Toni), `PrecioHoy` (`components/broadsheet/PrecioHoy.tsx`)
+enseña el precio de hoy junto al CTA, pedido a la API como mucho cada hora
+(`lib/precios-hoy.ts`), con «consultado a las HH:MM del D/M; puede cambiar»
+(Amazon exige la hora) y su posición frente a la franja, que pasa a ser el
+**precio habitual** de referencia. Nunca se escribe un precio a mano ni se
+guarda uno de la API en el repositorio (Amazon no deja almacenarlos y el repo
+es público). Sin dato de la API (sin acceso, menos de 10 ventas en 30 días o
+error) se vuelve sola a la franja.
+
+**La franja sigue mandando en todo lo demás**, en el formato `franjaPrecio()`
+de `lib/ficha.ts`: solo se publica con los tres campos (`precio_min`,
+`precio_max`, `precio_verificado` en `data/productos.json`). Ninguna cifra
+suelta en prosa, ni en `pros`/`contras`/`veredicto` del JSON, ni en datos
+estructurados (que siguen declarando la franja). El CTA sigue siendo «Ver
+precio actual en Amazon».
 
 ## Alcance
 
