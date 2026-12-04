@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "acceso": true,
   "modelos": [
     {
@@ -21,13 +21,13 @@
       "vendedor": "BSQ Technology EU"
     },
     {
-      "asin": "B0CKVPFSTD",
+      "asin": "B0CKVJ1C8M",
       "nombre": "Devoko Escritorio Elevable Eléctrico 120x60cm",
       "franja": "100-130",
-      "franja_verificada": "2026-12-02",
-      "estado": "sin_precio",
-      "stock": "OUT_OF_STOCK",
-      "vendedor": null
+      "franja_verificada": "2026-12-03",
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "Mainwin Store"
     },
     {
       "asin": "B0DZCV1MVF",
