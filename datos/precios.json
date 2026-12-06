@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-06",
   "acceso": true,
   "modelos": [
     {
@@ -35,7 +35,7 @@
       "franja": "100-160",
       "franja_verificada": "2026-12-02",
       "estado": "dentro",
-      "stock": "IN_STOCK",
+      "stock": "IN_STOCK_SCARCE",
       "vendedor": "YNV Supplies"
     },
     {
