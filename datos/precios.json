@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "acceso": true,
   "modelos": [
     {
@@ -43,7 +43,7 @@
       "nombre": "SONGMICS Escritorio Elevable Eléctrico 160x70cm",
       "franja": "120-160",
       "franja_verificada": "2026-12-02",
-      "estado": "dentro",
+      "estado": "debajo",
       "stock": "IN_STOCK",
       "vendedor": "Amazon"
     },
@@ -61,7 +61,7 @@
       "nombre": "FLEXISPOT EG1 Marco de Escritorio Elevable Eléctrico",
       "franja": "100-140",
       "franja_verificada": "2026-12-02",
-      "estado": "dentro",
+      "estado": "encima",
       "stock": "IN_STOCK",
       "vendedor": "FLEXISPOT GmbH"
     },
@@ -107,7 +107,7 @@
       "franja": "290-390",
       "franja_verificada": "2026-12-02",
       "estado": "dentro",
-      "stock": "IN_STOCK",
+      "stock": "IN_STOCK_SCARCE",
       "vendedor": "Maidesite Office"
     },
     {
@@ -116,7 +116,7 @@
       "franja": "170-230",
       "franja_verificada": "2026-12-02",
       "estado": "dentro",
-      "stock": "AVAILABLE_DATE",
+      "stock": "IN_STOCK",
       "vendedor": "FLEXISPOT GmbH"
     },
     {
@@ -133,7 +133,7 @@
       "nombre": "WOLTU escritorio elevable eléctrico 80x48",
       "franja": "80-100",
       "franja_verificada": "2026-12-02",
-      "estado": "dentro",
+      "estado": "debajo",
       "stock": "IN_STOCK",
       "vendedor": "WOLTU GmbH"
     },
