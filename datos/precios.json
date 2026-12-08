@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-07",
+  "fecha": "2026-12-08",
   "acceso": true,
   "modelos": [
     {
@@ -34,9 +34,9 @@
       "nombre": "FEZIBO Escritorio Elevable Eléctrico 120x60cm",
       "franja": "100-160",
       "franja_verificada": "2026-12-02",
-      "estado": "dentro",
-      "stock": "IN_STOCK_SCARCE",
-      "vendedor": "YNV Supplies"
+      "estado": "sin_precio",
+      "stock": "OUT_OF_STOCK",
+      "vendedor": null
     },
     {
       "asin": "B0CV4V22XL",
@@ -107,7 +107,7 @@
       "franja": "290-390",
       "franja_verificada": "2026-12-02",
       "estado": "dentro",
-      "stock": "IN_STOCK_SCARCE",
+      "stock": "IN_STOCK",
       "vendedor": "Maidesite Office"
     },
     {
@@ -116,7 +116,7 @@
       "franja": "170-230",
       "franja_verificada": "2026-12-02",
       "estado": "dentro",
-      "stock": "IN_STOCK",
+      "stock": "AVAILABLE_DATE",
       "vendedor": "FLEXISPOT GmbH"
     },
     {
