@@ -298,6 +298,30 @@ no se busca. La silla sigue fuera por el motivo de arriba.
 - **AI Performance (Copilot):** 1 cita en 36 días, el 26/10. Sin consultas de grounding con datos.
 - **Revisar el 15/11:** si las 9 páginas pasan a indexadas.
 
+### Semrush, 8/12: ¿más páginas de calculadora?
+
+Idea a raíz de electrocalc.dev (541 clics en noviembre frente a 78 de
+elevable): sacar variantes de la calculadora para búsquedas concretas.
+
+- **Descartado:** una página por estatura («altura escritorio 1,70» o
+  «1.80») o por uso («altura mesa elevable», «calculadora altura
+  escritorio»). Semrush les da 0 búsquedas al mes, y serían páginas casi
+  iguales entre sí.
+- **Ya hecho el 8/11:** la familia grande («altura escritorio» 590,
+  «altura mesa escritorio» 480, «altura de una mesa» 210, dificultad
+  8–14). Un mes después, la calculadora tiene 209 impresiones en 28 días,
+  con posición media de 6,8 en búsquedas largas. Para «mesa escritorio
+  altura» está en la posición 57.
+- **Quién sale arriba:** los blogs de tiendas de muebles y sillas
+  (Manutan, Ofiprix, Sklum, Ofiprecios, missillasdeoficina, Mecablas…).
+  Es una búsqueda informativa con resumen de IA. Lo que nos falta es
+  autoridad del dominio (Authority Score 2), no otra página.
+- **Más adelante**, cuando se reanude el contenido:
+  - Una sección de medidas en la calculadora («medidas escritorio», 480 al
+    mes, dificultad 13), con la NTP 602 y los tamaños del catálogo, sin
+    medidas estándar inventadas.
+  - Se vuelve a medir la calculadora el 8/1.
+
 ### Semrush, 8/11: la familia de «altura» y sinónimos del producto
 
 Base de datos de España, búsquedas al mes · dificultad.
