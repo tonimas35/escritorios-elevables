@@ -95,9 +95,9 @@ si hay menos de 10 ventas en 30 días, y entonces se vuelve a mirar a mano.
    **El 9/12/2026** se recalcularon con el historial de Keepa: media de 90 y
    180 días del precio de producto nuevo, −10 % / +10 %, redondeado a la
    decena. Los datos están en el proyecto de Claude
-   («elevable-keepa-2026-12-09»), no en el repositorio, que es público. Quedan
-   fuera el FLEXISPOT 140x70 (su franja real lo pasaría de B a C) y el
-   FEZIBO (sin oferta ahora). El EG1 va en un cambio aparte.
+   («elevable-keepa-2026-12-09»), no en el repositorio, que es público. Queda
+   fuera el FEZIBO (sin oferta ahora). El EG1 (150–210 €) y el FLEXISPOT
+   140x70 (260–340 €, pasa de la franja B a la C) van en cambios aparte.
 4. Si un modelo cambia de franja al moverse el precio, su posición y sus
    alternativas cambian solas. Revisa que su titular siga siendo cierto.
 5. Si este mes se ha cambiado contenido de verdad (precios, textos, modelos,
