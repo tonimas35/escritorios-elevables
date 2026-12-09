@@ -399,7 +399,7 @@ export default function EscritorioBaratoPage() {
               <Link href="/mejor-escritorio-elevable" className="underline" style={{ color: 'var(--verde-estructura)' }}>Los mejores escritorios elevables de {ANIO}</Link> — Incluye modelos premium si decides subir de presupuesto.
             </p>
             <p>
-              <Link href="/flexispot-eg1-opiniones" className="underline" style={{ color: 'var(--verde-estructura)' }}>FLEXISPOT EG1: ficha completa</Link> — El marco más asequible de los que declaran anticolisión.
+              <Link href="/flexispot-eg1-opiniones" className="underline" style={{ color: 'var(--verde-estructura)' }}>FLEXISPOT EG1: ficha completa</Link> — Marco con anticolisión, 4 memorias y cinco años de garantía en la estructura.
             </p>
           </div>
         </section>
