@@ -137,7 +137,7 @@ export default function SanodeskVsFlexispotPage() {
     faq.push(
       {
         q: "¿Qué es mejor, SANODESK o FLEXISPOT?",
-        a: `Depende de qué necesites, porque no compiten en el mismo precio. El ${nombre(sano)} es una mesa completa asequible con anticolisión (${enFranja(sano)}). De FLEXISPOT, el ${nombre(eg1)} es el marco más asequible de los que declaran anticolisión (${enFranja(eg1)}) y el ${nombre(fx160)} es una mesa grande con doble motor (${enFranja(fx160)}).`,
+        a: `Depende de qué necesites, porque no compiten en el mismo precio. El ${nombre(sano)} es una mesa completa asequible con anticolisión (${enFranja(sano)}). De FLEXISPOT, el ${nombre(eg1)} es un marco con anticolisión y cinco años de garantía en la estructura (${enFranja(eg1)}) y el ${nombre(fx160)} es una mesa grande con doble motor (${enFranja(fx160)}).`,
       },
       {
         q: "¿Cuál es más barato?",
