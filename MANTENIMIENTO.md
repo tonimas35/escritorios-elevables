@@ -16,19 +16,19 @@ Si al leer esto la tabla no coincide con el JSON, manda el JSON.
 | `B0FSQ8W2C1` | `vasagle-100` | VASAGLE 100x60 | 70–90 € | `/vasagle-100-opiniones` (plantilla) |
 | `B0D9MGDDHD` | `ergear-120` | ErGear 120x60 | 90–120 € | `/ergear-120-opiniones` (plantilla) |
 | `B0CF29CLCP` | `vasagle-160` | ~~VASAGLE 160x70~~ retirado el 24/09/2026 (sucesor `songmics-160`) | — | `/vasagle-160-opiniones` redirige a `/songmics-160-opiniones` |
-| `B0CKVJ1C8M` | `devoko-120` | Devoko 120x60 (hasta el 3/12/2026, `B0CKVPFSTD`, que Amazon redirige aquí y la API daba agotado) | 100–130 € | `/devoko-120-opiniones` (plantilla) |
+| `B0CKVJ1C8M` | `devoko-120` | Devoko 120x60 (hasta el 3/12/2026, `B0CKVPFSTD`, que Amazon redirige aquí y la API daba agotado) | 100–140 € | `/devoko-120-opiniones` (plantilla) |
 | `B0DZCV1MVF` | `fezibo-120` | FEZIBO 120x60 | 100–160 € | `/fezibo-opiniones` |
 | `B0CV4V22XL` | `songmics-160` | SONGMICS 160x70 | 120–160 € | `/songmics-160-opiniones` (plantilla) |
 | `B0CKVPZ93G` | `devoko-160` | ~~Devoko 160x70~~ retirado el 24/09/2026 (sucesor `songmics-160`) | — | — |
 | `B0CDLBJ1VW` | `sanodesk-140` | SANODESK 140x60 | 140–180 € | `/sanodesk-140-opiniones` (plantilla) |
 | `B0G4MLM62V` | `flexispot-eg1` | FLEXISPOT EG1 (marco; hasta el 2/12/2026, `B084KW7N8C`, que se quedó sin oferta destacada) | 100–140 € | `/flexispot-eg1-opiniones` (plantilla; `/flexispot-e7-opiniones` redirige), `/flexispot-vs-maidesite` |
 | `B0DG2VTCXS` | `maidesite-t2-pro-max` | ~~MAIDeSITe T2 Pro MAX~~ retirado el 25/09/2026 (sucesor `maidesite-t2-pro-plus`) | — | `/maidesite-t2-pro-opiniones` redirige a `/maidesite-t2-pro-plus-opiniones` |
-| `B09TQR3MMM` | `maidesite-s2-pro` | MAIDeSITe S2 Pro 140x70 | 370–490 € | `/maidesite-s2-pro-opiniones` (plantilla), `/flexispot-vs-maidesite` |
+| `B09TQR3MMM` | `maidesite-s2-pro` | MAIDeSITe S2 Pro 140x70 | 380–480 € | `/maidesite-s2-pro-opiniones` (plantilla), `/flexispot-vs-maidesite` |
 | `B09R746JHX` | `flexispot-160x80` | FLEXISPOT 160x80 | 350–470 € | `/flexispot-160x80-opiniones` (plantilla), `/flexispot-vs-maidesite` |
-| `B0CQNV8WBS` | `ergear-marco` | ErGear marco 2 motores | 140–180 € | `/ergear-marco-opiniones` (plantilla) |
-| `B08DXZ6JJ5` | `maidesite-t1` | MAIDeSITe T1 (marco) | 150–210 € | `/maidesite-t1-opiniones` (plantilla) |
-| `B083T9Z4SG` | `maidesite-t2-pro-dual` | MAIDeSITe T2 Pro (marco) | 250–340 € | `/maidesite-t2-pro-dual-opiniones` (plantilla) |
-| `B087JF3B5S` | `maidesite-t2-pro-plus` | MAIDeSITe T2 Pro Plus (marco) | 290–390 € | `/maidesite-t2-pro-plus-opiniones` (plantilla) |
+| `B0CQNV8WBS` | `ergear-marco` | ErGear marco 2 motores | 150–190 € | `/ergear-marco-opiniones` (plantilla) |
+| `B08DXZ6JJ5` | `maidesite-t1` | MAIDeSITe T1 (marco) | 150–200 € | `/maidesite-t1-opiniones` (plantilla) |
+| `B083T9Z4SG` | `maidesite-t2-pro-dual` | MAIDeSITe T2 Pro (marco) | 260–330 € | `/maidesite-t2-pro-dual-opiniones` (plantilla) |
+| `B087JF3B5S` | `maidesite-t2-pro-plus` | MAIDeSITe T2 Pro Plus (marco) | 290–370 € | `/maidesite-t2-pro-plus-opiniones` (plantilla) |
 
 Los activos salen además en la home, en `/mejor-escritorio-elevable` y en
 `/comparador`.
@@ -92,6 +92,12 @@ si hay menos de 10 ventas en 30 días, y entonces se vuelve a mirar a mano.
    (±15 % sobre el precio visto, redondeado a la decena) y pon
    `precio_verificado` a la fecha de hoy, **siempre**, en `AAAA-MM-DD`. Los
    tres campos van juntos; `null` en los tres retira la franja.
+   **El 9/12/2026** se recalcularon con el historial de Keepa: media de 90 y
+   180 días del precio de producto nuevo, −10 % / +10 %, redondeado a la
+   decena. Los datos están en el proyecto de Claude
+   («elevable-keepa-2026-12-09»), no en el repositorio, que es público. Quedan
+   fuera el FLEXISPOT 140x70 (su franja real lo pasaría de B a C), el EG1
+   (revisar el ASIN) y el FEZIBO (sin oferta ahora).
 4. Si un modelo cambia de franja al moverse el precio, su posición y sus
    alternativas cambian solas. Revisa que su titular siga siendo cierto.
 5. Si este mes se ha cambiado contenido de verdad (precios, textos, modelos,
