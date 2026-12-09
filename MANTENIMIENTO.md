@@ -21,7 +21,7 @@ Si al leer esto la tabla no coincide con el JSON, manda el JSON.
 | `B0CV4V22XL` | `songmics-160` | SONGMICS 160x70 | 120–160 € | `/songmics-160-opiniones` (plantilla) |
 | `B0CKVPZ93G` | `devoko-160` | ~~Devoko 160x70~~ retirado el 24/09/2026 (sucesor `songmics-160`) | — | — |
 | `B0CDLBJ1VW` | `sanodesk-140` | SANODESK 140x60 | 140–180 € | `/sanodesk-140-opiniones` (plantilla) |
-| `B0G4MLM62V` | `flexispot-eg1` | FLEXISPOT EG1 (marco; hasta el 2/12/2026, `B084KW7N8C`, que se quedó sin oferta destacada) | 100–140 € | `/flexispot-eg1-opiniones` (plantilla; `/flexispot-e7-opiniones` redirige), `/flexispot-vs-maidesite` |
+| `B0G4MLM62V` | `flexispot-eg1` | FLEXISPOT EG1 (marco; hasta el 2/12/2026, `B084KW7N8C`, que se quedó sin oferta destacada; las 8 variantes subieron a 166–190 € y el 9/12 dejó de ser el marco con anticolisión más asequible) | 150–210 € | `/flexispot-eg1-opiniones` (plantilla; `/flexispot-e7-opiniones` redirige), `/flexispot-vs-maidesite` |
 | `B0DG2VTCXS` | `maidesite-t2-pro-max` | ~~MAIDeSITe T2 Pro MAX~~ retirado el 25/09/2026 (sucesor `maidesite-t2-pro-plus`) | — | `/maidesite-t2-pro-opiniones` redirige a `/maidesite-t2-pro-plus-opiniones` |
 | `B09TQR3MMM` | `maidesite-s2-pro` | MAIDeSITe S2 Pro 140x70 | 380–480 € | `/maidesite-s2-pro-opiniones` (plantilla), `/flexispot-vs-maidesite` |
 | `B09R746JHX` | `flexispot-160x80` | FLEXISPOT 160x80 | 350–470 € | `/flexispot-160x80-opiniones` (plantilla), `/flexispot-vs-maidesite` |
@@ -96,8 +96,8 @@ si hay menos de 10 ventas en 30 días, y entonces se vuelve a mirar a mano.
    180 días del precio de producto nuevo, −10 % / +10 %, redondeado a la
    decena. Los datos están en el proyecto de Claude
    («elevable-keepa-2026-12-09»), no en el repositorio, que es público. Quedan
-   fuera el FLEXISPOT 140x70 (su franja real lo pasaría de B a C), el EG1
-   (revisar el ASIN) y el FEZIBO (sin oferta ahora).
+   fuera el FLEXISPOT 140x70 (su franja real lo pasaría de B a C) y el
+   FEZIBO (sin oferta ahora). El EG1 va en un cambio aparte.
 4. Si un modelo cambia de franja al moverse el precio, su posición y sus
    alternativas cambian solas. Revisa que su titular siga siendo cierto.
 5. Si este mes se ha cambiado contenido de verdad (precios, textos, modelos,
