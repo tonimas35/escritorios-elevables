@@ -541,5 +541,11 @@
     "tipo": "baja",
     "slug": "flexispot-160x80",
     "motivo": "Nota 6,8, por debajo del mínimo de 7,5 (METODO.md §4). En el barrido de octubre no hay un escritorio completo de 250 a 500 € que cumpla los requisitos y lo sustituya: el FLEXISPOT 120x80 de doble motor es de su misma familia (mismas 949 valoraciones y 70 kg). Su ficha lleva al MAIDeSITe S2 Pro, el otro de su franja."
+  },
+  {
+    "fecha": "2026-12-09",
+    "tipo": "correccion",
+    "slug": "flexispot-eg1",
+    "motivo": "Revisión de precios del 9/12 con el historial de 180 días: todas las variantes del EG1 han subido y su franja de 100–140 € ya no se corresponde con el precio real. Nueva franja 150–210 €; sigue en marcos hasta 250 €, pero vuelve a gama media y su nota baja de 9,1 a 8,2. Ya no es el marco más asequible de los que declaran anticolisión: se corrige esa frase donde aparecía."
   }
 ]
