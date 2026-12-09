@@ -87,11 +87,11 @@ test("el registro de cambios solo admite slugs del catálogo", () => {
 });
 
 test("avisa de franjas con más de cinco modelos", () => {
-  // La franja B tiene 5 modelos desde el 22/10/2026; se reactiva uno de
-  // sus retirados: 5 + 1 = 6.
+  // La franja B tiene 4 modelos desde el 9/12/2026 (el FLEXISPOT 140x70
+  // pasó a C); se reactivan dos de sus retirados: 4 + 2 = 6.
   const c = structuredClone(real);
   for (const p of Object.values(c)) {
-    if (p.slug === "vasagle-160") {
+    if (p.slug === "vasagle-160" || p.slug === "devoko-160") {
       p.disponible = true;
       p.estado = "activo";
     }
