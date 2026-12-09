@@ -47,7 +47,7 @@ test("franja de precio incompleta es error", () => {
 });
 
 test("franja con mínimo mayor que máximo es error", () => {
-  const c = catalogoCon("flexispot-eg1", (p) => (p.precio_min = 250));
+  const c = catalogoCon("flexispot-eg1", (p) => (p.precio_min = 300));
   assert.match(errores(c).join("\n"), /precio_min mayor que precio_max/);
 });
 

@@ -44,8 +44,8 @@ test("reproduce las notas del catálogo verificado el 24/09/2026", () => {
     "vasagle-100": 9.3,
     "ergear-120": 8.9,
     "maidesite-s2-pro": 8.9,
-    // 9,1 del 24/10 al 9/12/2026, con la franja de 100–140 € en gama de
-    // entrada. Con la de 150–210 € vuelve a gama media (METODO.md §5).
+    // 9,1 del 24/10 al 9/12/2026, con la franja en 100–140 € (gama de
+    // entrada). El 9/12 vuelve a 150–210 € según Keepa, y a gama media.
     "flexispot-eg1": 8.2,
     "songmics-160": 8.1,
     "devoko-120": 8,
