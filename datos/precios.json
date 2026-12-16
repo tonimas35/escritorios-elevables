@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-16",
   "acceso": true,
   "modelos": [
     {
@@ -79,9 +79,9 @@
       "nombre": "ErGear Marco de Escritorio Elevable Eléctrico con 2 Motores",
       "franja": "150-190",
       "franja_verificada": "2026-12-09",
-      "estado": "no_encontrado",
-      "stock": "sin oferta",
-      "vendedor": null
+      "estado": "dentro",
+      "stock": "IN_STOCK",
+      "vendedor": "BSQ Technology EU"
     },
     {
       "asin": "B08DXZ6JJ5",
