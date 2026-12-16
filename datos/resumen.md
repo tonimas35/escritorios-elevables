@@ -1,33 +1,33 @@
 # Analítica de elevable.es · 2026-12-16
 
 ## Search Console (2026-11-17 a 2026-12-14)
-- Clics: 71 · Impresiones: 3145
+- Clics: 72 · Impresiones: 3201
 
 | Página | Clics | Impr. | Posición |
 |---|---|---|---|
-| /mejor-escritorio-elevable | 11 | 318 | 6.8 |
+| /mejor-escritorio-elevable | 11 | 333 | 7.0 |
 | /flexispot-vs-maidesite | 9 | 172 | 5.3 |
-| / | 8 | 549 | 15.2 |
-| /escritorio-elevable-barato | 7 | 185 | 8.2 |
-| /maidesite-t2-pro-plus-opiniones | 7 | 156 | 8.5 |
+| / | 8 | 563 | 15.5 |
+| /escritorio-elevable-barato | 7 | 188 | 8.2 |
+| /maidesite-t2-pro-plus-opiniones | 7 | 157 | 8.6 |
 | /black-friday-escritorio-elevable | 6 | 159 | 9.1 |
-| /calculadora-altura | 5 | 222 | 6.3 |
-| /sanodesk-vs-flexispot | 4 | 85 | 6.6 |
+| /calculadora-altura | 5 | 228 | 6.3 |
+| /sanodesk-vs-flexispot | 5 | 87 | 6.5 |
 | /ergear-120-opiniones | 3 | 111 | 8.0 |
-| /maidesite-t2-pro-dual-opiniones | 2 | 42 | 9.9 |
-| /vasagle-100-opiniones | 2 | 143 | 8.7 |
+| /maidesite-t2-pro-dual-opiniones | 2 | 43 | 10.4 |
+| /vasagle-100-opiniones | 2 | 145 | 8.7 |
 | http://elevable.es/ | 1 | 3 | 5.7 |
-| /devoko-120-opiniones | 1 | 172 | 7.6 |
-| /ergear-160-opiniones | 1 | 85 | 7.1 |
-| /fezibo-opiniones | 1 | 47 | 8.8 |
+| /devoko-120-opiniones | 1 | 175 | 7.6 |
+| /ergear-160-opiniones | 1 | 86 | 7.0 |
+| /fezibo-opiniones | 1 | 49 | 8.7 |
 
 | Consulta | Clics | Impr. | Posición |
 |---|---|---|---|
-| mejor escritorio elevable | 3 | 26 | 9.0 |
+| mejor escritorio elevable | 3 | 30 | 14.8 |
 | añade los precios | 1 | 1 | 2.0 |
 | escritorio elevable 160x70 | 1 | 4 | 18.0 |
 | maidesite t2 plus | 1 | 4 | 7.3 |
-| maidesite t2 pro plus | 1 | 45 | 9.1 |
+| maidesite t2 pro plus | 1 | 46 | 9.2 |
 | mejores alternativas | 1 | 1 | 3.0 |
 | sanodesk vs flexispot | 1 | 10 | 3.9 |
 | standing desk black friday | 1 | 2 | 9.5 |

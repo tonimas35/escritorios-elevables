@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T02:16:25.118Z",
+  "generado": "2026-12-16T17:09:51.402Z",
   "gsc": {
     "periodo": {
       "inicio": "2026-11-17",
@@ -248,6 +248,15 @@
         "impressions": 68,
         "ctr": 0.04411764705882353,
         "position": 10.632352941176471
+      },
+      {
+        "keys": [
+          "2026-12-14"
+        ],
+        "clicks": 1,
+        "impressions": 56,
+        "ctr": 0.017857142857142856,
+        "position": 15.410714285714286
       }
     ],
     "por_pagina": [
@@ -256,9 +265,9 @@
           "https://elevable.es/mejor-escritorio-elevable"
         ],
         "clicks": 11,
-        "impressions": 318,
-        "ctr": 0.03459119496855346,
-        "position": 6.783018867924528
+        "impressions": 333,
+        "ctr": 0.03303303303303303,
+        "position": 7.033033033033033
       },
       {
         "keys": [
@@ -274,27 +283,27 @@
           "https://elevable.es/"
         ],
         "clicks": 8,
-        "impressions": 549,
-        "ctr": 0.014571948998178506,
-        "position": 15.193078324225866
+        "impressions": 563,
+        "ctr": 0.014209591474245116,
+        "position": 15.504440497335702
       },
       {
         "keys": [
           "https://elevable.es/escritorio-elevable-barato"
         ],
         "clicks": 7,
-        "impressions": 185,
-        "ctr": 0.03783783783783784,
-        "position": 8.194594594594594
+        "impressions": 188,
+        "ctr": 0.03723404255319149,
+        "position": 8.24468085106383
       },
       {
         "keys": [
           "https://elevable.es/maidesite-t2-pro-plus-opiniones"
         ],
         "clicks": 7,
-        "impressions": 156,
-        "ctr": 0.04487179487179487,
-        "position": 8.51923076923077
+        "impressions": 157,
+        "ctr": 0.044585987261146494,
+        "position": 8.554140127388536
       },
       {
         "keys": [
@@ -310,18 +319,18 @@
           "https://elevable.es/calculadora-altura"
         ],
         "clicks": 5,
-        "impressions": 222,
-        "ctr": 0.02252252252252252,
-        "position": 6.27027027027027
+        "impressions": 228,
+        "ctr": 0.021929824561403508,
+        "position": 6.271929824561403
       },
       {
         "keys": [
           "https://elevable.es/sanodesk-vs-flexispot"
         ],
-        "clicks": 4,
-        "impressions": 85,
-        "ctr": 0.047058823529411764,
-        "position": 6.635294117647059
+        "clicks": 5,
+        "impressions": 87,
+        "ctr": 0.05747126436781609,
+        "position": 6.505747126436781
       },
       {
         "keys": [
@@ -337,18 +346,18 @@
           "https://elevable.es/maidesite-t2-pro-dual-opiniones"
         ],
         "clicks": 2,
-        "impressions": 42,
-        "ctr": 0.047619047619047616,
-        "position": 9.880952380952381
+        "impressions": 43,
+        "ctr": 0.046511627906976744,
+        "position": 10.418604651162791
       },
       {
         "keys": [
           "https://elevable.es/vasagle-100-opiniones"
         ],
         "clicks": 2,
-        "impressions": 143,
-        "ctr": 0.013986013986013986,
-        "position": 8.685314685314685
+        "impressions": 145,
+        "ctr": 0.013793103448275862,
+        "position": 8.744827586206895
       },
       {
         "keys": [
@@ -364,36 +373,36 @@
           "https://elevable.es/devoko-120-opiniones"
         ],
         "clicks": 1,
-        "impressions": 172,
-        "ctr": 0.005813953488372093,
-        "position": 7.587209302325581
+        "impressions": 175,
+        "ctr": 0.005714285714285714,
+        "position": 7.611428571428571
       },
       {
         "keys": [
           "https://elevable.es/ergear-160-opiniones"
         ],
         "clicks": 1,
-        "impressions": 85,
-        "ctr": 0.011764705882352941,
-        "position": 7.0588235294117645
+        "impressions": 86,
+        "ctr": 0.011627906976744186,
+        "position": 6.988372093023256
       },
       {
         "keys": [
           "https://elevable.es/fezibo-opiniones"
         ],
         "clicks": 1,
-        "impressions": 47,
-        "ctr": 0.02127659574468085,
-        "position": 8.76595744680851
+        "impressions": 49,
+        "ctr": 0.02040816326530612,
+        "position": 8.714285714285715
       },
       {
         "keys": [
           "https://elevable.es/flexispot-eg1-opiniones"
         ],
         "clicks": 1,
-        "impressions": 38,
-        "ctr": 0.02631578947368421,
-        "position": 9.131578947368421
+        "impressions": 39,
+        "ctr": 0.02564102564102564,
+        "position": 8.948717948717949
       },
       {
         "keys": [
@@ -409,9 +418,9 @@
           "https://elevable.es/songmics-160-opiniones"
         ],
         "clicks": 1,
-        "impressions": 86,
-        "ctr": 0.011627906976744186,
-        "position": 11.453488372093023
+        "impressions": 87,
+        "ctr": 0.011494252873563218,
+        "position": 11.436781609195402
       },
       {
         "keys": [
@@ -427,9 +436,9 @@
           "https://elevable.es/bases-elevables"
         ],
         "clicks": 0,
-        "impressions": 52,
+        "impressions": 54,
         "ctr": 0,
-        "position": 16.384615384615387
+        "position": 17.574074074074073
       },
       {
         "keys": [
@@ -445,9 +454,9 @@
           "https://elevable.es/ergear-marco-opiniones"
         ],
         "clicks": 0,
-        "impressions": 34,
+        "impressions": 35,
         "ctr": 0,
-        "position": 8.911764705882353
+        "position": 8.857142857142858
       },
       {
         "keys": [
@@ -463,9 +472,9 @@
           "https://elevable.es/flexispot-140x70-opiniones"
         ],
         "clicks": 0,
-        "impressions": 90,
+        "impressions": 91,
         "ctr": 0,
-        "position": 11.322222222222223
+        "position": 11.296703296703297
       },
       {
         "keys": [
@@ -508,27 +517,27 @@
           "https://elevable.es/que-escritorio-elevable-comprar"
         ],
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 11,
         "ctr": 0,
-        "position": 22.7
+        "position": 29.181818181818183
       },
       {
         "keys": [
           "https://elevable.es/sanodesk-140-opiniones"
         ],
         "clicks": 0,
-        "impressions": 227,
+        "impressions": 229,
         "ctr": 0,
-        "position": 8.51101321585903
+        "position": 8.510917030567686
       },
       {
         "keys": [
           "https://elevable.es/woltu-80-opiniones"
         ],
         "clicks": 0,
-        "impressions": 23,
+        "impressions": 24,
         "ctr": 0,
-        "position": 13.217391304347826
+        "position": 13.041666666666666
       }
     ],
     "por_consulta": [
@@ -537,9 +546,9 @@
           "mejor escritorio elevable"
         ],
         "clicks": 3,
-        "impressions": 26,
-        "ctr": 0.11538461538461539,
-        "position": 9.038461538461538
+        "impressions": 30,
+        "ctr": 0.1,
+        "position": 14.8
       },
       {
         "keys": [
@@ -573,9 +582,9 @@
           "maidesite t2 pro plus"
         ],
         "clicks": 1,
-        "impressions": 45,
-        "ctr": 0.022222222222222223,
-        "position": 9.066666666666666
+        "impressions": 46,
+        "ctr": 0.021739130434782608,
+        "position": 9.173913043478262
       },
       {
         "keys": [
@@ -744,9 +753,9 @@
           "devoko"
         ],
         "clicks": 0,
-        "impressions": 36,
+        "impressions": 37,
         "ctr": 0,
-        "position": 8.305555555555555
+        "position": 8.35135135135135
       },
       {
         "keys": [
@@ -834,9 +843,9 @@
           "elevable"
         ],
         "clicks": 0,
-        "impressions": 121,
+        "impressions": 125,
         "ctr": 0,
-        "position": 9.413223140495868
+        "position": 9.816
       },
       {
         "keys": [
@@ -996,9 +1005,9 @@
           "escritorio elevable"
         ],
         "clicks": 0,
-        "impressions": 125,
+        "impressions": 126,
         "ctr": 0,
-        "position": 26.312
+        "position": 26.404761904761905
       },
       {
         "keys": [
@@ -1185,9 +1194,9 @@
           "escritorios elevables"
         ],
         "clicks": 0,
-        "impressions": 58,
+        "impressions": 59,
         "ctr": 0,
-        "position": 22.448275862068964
+        "position": 22.322033898305083
       },
       {
         "keys": [
@@ -1491,9 +1500,9 @@
           "mejores escritorios elevables"
         ],
         "clicks": 0,
-        "impressions": 36,
+        "impressions": 42,
         "ctr": 0,
-        "position": 7.444444444444445
+        "position": 9.19047619047619
       },
       {
         "keys": [
@@ -1509,9 +1518,9 @@
           "mejores mesas elevables"
         ],
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "ctr": 0,
-        "position": 18.333333333333332
+        "position": 21.75
       },
       {
         "keys": [
@@ -1779,9 +1788,9 @@
           "sanodesk escritorio elevable eléctrico"
         ],
         "clicks": 0,
-        "impressions": 36,
+        "impressions": 37,
         "ctr": 0,
-        "position": 8.777777777777779
+        "position": 8.783783783783784
       },
       {
         "keys": [
@@ -1833,9 +1842,9 @@
           "songmics mesa elevable"
         ],
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 10,
         "ctr": 0,
-        "position": 9.11111111111111
+        "position": 9.2
       },
       {
         "keys": [
@@ -1863,6 +1872,15 @@
         "impressions": 2,
         "ctr": 0,
         "position": 7.5
+      },
+      {
+        "keys": [
+          "tablero elevador"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 48.5
       },
       {
         "keys": [
@@ -1914,9 +1932,9 @@
           "vasagle escritorio eléctrico"
         ],
         "clicks": 0,
-        "impressions": 24,
+        "impressions": 26,
         "ctr": 0,
-        "position": 11.875
+        "position": 11.961538461538462
       },
       {
         "keys": [
@@ -1968,9 +1986,9 @@
           "¿cuáles son los mejores escritorios elevables para personas con dolor de espalda?"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 5,
         "ctr": 0,
-        "position": 3.75
+        "position": 4.8
       },
       {
         "keys": [
