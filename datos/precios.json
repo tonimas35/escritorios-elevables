@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "acceso": true,
   "modelos": [
     {
@@ -43,7 +43,7 @@
       "nombre": "SONGMICS Escritorio Elevable Eléctrico 160x70cm",
       "franja": "120-160",
       "franja_verificada": "2026-12-09",
-      "estado": "debajo",
+      "estado": "dentro",
       "stock": "IN_STOCK",
       "vendedor": "Amazon"
     },
@@ -88,8 +88,8 @@
       "nombre": "MAIDeSITe T1 Marco de Escritorio Elevable Eléctrico de Motor Único",
       "franja": "150-200",
       "franja_verificada": "2026-12-09",
-      "estado": "dentro",
-      "stock": "IN_STOCK",
+      "estado": "encima",
+      "stock": "LEADTIME",
       "vendedor": "Maidesite Office"
     },
     {
