@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "acceso": true,
   "modelos": [
     {
@@ -88,7 +88,7 @@
       "nombre": "MAIDeSITe T1 Marco de Escritorio Elevable Eléctrico de Motor Único",
       "franja": "150-200",
       "franja_verificada": "2026-12-09",
-      "estado": "encima",
+      "estado": "dentro",
       "stock": "LEADTIME",
       "vendedor": "Maidesite Office"
     },
