@@ -23,7 +23,9 @@ const interTight = Inter_Tight({
 });
 
 // Toda la web se regenera cada hora: el precio de hoy viene de la Creators
-// API de Amazon (lib/precios-hoy.ts) y no puede tener más de una hora.
+// API de Amazon (lib/precios-hoy.ts). Se regenera cuando entra alguien, así
+// que tras un rato sin visitas el primero ve la copia anterior, con su hora;
+// el tope es de un día (expireTime en next.config.ts).
 export const revalidate = 3600;
 
 export const metadata: Metadata = {

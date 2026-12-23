@@ -51,3 +51,19 @@ jobs:
             sleep 5
           done
           exit 1
+  # Visita todas las páginas del sitemap para que se regeneren con el precio
+  # de esta mañana antes de que entre nadie: con pocas visitas, el primero
+  # veía el de hacía horas. Dos pasadas: la primera despierta la regeneración
+  # y la segunda deja la copia nueva servida. Sin analítica: no ejecuta el
+  # JavaScript de la página, así que GA4 no lo cuenta.
+  calentar:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          urls=$(curl -fsS https://elevable.es/sitemap.xml | grep -oP '(?<=<loc>)[^<]+')
+          for pasada in 1 2; do
+            for u in $urls; do
+              curl -sS -o /dev/null --max-time 30 -w '%{http_code} %{url_effective}\n' "$u" || true
+            done
+            sleep 20
+          done
