@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import { Fragment } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { getProductBySlug, getAllProducts } from "@/lib/products";
 import { FECHA, FECHA_EN_FRASE, ANIO } from "@/lib/fecha";
+import { rutaFicha } from "@/lib/rutas";
 import { coma, nota } from "@/lib/format";
 import { AffiliateButton } from "@/components/AffiliateButton";
 import { AvisoAfiliadoPagina, AvisoAfiliadoTabla } from "@/components/AvisoAfiliado";
@@ -15,7 +17,7 @@ import { PosicionNota } from "@/components/broadsheet/PosicionNota";
 import { franja, NOMBRE_FRANJA, posicionEnFranja } from "@/lib/nota";
 
 export const metadata: Metadata = {
-  title: `Fezibo escritorio elevable opiniones y review ${ANIO} — ¿Merece la pena?`,
+  title: "Fezibo escritorio elevable 120x60: opiniones, ¿merece la pena?",
   description:
     "Review honesta del Fezibo 120x60, un escritorio elevable eléctrico de gama de entrada. Analizamos si merece la pena, para quién es y para quién no.",
   alternates: { canonical: "/fezibo-opiniones" },
@@ -38,6 +40,8 @@ export default function FeziboReviewPage() {
     .sort(([, a], [, b]) => (pos(a)?.posicion ?? 99) - (pos(b)?.posicion ?? 99));
   const masBarata = disponibles.find(([, p]) => franja(p) === "A" && pos(p)?.posicion === 1);
   const alternatives = [...deSuFranja, ...(masBarata && suFranja !== "A" ? [masBarata] : [])];
+  // Para quien quiera dar el salto: los completos de doble motor de hoy.
+  const doblesCompletos = disponibles.filter(([, p]) => p.incluye_tablero && p.specs.tipo_motor === "doble");
   const enSuFranja = (p: typeof product) => {
     const x = pos(p);
     return x ? `nº ${x.posicion} de ${x.de} · ${NOMBRE_FRANJA[x.franja]}` : "—";
@@ -72,7 +76,7 @@ export default function FeziboReviewPage() {
     },
     {
       q: "¿Qué puedo poner encima del Fezibo?",
-      a: "Un monitor de hasta 27 pulgadas, un portátil, teclado y ratón. Eso son unos 15-20 kg. Hasta ahí va perfecto. Si quieres dos monitores con brazo, un altavoz y una lámpara, te pasas de espacio y probablemente de peso. Para setup dual monitor, necesitas al menos 120 cm de tablero.",
+      a: "Un monitor de hasta 27 pulgadas, un portátil, teclado y ratón. Eso son unos 15-20 kg. Hasta ahí va perfecto. Si quieres dos monitores con brazo, un altavoz y una lámpara, vas justo de sitio: caben con brazo, pero sin espacio para mucho más. Para dos monitores se trabaja mejor con 140 cm de tablero o más.",
     },
     {
       q: "¿El Fezibo es ruidoso?",
@@ -228,14 +232,14 @@ export default function FeziboReviewPage() {
         <div>
           <h3 className="text-lg font-semibold">Para quién SÍ es el Fezibo</h3>
           <p className="mt-2 text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
-            Estudiantes que quieren alternar sentado y de pie mientras estudian. Personas que trabajan desde casa unas horas al día (no jornada completa). Quien quiere probar un escritorio elevable sin gastar de más. Y para espacios pequeños: 120x60 cm cabe en cualquier rincon.
+            Estudiantes que quieren alternar sentado y de pie mientras estudian. Personas que trabajan desde casa unas horas al día (no jornada completa). Quien quiere probar un escritorio elevable sin gastar de más. Y para espacios pequeños: 120x60 cm cabe en cualquier rincón.
           </p>
         </div>
 
         <div>
           <h3 className="text-lg font-semibold">Para quién NO es</h3>
           <p className="mt-2 text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
-            Teletrabajadores a jornada completa que necesitan espacio para dual monitor. Personas altas (más de 1,80 m) que necesitan el escritorio por encima de {coma(s.rango_altura_max_cm)} cm. Quien tenga monitores pesados o un setup de más de 30-40 kg. Y si ya tienes un elevable y quieres mejorar, el salto que se nota es a uno de doble motor, como el FLEXISPOT de 160x80 o el MAIDeSITe S2 Pro, que ya vienen con tablero.
+            Teletrabajadores a jornada completa que necesitan espacio para dual monitor. Personas altas (más de 1,80 m) que necesitan el escritorio por encima de {coma(s.rango_altura_max_cm)} cm. Quien tenga monitores pesados o un setup de más de 30-40 kg. Y si ya tienes un elevable y quieres mejorar, el salto que se nota es a uno de doble motor{doblesCompletos.length > 0 && <>, como el {doblesCompletos.map(([a, p], i) => <Fragment key={a}>{i > 0 && " o el "}<Link href={rutaFicha(p) ?? "/mejor-escritorio-elevable"} className="underline">{p.marca} {p.modelo}</Link></Fragment>)}, con tablero incluido</>}.
           </p>
         </div>
 
