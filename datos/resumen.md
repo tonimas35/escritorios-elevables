@@ -23,21 +23,39 @@
 
 | Consulta | Clics | Impr. | Posición |
 |---|---|---|---|
-| maidesite t2 pro plus | 1 | 30 | 9.8 |
-| sanodesk vs flexispot | 1 | 9 | 4.6 |
-| 120 x 60 | 0 | 1 | 9.0 |
-| 120x60 | 0 | 2 | 2.5 |
-| 140x70 cm | 0 | 1 | 5.0 |
-| 180x80 | 0 | 2 | 8.0 |
-| adjustable desk black friday | 0 | 1 | 1.0 |
-| altura 150 cm | 0 | 1 | 4.0 |
-| altura ajustable | 0 | 1 | 11.0 |
-| base elevable | 0 | 2 | 5.0 |
-| base elevable escritorio | 0 | 1 | 4.0 |
+| elevable | 0 | 144 | 9.7 |
+| escritorio elevable | 0 | 117 | 28.9 |
+| sanodesk | 0 | 84 | 10.0 |
+| escritorios elevables | 0 | 59 | 25.3 |
 | bases elevables | 0 | 58 | 22.6 |
-| black friday escritorio elevable | 0 | 1 | 6.0 |
-| buy cheap standing desk | 0 | 2 | 1.0 |
-| comparar precio | 0 | 1 | 7.0 |
+| vasagle escritorio eléctrico | 0 | 55 | 12.4 |
+| mejores escritorios elevables | 0 | 51 | 10.3 |
+| sanodesk escritorio elevable eléctrico | 0 | 42 | 8.6 |
+| devoko | 0 | 40 | 8.6 |
+| maidesite | 0 | 34 | 5.6 |
+| maidesite t2 pro plus | 1 | 30 | 9.8 |
+| mejor escritorio elevable | 0 | 30 | 14.4 |
+| maidesite vs flexispot | 0 | 14 | 5.1 |
+| vasagle escritorio elevable | 0 | 14 | 9.5 |
+| ergear escritorio elevable | 0 | 13 | 9.2 |
+
+### Esta semana (2026-12-15 a 2026-12-21) y la anterior
+- Esta: 3 clics, 562 impresiones. Anterior: 10 clics, 536 impresiones.
+
+| Página | Clics / impr. / posición | La semana anterior |
+|---|---|---|
+| /mejor-escritorio-elevable | 0 / 123 / 8.7 | 2 / 90 / 8.5 |
+| / | 0 / 112 / 18.4 | 1 / 110 / 21.2 |
+| /vasagle-100-opiniones | 0 / 45 / 12.1 | 0 / 31 / 8.1 |
+| /escritorio-elevable-barato | 0 / 27 / 6.9 | 1 / 27 / 7.7 |
+| /flexispot-vs-maidesite | 1 / 22 / 6.6 | 1 / 20 / 4.7 |
+| /devoko-120-opiniones | 0 / 22 / 7.0 | 0 / 20 / 8.0 |
+| /sanodesk-140-opiniones | 0 / 22 / 8.4 | 0 / 30 / 8.7 |
+| /maidesite-t2-pro-dual-opiniones | 0 / 21 / 6.8 | 0 / 4 / 13.3 |
+| /sanodesk-vs-flexispot | 1 / 19 / 8.3 | 1 / 13 / 10.7 |
+| /ergear-160-opiniones | 1 / 18 / 8.3 | 1 / 15 / 7.1 |
+| /calculadora-altura | 0 / 16 / 7.9 | 1 / 26 / 7.7 |
+| /black-friday-escritorio-elevable | 0 / 12 / 15.0 | 0 / 5 / 46.4 |
 
 ### Sin indexar
 
@@ -67,4 +85,22 @@
 | /maidesite-t2-pro-dual-opiniones | 3 | 1 |
 | /calculadora-altura | 2 | 0 |
 | /ergear-120-opiniones | 2 | 1 |
+
+### Desde asistentes de IA
+- Sesiones: 22 · Eventos clave: 9
+
+| Asistente | Página de entrada | Sesiones | Eventos clave |
+|---|---|---|---|
+| chatgpt.com | /mejor-escritorio-elevable | 7 | 3 |
+| chatgpt.com | / | 3 | 0 |
+| chatgpt.com | /flexispot-140x70-opiniones | 2 | 2 |
+| gemini.google.com | /flexispot-vs-maidesite | 2 | 0 |
+| chatgpt.com | (not set) | 1 | 0 |
+| gemini.google.com | /black-friday-escritorio-elevable | 1 | 2 |
+| gemini.google.com | /escritorio-elevable-barato | 1 | 0 |
+| gemini.google.com | /maidesite-t2-pro-plus-opiniones | 1 | 0 |
+| gemini.google.com | /mejor-escritorio-elevable | 1 | 1 |
+| gemini.google.com | /sanodesk-vs-flexispot | 1 | 0 |
+| perplexity.ai | (not set) | 1 | 0 |
+| perplexity.ai | /mejor-escritorio-elevable | 1 | 1 |
 
