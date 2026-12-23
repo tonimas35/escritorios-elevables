@@ -456,7 +456,7 @@
       "3 años de garantía declarados"
     ],
     "contras": [
-      "El más caro de los de motor simple",
+      "El más caro de los escritorios completos de motor simple",
       "Solo 60 cm de profundidad",
       "60 kg de carga, la más baja del catálogo"
     ],
@@ -985,7 +985,8 @@
       "sistema_anticolision": true,
       "tablero_incluido": false,
       "material_tablero": null,
-      "garantia_anos": 3
+      "garantia_anos": 3,
+      "garantia_estructura_anos": 5
     },
     "categorias": [
       "oficina",
@@ -1053,7 +1054,7 @@
       "oficina"
     ],
     "pros": [
-      "Doble motor en un escritorio completo de gama media",
+      "Doble motor en un escritorio completo",
       "Anticolisión declarada en la ficha",
       "5 años de garantía",
       "4 memorias de altura",
@@ -1065,7 +1066,7 @@
       "La ficha no declara el ruido"
     ],
     "veredicto": "Escritorio completo de 140x70 cm con doble motor, anticolisión, 4 memorias y 5 años de garantía.",
-    "ideal_para": "Quien quiere doble motor y garantía larga en un escritorio completo sin pasar a la gama alta.",
+    "ideal_para": "Quien quiere doble motor y garantía larga en un escritorio completo sin irse a lo más caro del catálogo.",
     "no_es_para": "",
     "define": "",
     "titular": "Doble motor y 5 años de garantía en un 140x70 completo",
@@ -1175,7 +1176,7 @@
     ],
     "pros": [
       "Tablero de 160x80 cm",
-      "4,6 estrellas en Amazon, con el mayor volumen de valoraciones del catálogo",
+      "4,6 estrellas en Amazon, con uno de los mayores volúmenes de valoraciones del catálogo",
       "4 memorias de altura",
       "45 dB: de los más silenciosos que declaran el ruido"
     ],

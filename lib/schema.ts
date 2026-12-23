@@ -28,7 +28,10 @@ export const ORGANIZACION = {
  * son hoy la principal fuente de trafico del sitio y leen datos estructurados,
  * asi que cuanto mas completo sea esto, mejor pueden recomendar el producto.
  */
-export function productSchema(asin: string, p: Product, pageUrl?: string) {
+export function productSchema(asin: string, p: Product, pageUrl?: string, agotado = false) {
+  // `agotado` sale de la Creators API (ver sinStock en lib/amazon-datos.ts):
+  // no se declara en stock lo que la página dice que no se puede comprar.
+  const availability = `https://schema.org/${agotado ? "OutOfStock" : "InStock"}`;
   return {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -56,11 +59,10 @@ export function productSchema(asin: string, p: Product, pageUrl?: string) {
     // sobre 10 que aparece en la ficha.
     // AggregateOffer con lowPrice/highPrice, no Offer con `price`.
     //
-    // El precio exacto sigue sin declararse: Amazon lo cambia a diario, no
-    // tenemos acceso a su API para mantenerlo al dia, y publicar uno obsoleto
-    // hace que Google retire el rich result por discrepancia. Lo que si se
-    // puede declarar es la franja, porque es exactamente lo que el lector ve
-    // en la pagina, con su fecha de verificacion. Google exige que lo
+    // El precio exacto sigue sin declararse aunque la pagina lo ensene desde
+    // el 3/12/2026: Google guarda lo declarado durante dias y Amazon exige que
+    // cada precio vaya con su hora. Se declara la franja, que el lector ve en
+    // la pagina como precio habitual. Google exige que lo
     // declarado se corresponda con lo visible, y aqui se corresponde.
     //
     // AggregateOffer ademas describe lo que este sitio es —un comparador que
@@ -80,13 +82,13 @@ export function productSchema(asin: string, p: Product, pageUrl?: string) {
             lowPrice: p.precio_min,
             highPrice: p.precio_max,
             offerCount: 1,
-            availability: "https://schema.org/InStock",
+            availability,
             url: affiliateLink(asin),
           }
         : {
             "@type": "Offer",
             priceCurrency: "EUR",
-            availability: "https://schema.org/InStock",
+            availability,
             url: affiliateLink(asin),
           },
     // Solo lo que declara la ficha del fabricante: un dato en null no se

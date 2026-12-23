@@ -11,29 +11,32 @@ import { productSchema } from "@/lib/schema";
 import type { Product } from "@/lib/types";
 import { Cta } from "@/components/broadsheet/Cta";
 import { Afiliado } from "@/components/broadsheet/Afiliado";
+import { PrecioHoy } from "@/components/broadsheet/PrecioHoy";
 import { Firma } from "@/components/broadsheet/Firma";
 
 /**
- * Black Friday 2026 (SEO-PLAN.md §0, P5): cómo saber si la oferta de un
- * escritorio elevable es de verdad.
+ * Ofertas de escritorios elevables: cómo saber si una rebaja es de verdad
+ * (SEO-PLAN.md §0, P5). Nació para el Black Friday de 2026 y desde el
+ * 23/12/2026 sirve todo el año: rebajas de enero, Prime Day y el siguiente
+ * Black Friday. La URL no cambia, que ya está indexada.
  *
- * La página no anuncia descuentos: no sabemos cuáles habrá. Lo que aporta es
- * la referencia que Amazon no da, la franja en la que vimos cada modelo, con
- * su fecha. El precio solo aparece en el formato de `franjaPrecio()`
- * (CLAUDE.md, «Precios») y las notas no se comparan entre franjas
- * (METODO.md §5). Las franjas son de finales de octubre a propósito: una
- * revisión de la semana anterior al Black Friday ya recogería las rebajas
- * previas. Se revisan de nuevo el 2/12, y la página se actualiza sola.
+ * La página no anuncia descuentos: no sabemos cuáles habrá. Aporta la
+ * referencia que Amazon no da: el precio de hoy (`PrecioHoy`, de la Creators
+ * API, con su hora) frente a la franja en la que el modelo suele estar
+ * (CLAUDE.md, «Precios»). Las notas no se comparan entre franjas (METODO.md
+ * §5). Antes de cada campaña se revisa BLACK_FRIDAY y nada más.
  */
 
 const SITE = "https://elevable.es";
 const RUTA = "/black-friday-escritorio-elevable";
+/** El próximo: cuarto viernes de noviembre y el lunes siguiente. */
+const BLACK_FRIDAY = { anio: 2027, viernes: "26 de noviembre", lunes: "29 de noviembre" };
 const ORDEN_FRANJAS: Franja[] = ["A", "B", "C", "M1", "M2"];
 
 export const metadata: Metadata = {
-  title: "Escritorio elevable en Black Friday 2026: cómo saber si la oferta es real",
+  title: "Escritorio elevable en oferta: Black Friday y rebajas, sin trampas",
   description:
-    "El precio de referencia de cada escritorio elevable del catálogo, con la fecha en que lo comprobamos, para saber en Black Friday si una oferta en Amazon es una rebaja de verdad o su precio de siempre.",
+    "El precio de cada escritorio elevable frente a su precio habitual en Amazon, para saber en rebajas, Prime Day o Black Friday si una oferta es de verdad o su precio de siempre.",
   alternates: { canonical: RUTA },
 };
 
@@ -60,17 +63,17 @@ export default function BlackFridayPage() {
     {
       titulo: "Por debajo de su franja",
       texto:
-        "Es más barato que cuando lo comprobamos: una rebaja de verdad. Si el modelo encaja con lo que necesitas, es el momento.",
+        "Es más barato de lo que suele estar: una rebaja de verdad. Si el modelo encaja con lo que necesitas, es el momento.",
     },
     {
       titulo: "Dentro de su franja",
       texto:
-        "Es un precio que ya tenía antes, aunque lleve etiqueta de oferta. No es un mal precio, pero tampoco hay prisa.",
+        "Es su precio de siempre, aunque lleve etiqueta de oferta. No es un mal precio, pero tampoco hay prisa.",
     },
     {
       titulo: "Por encima de su franja",
       texto:
-        "Está más caro que cuando lo comprobamos. Espera, o mira otro modelo de la misma franja.",
+        "Está más caro de lo que suele estar. Espera, o mira otro modelo de la misma franja.",
     },
   ];
 
@@ -86,9 +89,9 @@ export default function BlackFridayPage() {
         "En Amazon, el mismo escritorio puede venderlo la propia Amazon, la marca u otra tienda. Mira «Enviado por» y «Vendido por» antes de pagar: de eso dependen el plazo de entrega y cómo se gestiona una devolución o una garantía.",
     },
     {
-      titulo: "Las devoluciones de noviembre",
+      titulo: "El plazo de devolución",
       texto:
-        "Amazon suele ampliar el plazo de devolución de las compras de final de año. Compruébalo en la página de pago antes de comprar: un escritorio elevable pesa y abulta, y conviene saber hasta cuándo puedes devolverlo.",
+        "Amazon suele ampliarlo en las compras de final de año. Compruébalo en la página de pago antes de comprar: un escritorio elevable pesa y abulta, y conviene saber hasta cuándo puedes devolverlo.",
     },
     {
       titulo: "No subas de gama por un descuento",
@@ -106,26 +109,26 @@ export default function BlackFridayPage() {
 
   const faqItems: { q: string; a: string }[] = [
     {
-      q: "¿Cuándo es el Black Friday de 2026?",
-      a: "El viernes 27 de noviembre de 2026. El Cyber Monday es el lunes 30 de noviembre. Amazon suele adelantar parte de sus ofertas a los días anteriores.",
+      q: `¿Cuándo es el Black Friday de ${BLACK_FRIDAY.anio}?`,
+      a: `El viernes ${BLACK_FRIDAY.viernes} de ${BLACK_FRIDAY.anio}, y el Cyber Monday, el lunes ${BLACK_FRIDAY.lunes}. Amazon suele adelantar parte de sus ofertas a los días anteriores. Antes están las rebajas de enero y las de verano, y Prime Day.`,
     },
     {
       q: "¿Cómo sé si una oferta de escritorio elevable es buena?",
-      a: "Compara el precio que ves en Amazon con la franja en la que vimos el modelo, que aparece en esta página junto a la fecha en que la comprobamos. Por debajo de la franja, es una rebaja de verdad. Dentro, es un precio que ya tenía antes.",
+      a: "Compara el precio de hoy con la franja en la que suele estar el modelo, que aparece en esta página. Por debajo de la franja, es una rebaja de verdad. Dentro, es su precio de siempre.",
     },
     {
-      q: "¿Merece la pena esperar al Black Friday para comprar un escritorio elevable?",
-      a: "Si no tienes prisa, esperar no cuesta nada. Si lo necesitas ya, comprarlo dentro de su franja es pagar su precio normal, no un mal precio. No sabemos de antemano qué modelos rebajará Amazon.",
+      q: "¿Merece la pena esperar a las rebajas o al Black Friday para comprar un escritorio elevable?",
+      a: "Si hoy está dentro de su franja y lo necesitas, cómpralo: es su precio normal, no un mal precio. Si está por encima, espera. No sabemos de antemano qué modelos rebajará Amazon ni cuándo.",
     },
     {
-      q: "¿Qué escritorio elevable comprar en Black Friday?",
+      q: "¿Qué escritorio elevable comprar en oferta?",
       a: `Primero decide cuánto quieres gastar, porque cada modelo se mide contra lo que se puede esperar por su precio. ${primeros
         .map(({ p, pos }) => `En ${NOMBRE_FRANJA[pos!.franja].toLowerCase()}, el primero es el ${nombre(p)} (nota ${nota(p.puntuacion.total)}).`)
         .join(" ")}`,
     },
     {
       q: "¿De cuándo son los precios de referencia?",
-      a: "De finales de octubre, a propósito. Amazon empieza a rebajar los días anteriores al Black Friday, y una franja tomada esos días ya incluiría las ofertas. Cada franja lleva la fecha en que se comprobó. Las revisamos de nuevo después del Cyber Monday.",
+      a: "La franja habitual sale del historial de precios de los últimos meses en Amazon, no de un solo día, para que una oferta puntual no la mueva. El precio de hoy lo da la propia Amazon y lleva la hora en que lo consultamos. Si Amazon no nos lo da, solo se ve la franja, con la fecha en que se comprobó.",
     },
   ];
 
@@ -136,7 +139,7 @@ export default function BlackFridayPage() {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Inicio", item: SITE },
-          { "@type": "ListItem", position: 2, name: "Black Friday", item: `${SITE}${RUTA}` },
+          { "@type": "ListItem", position: 2, name: "Ofertas y Black Friday", item: `${SITE}${RUTA}` },
         ],
       },
       {
@@ -178,19 +181,19 @@ export default function BlackFridayPage() {
           Nº 01 · La respuesta corta
           ============================================================ */}
       <section className="bs-contenido bs-seccion">
-        <p className="bs-kicker">Nº 01 · Black Friday 2026</p>
+        <p className="bs-kicker">Nº 01 · Ofertas, rebajas y Black Friday</p>
         <h1 className="bs-h1" style={{ marginTop: 14, maxWidth: "24ch" }}>
-          Escritorio elevable en Black Friday: cómo saber si la oferta{" "}
+          Escritorio elevable en oferta: cómo saber si la rebaja{" "}
           <span className="bs-fluor">es real</span>
         </h1>
         <p className="bs-standfirst" style={{ maxWidth: "54ch", marginTop: 18 }}>
-          El Black Friday es el viernes 27 de noviembre. Antes de comprar,
-          compara el precio que veas en Amazon con la franja en la que vimos
-          cada modelo: si está por debajo, es una rebaja de verdad; si está
-          dentro, es su precio de siempre con etiqueta de oferta.
+          En rebajas, en Prime Day o en Black Friday, compara el precio de hoy
+          con el habitual de cada modelo: si está por debajo, es una rebaja de
+          verdad; si está dentro, es su precio de siempre con etiqueta de
+          oferta.
         </p>
         <p style={{ fontSize: 14, marginTop: 14, color: "var(--bs-neutro-700)" }}>
-          Actualizado en {FECHA_EN_FRASE}.{fechaFranjas && ` ${fechaFranjas}`} Son de antes de las rebajas previas al Black Friday, a propósito, para que sirvan de referencia del precio normal de cada modelo.
+          Actualizado en {FECHA_EN_FRASE}.{fechaFranjas && ` ${fechaFranjas}`} Son el precio normal de cada modelo, según su historial de los últimos meses.
         </p>
 
         <div
@@ -226,11 +229,11 @@ export default function BlackFridayPage() {
         <div className="bs-filete-seccion" style={{ paddingTop: 28 }}>
           <p className="bs-kicker">Nº 02 · Precios de referencia</p>
           <h2 className="bs-h2" style={{ marginTop: 12 }}>
-            La franja de cada modelo, para comparar con la oferta
+            El precio de cada modelo, frente al habitual
           </h2>
           <p className="bs-cuerpo" style={{ marginTop: 12, maxWidth: "62ch", color: "var(--bs-neutro-800)" }}>
-            Ordenados por franja y, dentro de cada una, por nota. Abre el
-            enlace, mira el precio de ese momento y compáralo con la franja.
+            Ordenados por franja y, dentro de cada una, por nota. El precio
+            cambia a lo largo del día: compruébalo en Amazon antes de pagar.
           </p>
 
           {grupos.map((g) => (
@@ -265,9 +268,7 @@ export default function BlackFridayPage() {
                             {" "}· nota {nota(p.puntuacion.total)}
                           </span>
                         </h4>
-                        <p className="bs-afiliado bs-afiliado-mini" style={{ marginTop: 6 }}>
-                          {franjaPrecio(p)}
-                        </p>
+                        <PrecioHoy producto={p} style={{ marginTop: 6 }} />
                       </div>
                       <Cta asin={asinDe.get(p.slug)!} mini />
                     </div>
@@ -314,7 +315,7 @@ export default function BlackFridayPage() {
         <div className="bs-filete-seccion" style={{ paddingTop: 28 }}>
           <p className="bs-kicker">Nº 04 · Preguntas frecuentes</p>
           <h2 className="bs-h2" style={{ marginTop: 12 }}>
-            Black Friday, en corto
+            Las ofertas, en corto
           </h2>
           <div className="flex flex-col" style={{ gap: "var(--bs-hueco-bloques)", marginTop: 36 }}>
             {faqItems.map((f) => (

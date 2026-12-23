@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { leerItem } from "./amazon-datos.ts";
+import { leerItem, sinOferta, sinStock } from "./amazon-datos.ts";
 
 // Forma real de la respuesta de la Creators API (3/12/2026), con importes de ejemplo.
 const item = {
@@ -49,4 +49,13 @@ test("sin ofertas nuevas no hay precio, y nunca se usa la de segunda mano", () =
   assert.equal(d.precio, null);
   assert.equal(d.ranking, null);
   assert.deepEqual(d.imagenes, []);
+});
+
+test("un modelo que Amazon no devuelve, o agotado, cuenta como sin stock; con precio, no", () => {
+  assert.equal(sinStock(sinOferta("t")), true);
+  assert.equal(sinOferta("t").consultado, "t");
+  assert.equal(sinStock({ ...leerItem(item, "t"), stock: "OUT_OF_STOCK" }), true);
+  assert.equal(sinStock(leerItem(item, "t")), false);
+  // Se envía más tarde, pero se puede comprar.
+  assert.equal(sinStock({ ...leerItem(item, "t"), stock: "AVAILABLE_DATE" }), false);
 });

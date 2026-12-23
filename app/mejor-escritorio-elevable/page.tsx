@@ -13,6 +13,7 @@ import {
   exclusion,
   franjaCorta,
   garantia,
+  garantiasDeclaradas,
   motorCorto,
   notaFranjas,
   publicable,
@@ -108,7 +109,7 @@ export default function MejorEscritorioPage() {
     { title: "Estabilidad: importa más de lo que crees", text: "De pie, el tablero está mucho más alto y cualquier vibración se amplifica. Si la pantalla tiembla al teclear, te cansas la vista. El doble motor y una estructura robusta ayudan. En los baratos hay que aceptar algo de movimiento." },
     { title: "Ruido: ojo si haces videollamadas", text: `No todas las fichas lo declaran. Las que sí: entre ${rango(ruidos(simples))} dB los de un motor y entre ${rango(ruidos(dobles))} dB los de doble motor. Si cambias de altura durante una llamada, se oye.` },
     { title: "Rango de altura: ojo si eres alto", text: `Los de un motor del catálogo suben hasta entre ${rango(alturas(simples))} cm; los de doble motor, entre ${rango(alturas(dobles))} cm. Si eres alto y trabajas de pie, un escritorio que se queda corto te obliga a encorvarte. El que más sube es el ${masAlto.marca} ${masAlto.modelo}, hasta ${coma(masAlto.specs.rango_altura_max_cm)} cm.`, enlace: { texto: "Calcula la altura que necesitas", href: "/calculadora-altura" } },
-    { title: "Garantía y postventa", text: "Pocas fichas declaran los años: el MAIDeSITe S2 Pro da cinco; los Flexispot, cinco en la estructura y tres en el motor; el SANODESK, tres. En el resto cuenta la garantía legal. Si puedes elegir, más años siempre: tiene electrónica y partes móviles." },
+    { title: "Garantía y postventa", text: `No todas las fichas declaran los años. Las que sí: ${garantiasDeclaradas(productos)}. En el resto cuenta la garantía legal. Si puedes elegir, más años siempre: tiene electrónica y partes móviles.` },
     { title: "Anticolisión: no te la juegues", text: `Para el motor si detecta un obstáculo al bajar. Sin anticolisión, el motor sigue y puede romper cajones o el propio mecanismo.${anticolisionBarato ? ` Entre los que vienen con tablero, el más asequible que la declara es el ${anticolisionBarato.marca} ${anticolisionBarato.modelo}.` : ""} Si la ficha no la menciona, no des por hecho que la tiene.` },
   ];
 
@@ -135,7 +136,7 @@ export default function MejorEscritorioPage() {
     },
     {
       q: "¿Qué garantía tienen?",
-      a: "En España la garantía legal mínima son tres años para cualquier producto nuevo, así que ese es el suelo de todo el catálogo. Por encima de eso, el MAIDeSITe S2 Pro declara cinco años, y los Flexispot, cinco en la estructura y tres en el motor. Varias fichas de Amazon no dicen cuántos años dan: en esos casos cuenta la legal.",
+      a: `En España la garantía legal mínima son tres años para cualquier producto nuevo, así que ese es el suelo de todo el catálogo. Lo que declaran las fichas: ${garantiasDeclaradas(productos)}. Las demás no dicen cuántos años dan: en esos casos cuenta la legal.`,
     },
     {
       q: "¿Se nota mucho la diferencia entre la gama de entrada y la alta?",

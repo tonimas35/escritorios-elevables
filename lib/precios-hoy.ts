@@ -1,6 +1,6 @@
 import { unstable_cache } from "next/cache";
 import catalogo from "@/data/productos.json";
-import { leerItem, type DatoAmazon, type Item } from "./amazon-datos";
+import { leerItem, sinOferta, type DatoAmazon, type Item } from "./amazon-datos";
 
 export type { DatoAmazon, PrecioHoy } from "./amazon-datos";
 
@@ -11,7 +11,10 @@ export type { DatoAmazon, PrecioHoy } from "./amazon-datos";
  * fotos del listado.
  *
  * - Se pide una vez por hora para todo el catálogo (unstable_cache) y la web
- *   se regenera cada hora (revalidate en app/layout.tsx).
+ *   se regenera cada hora si hay visitas (revalidate en app/layout.tsx). El
+ *   primero que entra tras horas sin visitas ve la copia anterior, así que
+ *   next.config.ts pone un tope de un día (expireTime) y el workflow
+ *   «Precios» visita todas las páginas dos veces cada mañana.
  * - Amazon solo deja enseñar precios que vienen de su API, con la fecha y la
  *   hora al lado: por eso cada dato lleva `consultado`.
  * - Nunca se guarda en el repositorio. Si faltan las credenciales, Amazon
@@ -58,11 +61,12 @@ async function pedirDatos(): Promise<Record<string, DatoAmazon>> {
     const consultado = new Date().toISOString();
     const salida: Record<string, DatoAmazon> = {};
     for (let i = 0; i < asins.length; i += 10) {
+      const lote = asins.slice(i, i + 10);
       const r = await fetch(API, {
         method: "POST",
         headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json", "x-marketplace": MARKETPLACE },
         body: JSON.stringify({
-          itemIds: asins.slice(i, i + 10),
+          itemIds: lote,
           itemIdType: "ASIN",
           marketplace: MARKETPLACE,
           partnerTag: "escritoriosel-21",
@@ -72,7 +76,11 @@ async function pedirDatos(): Promise<Record<string, DatoAmazon>> {
       });
       if (!r.ok) return {};
       const datos = await r.json();
-      for (const item of (datos?.itemsResult?.items ?? []) as Item[]) {
+      const items = (datos?.itemsResult?.items ?? []) as Item[];
+      // Ningún artículo en todo el lote es un fallo de la API, no diez agotados.
+      if (!items.length) return {};
+      for (const asin of lote) salida[asin] = sinOferta(consultado);
+      for (const item of items) {
         if (item.asin) salida[item.asin] = leerItem(item, consultado);
       }
     }

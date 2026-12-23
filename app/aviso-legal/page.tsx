@@ -31,14 +31,14 @@ export default function AvisoLegalPage() {
         <h2>Afiliación con Amazon</h2>
         <p>
           Este sitio web participa en el Programa de Afiliados de Amazon EU, un
-          programa de publicidad para afiliados disenado para ofrecer a sitios
+          programa de publicidad para afiliados diseñado para ofrecer a sitios
           web un modo de obtener comisiones por publicidad, publicitando e
           incluyendo enlaces a Amazon.es.
         </p>
         <p>
-          Como asociado de Amazon, obtenemos ingresos por las compras adscritas
-          que cumplen los requisitos aplicables. Esto significa que si haces
-          click en uno de nuestros enlaces y compras un producto en Amazon,
+          En calidad de Afiliado de Amazon, obtenemos ingresos por las compras
+          adscritas que cumplen los requisitos aplicables. Esto significa que si haces
+          clic en uno de nuestros enlaces y compras un producto en Amazon,
           nosotros recibimos una pequeña comisión sin ningún coste adicional
           para ti.
         </p>
@@ -50,15 +50,23 @@ export default function AvisoLegalPage() {
 
         <h2>Precios y disponibilidad</h2>
         <p>
-          Los precios mostrados en este sitio web son orientativos y pueden
-          variar en Amazon.es. Verificamos los precios periodicamente, pero no
-          podemos garantizar que sean exactos en el momento de tu compra.
-          Consulta siempre el precio final en Amazon antes de comprar.
+          Los precios y la disponibilidad de los productos corresponden a la
+          fecha y la hora que se indican y pueden cambiar. A la compra se le
+          aplica el precio y la disponibilidad que aparezcan en Amazon.es en el
+          momento de hacerla.
+        </p>
+        <p>
+          La franja de precio habitual es orientativa: resume en qué precios se
+          ha movido cada producto y lleva la fecha en que la comprobamos.
+        </p>
+        <p>
+          Parte del contenido que aparece en este sitio procede de Amazon. Se
+          ofrece tal cual y puede cambiar o retirarse en cualquier momento.
         </p>
 
         <h2>Contenido</h2>
         <p>
-          La información proporcionada en este sitio tiene caracter informativo.
+          La información proporcionada en este sitio tiene carácter informativo.
           Nos esforzamos por mantener la información actualizada y precisa, pero
           no garantizamos la exactitud completa de todos los datos.
         </p>

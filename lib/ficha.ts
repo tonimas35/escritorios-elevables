@@ -214,6 +214,30 @@ export function metaFila(p: Product): string {
   return [motorCorto(p), carga(p), recorrido(p), `${coma(p.rating)}★`].join(" · ");
 }
 
+/**
+ * Qué garantía declara cada marca, en una frase: "cinco años, los MAIDeSITe
+ * T1, T2 Pro y S2 Pro; …". Se calcula del catálogo porque escrita a mano se
+ * quedó atrás con las altas de octubre (atribuía los cinco años a un solo
+ * modelo). Los que no la declaran no se nombran.
+ */
+export function garantiasDeclaradas(productos: Product[]): string {
+  const enLista = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} y ${xs.at(-1)}`);
+  const grupos = new Map<string, Product[]>();
+  const orden = (p: Product) => Math.max(p.specs.garantia_anos ?? 0, p.specs.garantia_estructura_anos ?? 0) * 100 + (p.specs.garantia_anos ?? 0);
+  for (const p of [...productos].filter((q) => q.specs.garantia_anos !== null).sort((a, b) => orden(b) - orden(a))) {
+    const marco = garantiaMarco(p);
+    const clave = marco !== null ? `${marco} años en la estructura y ${p.specs.garantia_anos} en el motor` : `${p.specs.garantia_anos} años`;
+    grupos.set(clave, [...(grupos.get(clave) ?? []), p]);
+  }
+  return [...grupos]
+    .map(([clave, ps]) => {
+      const marcas = new Map<string, string[]>();
+      for (const p of ps) marcas.set(p.marca, [...(marcas.get(p.marca) ?? []), p.modelo]);
+      return `${clave}, ${enLista([...marcas].map(([m, mods]) => `${mods.length > 1 ? "los" : "el"} ${m} ${enLista(mods)}`))}`;
+    })
+    .join("; ");
+}
+
 export interface Duda {
   pregunta: string;
   parrafos: string[];
@@ -260,11 +284,7 @@ export function dudas(catalogo: [string, Product][]): Duda[] {
   };
 
   const cargaMinConTablero = Math.min(...conTablero.map((p) => p.specs.peso_max_carga_kg));
-  const cargasMarcos = marcos
-    .map((p) => p.specs.peso_max_carga_kg)
-    .sort((a, b) => a - b)
-    .map((c) => `${c}`)
-    .join(" y ");
+  const cargaMaxMarcos = Math.max(...marcos.map((p) => p.specs.peso_max_carga_kg));
 
   // ¿Son los marcos los de mas carga y mas recorrido del catalogo?
   const porCarga = [...ps].sort((a, b) => b.specs.peso_max_carga_kg - a.specs.peso_max_carga_kg);
@@ -277,20 +297,20 @@ export function dudas(catalogo: [string, Product][]): Duda[] {
     marcos.every((m) => porCarga.slice(0, marcos.length).includes(m)) &&
     marcos.every((m) => porRecorrido.slice(0, marcos.length).includes(m));
 
-  const nombresMarcos = marcos.map((p) => `${p.marca} ${p.modelo}`).join(" y ");
+  const nombresMarcos = enLista(marcos.map((p) => `${p.marca} ${p.modelo}`));
 
   return [
     {
       pregunta: "¿Cuánta carga necesito de verdad?",
       parrafos: [
         `En el catálogo la carga declarada va de ${Math.min(...cargas)} a ${Math.max(...cargas)} kg, y el dato incluye todo lo que apoyes encima —el tablero también, si el modelo es solo marco. Un monitor, un portátil y accesorios no se acercan a los ${cargaMinConTablero} kg del modelo con tablero más modesto de la lista.`,
-        `La carga solo decide de verdad en dos casos: tablero grueso a medida o dos monitores con brazo. Ahí es donde tienen sentido los ${cargasMarcos} kg de los marcos.`,
+        `La carga solo decide de verdad en dos casos: tablero grueso a medida o dos monitores con brazo. Ahí es donde tienen sentido los marcos que llegan a ${cargaMaxMarcos} kg.`,
       ],
     },
     {
       pregunta: "¿Marco solo o con tablero?",
       parrafos: [
-        `${conTablero.length} de los ${ps.length} modelos vienen con tablero. Los ${marcos.length} que no —${nombresMarcos}—${marcosArriba ? " son también los más capaces en carga y recorrido:" : ":"} pagas estructura y eliges tú medidas, grosor y acabado.`,
+        `${conTablero.length} de los ${ps.length} modelos vienen con tablero. Con los ${marcos.length} que no (${nombresMarcos}) pagas solo la estructura y eliges tú las medidas, el grosor y el acabado del tablero.${marcosArriba ? " Son también los más capaces en carga y recorrido." : ""}`,
         "El tablero aparte es un coste que no publicamos porque no lo controlamos: depende del tablero que elijas. Súmalo antes de comparar un marco con una mesa completa, o la comparación no es honesta.",
       ],
       enlace: {

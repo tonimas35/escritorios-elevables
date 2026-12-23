@@ -28,7 +28,7 @@ export function fechaCorta(iso: string): string {
  * sitemap y la fecha visible de todo el sitio: se cambia a mano cuando se
  * toca contenido de verdad.
  */
-export const REVISION = "2026-12-09";
+export const REVISION = "2026-12-23";
 
 /**
  * Año de los títulos («mejores escritorios elevables de 2026»). Sale de

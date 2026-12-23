@@ -1,6 +1,7 @@
 import type React from "react";
 import { franjaCorta, franjaPrecio } from "@/lib/ficha";
 import { getProductBySlug } from "@/lib/products";
+import { sinStock } from "@/lib/amazon-datos";
 import { precioHoy } from "@/lib/precios-hoy";
 import type { Product } from "@/lib/types";
 
@@ -57,11 +58,17 @@ export async function PrecioHoy({
   const cuando = `a las ${hhmm} del ${dia}`;
   const habitual = franjaCorta(producto);
 
-  if (hoy.stock === "OUT_OF_STOCK" || hoy.precio === null) {
+  if (sinStock(hoy) || hoy.precio === null) {
     return (
       <p className={clase} style={style}>
-        <strong>Agotado ahora mismo en Amazon.es</strong> (consultado {cuando}).
+        <strong>{hoy.stock === "OUT_OF_STOCK" ? "Agotado" : "Sin oferta"} ahora mismo en Amazon.es</strong> (consultado {cuando}).
         {habitual && ` Precio habitual: ${habitual}.`}
+        {ficha && (
+          <>
+            {" "}
+            <a href="#alternativas">Mira las alternativas</a>.
+          </>
+        )}
       </p>
     );
   }

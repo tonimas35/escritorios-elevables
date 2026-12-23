@@ -7,9 +7,10 @@ no cambian), dónde aparece cada modelo y qué hay que revisar cada cuánto.
 
 Si al leer esto la tabla no coincide con el JSON, manda el JSON.
 
-## El catálogo: 13 modelos activos y 3 retirados
+## El catálogo: 16 modelos activos y 4 retirados
 
-Última revisión de precios: **30/09/2026** (la de octubre toca el 15/10).
+Última revisión de precios: **9/12/2026** (la siguiente, el 15/01/2027). El
+23/12 los 16 estaban dentro de su franja.
 
 | ASIN | slug | Modelo | Franja | Ficha propia |
 |---|---|---|---|---|
@@ -24,11 +25,15 @@ Si al leer esto la tabla no coincide con el JSON, manda el JSON.
 | `B0G4MLM62V` | `flexispot-eg1` | FLEXISPOT EG1 (marco; hasta el 2/12/2026, `B084KW7N8C`, que se quedó sin oferta destacada; las 8 variantes subieron a 166–190 € y el 9/12 dejó de ser el marco con anticolisión más asequible) | 150–210 € | `/flexispot-eg1-opiniones` (plantilla; `/flexispot-e7-opiniones` redirige), `/flexispot-vs-maidesite` |
 | `B0DG2VTCXS` | `maidesite-t2-pro-max` | ~~MAIDeSITe T2 Pro MAX~~ retirado el 25/09/2026 (sucesor `maidesite-t2-pro-plus`) | — | `/maidesite-t2-pro-opiniones` redirige a `/maidesite-t2-pro-plus-opiniones` |
 | `B09TQR3MMM` | `maidesite-s2-pro` | MAIDeSITe S2 Pro 140x70 | 380–480 € | `/maidesite-s2-pro-opiniones` (plantilla), `/flexispot-vs-maidesite` |
-| `B09R746JHX` | `flexispot-160x80` | FLEXISPOT 160x80 | 350–470 € | `/flexispot-160x80-opiniones` (plantilla), `/flexispot-vs-maidesite` |
+| `B09R746JHX` | `flexispot-160x80` | ~~FLEXISPOT 160x80~~ retirado el 22/10/2026 (sucesor `maidesite-s2-pro`) | — | `/flexispot-160x80-opiniones` redirige a `/maidesite-s2-pro-opiniones`; sigue como referencia en `/sanodesk-vs-flexispot` |
 | `B0CQNV8WBS` | `ergear-marco` | ErGear marco 2 motores | 150–190 € | `/ergear-marco-opiniones` (plantilla) |
 | `B08DXZ6JJ5` | `maidesite-t1` | MAIDeSITe T1 (marco) | 150–200 € | `/maidesite-t1-opiniones` (plantilla) |
 | `B083T9Z4SG` | `maidesite-t2-pro-dual` | MAIDeSITe T2 Pro (marco) | 260–330 € | `/maidesite-t2-pro-dual-opiniones` (plantilla) |
 | `B087JF3B5S` | `maidesite-t2-pro-plus` | MAIDeSITe T2 Pro Plus (marco) | 290–370 € | `/maidesite-t2-pro-plus-opiniones` (plantilla) |
+| `B0727PTRVL` | `flexispot-e1-pro` | FLEXISPOT E1 Pro (marco) | 160–220 € | `/flexispot-e1-pro-opiniones` (plantilla) |
+| `B0D9B2ST4N` | `flexispot-140x70` | FLEXISPOT 140x70 doble motor | 260–340 € | `/flexispot-140x70-opiniones` (plantilla) |
+| `B0GQKLHPZZ` | `woltu-80` | WOLTU 80x48 | 70–100 € | `/woltu-80-opiniones` (plantilla) |
+| `B0FQBQFZR5` | `ergear-160` | ErGear 160x80 | 120–150 € | `/ergear-160-opiniones` (plantilla) |
 
 Los activos salen además en la home, en `/mejor-escritorio-elevable` y en
 `/comparador`.
@@ -53,8 +58,8 @@ Tres campos del JSON gobiernan el reparto. Conviene saberlo antes de tocarlos:
   interruptor para dar de baja algo sin borrarlo. Lo que **no** apaga son las
   fichas propias de la tabla de arriba, que buscan el modelo por su `slug`.
 - **`precio`** — **no se publica en ninguna parte, pero segmenta las páginas.**
-  `/escritorio-elevable-barato` muestra los de `precio < 220` (hoy, nueve de los
-  doce) y `/mejor-escritorio-elevable` reparte en premium (`> 300`), medio
+  `/escritorio-elevable-barato` muestra los de `precio < 220` (hoy, doce de los
+  dieciséis) y `/mejor-escritorio-elevable` reparte en premium (`> 300`), medio
   (`150–300`) y entrada (`< 150`). Si alguien lo borra pensando que sobra porque
   ahora publicamos franjas, esas páginas se rompen sin dar ningún error.
 - **La nota** — ordena el ranking en todas las listas. Ya no está en el JSON:
@@ -95,8 +100,9 @@ si hay menos de 10 ventas en 30 días, y entonces se vuelve a mirar a mano.
    **El 9/12/2026** se recalcularon con el historial de Keepa: media de 90 y
    180 días del precio de producto nuevo, −10 % / +10 %, redondeado a la
    decena. Los datos están en el proyecto de Claude
-   («elevable-keepa-2026-12-09»), no en el repositorio, que es público. Queda
-   fuera el FEZIBO (sin oferta ahora). El EG1 (150–210 €) y el FLEXISPOT
+   («elevable-keepa-2026-12-09»), no en el repositorio, que es público. Quedó
+   fuera el FEZIBO, que ese día no tenía oferta: vuelve a haberla y se
+   recalcula en la revisión de enero. El EG1 (150–210 €) y el FLEXISPOT
    140x70 (260–340 €, pasa de la franja B a la C) van en cambios aparte.
 4. Si un modelo cambia de franja al moverse el precio, su posición y sus
    alternativas cambian solas. Revisa que su titular siga siendo cierto.
@@ -120,6 +126,10 @@ página dejaría de servir. Por eso:
   modelo sin stock sí se puede retirar.
 - La siguiente revisión, la de diciembre, se hace el 2/12 con los precios ya
   sin ofertas.
+- Desde el 23/12/2026 la página sirve todo el año y enseña el precio de hoy
+  frente al habitual. Antes de cada noviembre solo hay que cambiar la
+  constante `BLACK_FRIDAY` con el año y las fechas; las de 2027 (26 y 29 de
+  noviembre) ya están.
 
 ### Cada trimestre (3–4 h, enero, abril, julio y octubre): barrido de mercado
 
@@ -173,19 +183,28 @@ necesita visto bueno antes de entrar.
 **El tamaño del catálogo lo decide lo que puedes mantener a mano, no el
 mercado.** Cinco por franja como máximo y 20 en total. Rotar antes que acumular.
 
-## La API de Publicidad de Productos: descartada
+## La API de Amazon (Creators API): en uso desde el 1/12/2026
 
-Resolvería a la vez los puntos de precio, disponibilidad y specs: los datos
-vendrían de Amazon en tiempo real y desaparecería la revisión manual.
+Da el precio de hoy, el stock, las ofertas y las fotos (`lib/precios-hoy.ts`)
+y la comprobación diaria de franjas (`scripts/precios-amazon.ts`). Las
+credenciales son secretos de GitHub y variables de Vercel que creó Toni.
 
-**No se puede usar.** Amazon exige **10 ventas aptas en los últimos 30 días**
-para obtener el acceso *y para mantenerlo*. En septiembre de 2026 el sitio hace
-unas 3 ventas al mes. Pedirla ahora sería que la cortaran a los pocos días.
+**Amazon exige 10 ventas aptas en los últimos 30 días para mantenerla.** Las
+27 de noviembre salen de esa ventana entre finales de diciembre y principios
+de enero, así que lo normal es que el acceso se corte por esas fechas si no
+hay ventas nuevas. **No hay que hacer nada ese día:**
 
-Si algún día se llega a 10 ventas mensuales, merece la pena retomarlo: son
-~15–40 pedidos al mes, o sea 200–300 € de comisión, y a esa altura el
-mantenimiento manual ya duele. Ojo entonces con una obligación del acuerdo:
-los precios que vengan de la API hay que **refrescarlos cada 24 horas**, lo que
-exige una tarea programada, no un script que se ejecuta cuando uno se acuerda.
+- La web vuelve sola a la franja con su fecha, el título de las fichas pasa de
+  «precio hoy» a «precio habitual» y ningún precio viejo se queda puesto.
+- `datos/precios.json` dice `acceso: false`. Desde ese momento la revisión
+  mensual de precio y stock se vuelve a hacer a mano o con Keepa.
+- Cuando vuelva a haber 10 ventas en 30 días, se prueba otra vez: si Amazon
+  devuelve el acceso, la web enseña el precio de hoy sin tocar código.
 
-No volver a investigarlo sin comprobar antes las ventas de los últimos 30 días.
+**Antigüedad del precio.** Las páginas se regeneran cada hora solo si hay
+visitas; `expireTime` (`next.config.ts`) impide servir una de más de un día, que
+es lo que Amazon permite, y el workflow «Precios» las visita todas cada mañana.
+
+**Un modelo que Amazon no devuelve** sale como «Sin oferta ahora mismo» y su
+ficha lleva a las alternativas. Si dura más de 30 días, sale del catálogo
+(METODO.md §4).

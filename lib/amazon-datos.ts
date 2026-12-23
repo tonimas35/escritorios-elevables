@@ -50,6 +50,21 @@ export function aNumero(v: unknown): number | null {
   return Number.isFinite(n) ? n : null;
 }
 
+/**
+ * Lo que se guarda de un modelo que Amazon no devuelve en una consulta que sí
+ * ha ido bien: sin oferta. Sin esto se confundía con «la API no responde» y
+ * la web enseñaba la franja como si se pudiera comprar (marco de ErGear, del
+ * 3 al 15/12/2026).
+ */
+export function sinOferta(consultado: string): DatoAmazon {
+  return { precio: null, stock: null, vendedor: null, oferta: null, minimo30: null, ranking: null, imagenes: [], consultado };
+}
+
+/** Si no se puede comprar ahora: agotado, sin oferta nueva o sin devolver. */
+export function sinStock(d: DatoAmazon): boolean {
+  return d.stock === "OUT_OF_STOCK" || d.precio === null;
+}
+
 /** Convierte un artículo de la API en lo que usa la web. Exportada para los tests. */
 export function leerItem(item: Item, consultado: string): DatoAmazon {
   const listings = (item.offersV2?.listings ?? []).filter((l) => !l.condition?.value || l.condition.value === "New");

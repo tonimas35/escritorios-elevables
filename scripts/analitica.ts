@@ -73,6 +73,8 @@ const dia = (d: number) => new Date(Date.now() - d * 86400000).toISOString().sli
 const gscFin = dia(2);
 const gscIni = dia(29);
 const hoy = dia(0);
+/** Asistentes de IA que mandan visitas, tal como los llama GA4 en la fuente. */
+const ASISTENTES_IA = "chatgpt|openai|gemini|perplexity|copilot|claude\\.ai|mistral|deepseek|grok";
 const errores: string[] = [];
 const datos: Record<string, unknown> = { generado: new Date().toISOString(), gsc: {}, ga4: {} };
 
@@ -82,7 +84,9 @@ try {
   const tk = await token("https://www.googleapis.com/auth/webmasters.readonly");
   const base = `https://searchconsole.googleapis.com/webmasters/v3/sites/${encodeURIComponent(GSC_SITE)}`;
   const consulta = async (dimensions: string[], rowLimit = 250) =>
-    ((await pedir(`${base}/searchAnalytics/query`, tk, { startDate: gscIni, endDate: gscFin, dimensions, rowLimit })) as {
+    consultaEntre(gscIni, gscFin, dimensions, rowLimit);
+  const consultaEntre = async (startDate: string, endDate: string, dimensions: string[], rowLimit = 250) =>
+    ((await pedir(`${base}/searchAnalytics/query`, tk, { startDate, endDate, dimensions, rowLimit })) as {
       rows?: FilaGsc[];
     }).rows ?? [];
   const gsc = datos.gsc as Record<string, unknown>;
@@ -90,6 +94,10 @@ try {
   gsc.por_dia = await consulta(["date"], 40);
   gsc.por_pagina = await consulta(["page"]);
   gsc.por_consulta = await consulta(["query"]);
+  // Dos semanas seguidas de cada página: para ver si un cambio de título o de
+  // texto se nota, que en la ventana de 28 días queda diluido.
+  gsc.semana = { inicio: dia(8), fin: gscFin, por_pagina: await consultaEntre(dia(8), gscFin, ["page"]) };
+  gsc.semana_anterior = { inicio: dia(15), fin: dia(9), por_pagina: await consultaEntre(dia(15), dia(9), ["page"]) };
   gsc.sitemaps = ((await pedir(`${base}/sitemaps`, tk)) as { sitemap?: unknown[] }).sitemap ?? [];
 
   // Estado de indexación de cada URL del sitemap (la API permite 2.000 al día).
@@ -141,6 +149,10 @@ if (!GA4) {
     ga4.por_dia = await informe(["date"], ["sessions", "keyEvents"], { orderBys: [{ dimension: { dimensionName: "date" } }] });
     ga4.por_fuente = await informe(["sessionSource", "sessionMedium"], ["sessions", "keyEvents"]);
     ga4.por_entrada = await informe(["landingPage"], ["sessions", "keyEvents"]);
+    // Visitas que llegan desde un asistente de IA y en qué página entran.
+    ga4.asistentes_ia = await informe(["sessionSource", "landingPage"], ["sessions", "keyEvents"], {
+      dimensionFilter: { filter: { fieldName: "sessionSource", stringFilter: { matchType: "PARTIAL_REGEXP", value: ASISTENTES_IA } } },
+    });
     // Clics a Amazon: el evento affiliate_click de lib/affiliate.ts, con el ASIN en la etiqueta.
     ga4.clics_amazon = await informe(["date", "pagePath"], ["eventCount"], {
       dimensionFilter: { filter: { fieldName: "eventName", stringFilter: { value: "affiliate_click" } } },
@@ -155,8 +167,29 @@ datos.errores = errores;
 // ---------------- Resumen ----------------
 const suma = (xs: Record<string, unknown>[] | undefined, k: string) =>
   (xs ?? []).reduce((s, x) => s + (Number(x[k]) || 0), 0);
-const gsc = datos.gsc as { por_dia?: FilaGsc[]; por_pagina?: FilaGsc[]; por_consulta?: FilaGsc[]; indexacion?: { url: string; veredicto: string; estado: string }[] };
-const ga4 = datos.ga4 as { por_fuente?: Record<string, unknown>[]; por_entrada?: Record<string, unknown>[]; clics_amazon?: Record<string, unknown>[] };
+type Semana = { inicio: string; fin: string; por_pagina: FilaGsc[] };
+const gsc = datos.gsc as { por_dia?: FilaGsc[]; por_pagina?: FilaGsc[]; por_consulta?: FilaGsc[]; indexacion?: { url: string; veredicto: string; estado: string }[]; semana?: Semana; semana_anterior?: Semana };
+const ga4 = datos.ga4 as { por_fuente?: Record<string, unknown>[]; por_entrada?: Record<string, unknown>[]; asistentes_ia?: Record<string, unknown>[]; clics_amazon?: Record<string, unknown>[] };
+/** Las páginas con más impresiones de la semana, junto a la semana anterior. */
+const semanas = (() => {
+  const { semana, semana_anterior } = gsc;
+  if (!semana || !semana_anterior) return [];
+  const total = (s: Semana) => `${s.por_pagina.reduce((n, f) => n + f.clicks, 0)} clics, ${s.por_pagina.reduce((n, f) => n + f.impressions, 0)} impresiones`;
+  const antes = new Map(semana_anterior.por_pagina.map((f) => [f.keys[0], f]));
+  const celda = (f?: FilaGsc) => (f ? `${f.clicks} / ${f.impressions} / ${f.position.toFixed(1)}` : "0 / 0 / —");
+  return [
+    "",
+    `### Esta semana (${semana.inicio} a ${semana.fin}) y la anterior`,
+    `- Esta: ${total(semana)}. Anterior: ${total(semana_anterior)}.`,
+    "",
+    "| Página | Clics / impr. / posición | La semana anterior |",
+    "|---|---|---|",
+    ...[...semana.por_pagina]
+      .sort((a, b) => b.impressions - a.impressions)
+      .slice(0, 12)
+      .map((f) => `| ${f.keys[0].replace(SITE, "") || "/"} | ${celda(f)} | ${celda(antes.get(f.keys[0]))} |`),
+  ];
+})();
 const lineas = [
   `# Analítica de elevable.es · ${hoy}`,
   "",
@@ -169,7 +202,9 @@ const lineas = [
   "",
   "| Consulta | Clics | Impr. | Posición |",
   "|---|---|---|---|",
-  ...(gsc.por_consulta ?? []).slice(0, 15).map((f) => `| ${f.keys[0]} | ${f.clicks} | ${f.impressions} | ${f.position.toFixed(1)} |`),
+  // Casi todas tienen cero clics y Google las da por orden alfabético: por impresiones.
+  ...[...(gsc.por_consulta ?? [])].sort((a, b) => b.impressions - a.impressions).slice(0, 15).map((f) => `| ${f.keys[0]} | ${f.clicks} | ${f.impressions} | ${f.position.toFixed(1)} |`),
+  ...semanas,
   "",
   "### Sin indexar",
   ...((gsc.indexacion ?? []).filter((x) => x.veredicto !== "PASS").map((x) => `- ${x.url.replace(SITE, "") || "/"}: ${x.estado}`) || []),
@@ -190,6 +225,16 @@ const lineas = [
     .sort((a, b) => Number(b.sessions) - Number(a.sessions))
     .slice(0, 12)
     .map((f) => `| ${f.landingPage} | ${f.sessions} | ${f.keyEvents} |`),
+  "",
+  "### Desde asistentes de IA",
+  `- Sesiones: ${suma(ga4.asistentes_ia, "sessions")} · Eventos clave: ${suma(ga4.asistentes_ia, "keyEvents")}`,
+  "",
+  "| Asistente | Página de entrada | Sesiones | Eventos clave |",
+  "|---|---|---|---|",
+  ...(ga4.asistentes_ia ?? [])
+    .sort((a, b) => Number(b.sessions) - Number(a.sessions))
+    .slice(0, 12)
+    .map((f) => `| ${f.sessionSource} | ${f.landingPage} | ${f.sessions} | ${f.keyEvents} |`),
   "",
   errores.length ? `## Errores\n${errores.map((e) => `- ${e}`).join("\n")}` : "",
 ];

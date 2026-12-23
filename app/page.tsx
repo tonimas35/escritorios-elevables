@@ -626,10 +626,10 @@ export default function Home() {
                   redondeada a la baja porque solo puede subir.
                 </li>
                 <li>
-                  <strong>Precios:</strong> solo una franja amplia con la fecha en
-                  que la comprobamos en Amazon, nunca una cifra exacta. Amazon
-                  cambia los precios a diario; el importe del día solo es fiable
-                  allí.
+                  <strong>Precios:</strong> el de hoy lo da Amazon, con la hora
+                  en que lo consultamos, y al lado va la franja en la que suele
+                  estar cada modelo, para saber si es buen momento. Si Amazon no
+                  nos da el de hoy, solo enseñamos la franja con su fecha.
                 </li>
               </ul>
 

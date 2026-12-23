@@ -2,6 +2,13 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /**
+   * Tope de antigüedad de una página guardada: un día. Por defecto es un año,
+   * y con pocas visitas el primero que entraba veía precios de hacía horas o
+   * días. Amazon no deja enseñar datos de su API de más de 24 horas.
+   */
+  expireTime: 86400,
+
+  /**
    * www.elevable.es redirige a elevable.es con un 308 permanente.
    *
    * Google tenia indexada la home *con* www mientras el resto del sitio iba

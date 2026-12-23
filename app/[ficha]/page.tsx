@@ -15,6 +15,7 @@ import Link from "next/link";
 import { Cta } from "@/components/broadsheet/Cta";
 import { PrecioHoy, RankingAmazon } from "@/components/broadsheet/PrecioHoy";
 import { Galeria } from "@/components/broadsheet/Galeria";
+import { sinStock } from "@/lib/amazon-datos";
 import { precioHoy } from "@/lib/precios-hoy";
 import { Afiliado } from "@/components/broadsheet/Afiliado";
 import { Firma } from "@/components/broadsheet/Firma";
@@ -48,23 +49,29 @@ type Props = { params: Promise<{ ficha: string }> };
  * impresiones, posición 8,2 y ningún clic en 28 días) necesitaban un motivo
  * para pulsar. El precio no va en el título ni en la descripción: Google los
  * guarda días y Amazon exige la hora junto a cada precio.
+ *
+ * `conPrecio`: solo promete el precio de hoy si la ficha lo enseña. Si Amazon
+ * quita el acceso a la API, el título dice «precio habitual», que es la
+ * franja, y no engaña.
  */
-function tituloSeo(p: Product): string {
+function tituloSeo(p: Product, conPrecio: boolean): string {
+  const fin = conPrecio ? "opiniones y precio hoy" : "opiniones y precio habitual";
   if (p.incluye_tablero) {
     const medida = `${p.specs.ancho_tablero_cm}x${p.specs.profundidad_tablero_cm}`;
     const modelo = p.modelo.includes(medida) ? p.modelo : `${p.modelo} ${medida}`;
-    return `Escritorio elevable ${p.marca} ${modelo}: opiniones y precio hoy`;
+    return `Escritorio elevable ${p.marca} ${modelo}: ${fin}`;
   }
   const tipo = /marco/i.test(p.modelo) ? "" : ": marco elevable,";
-  return `${p.marca} ${p.modelo}${tipo || ":"} opiniones y precio hoy`;
+  return `${p.marca} ${p.modelo}${tipo || ":"} ${fin}`;
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const f = fichaPorSegmento((await params).ficha);
   if (!f) return {};
   const p = f.producto;
+  const hoy = await precioHoy(f.asin);
   return {
-    title: tituloSeo(p),
+    title: tituloSeo(p, hoy !== null && !sinStock(hoy)),
     description: standfirst(p),
     alternates: { canonical: `/${f.segmento}` },
   };
@@ -120,7 +127,7 @@ export default async function FichaModelo({ params }: Props) {
     <div className="bs-pagina">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify([productSchema(asin, p, ruta), breadcrumb]) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify([productSchema(asin, p, ruta, hoy !== null && sinStock(hoy)), breadcrumb]) }}
       />
 
       {/* ============================================================
@@ -316,7 +323,7 @@ export default async function FichaModelo({ params }: Props) {
       {/* ============================================================
           Alternativas
           ============================================================ */}
-      <section className="bs-contenido bs-seccion">
+      <section id="alternativas" className="bs-contenido bs-seccion" style={{ scrollMarginTop: 80 }}>
         <div className="bs-filete-seccion" style={{ paddingTop: 28 }}>
           <p className="bs-kicker">Alternativas</p>
           <h2 className="bs-h2" style={{ marginTop: 12, fontSize: "var(--bs-h2-ficha)" }}>
@@ -381,7 +388,7 @@ export default async function FichaModelo({ params }: Props) {
               {enFranja
                 ? `Es el número ${enFranja.posicion} de ${enFranja.de} en su franja (${NOMBRE_FRANJA[enFranja.franja].toLowerCase()}), con una nota de ${nota(p.puntuacion.total)} sobre 10. `
                 : `Tiene una nota de ${nota(p.puntuacion.total)} sobre 10. `}
-              Si encaja con lo que buscas, el precio de hoy está en Amazon.
+              Si encaja con lo que buscas, compruébalo en Amazon antes de decidir.
             </p>
           </div>
           <div style={{ flex: "0 1 340px" }}>
