@@ -81,7 +81,6 @@ export function videoAltura(): Video {
   // Hasta qué estatura llegan todos de pie, y desde cuál bajan lo bastante sentado.
   const llegaDePie = Math.max(...ESTATURAS.filter((e) => calculateErgonomicHeight(e).alturaDePie <= subeTodos));
   const bajaSentado = Math.min(...ESTATURAS.filter((e) => calculateErgonomicHeight(e).alturaSentado >= bajaHasta));
-  const coma = (n: number) => String(n).replace(".", ",");
 
   const fotogramas = [
     portada(
