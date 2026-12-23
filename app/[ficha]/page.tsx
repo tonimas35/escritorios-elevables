@@ -71,7 +71,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = f.producto;
   const hoy = await precioHoy(f.asin);
   return {
-    title: tituloSeo(p, hoy !== null && hoy.precio !== null),
+    title: tituloSeo(p, hoy !== null && !sinStock(hoy)),
     description: standfirst(p),
     alternates: { canonical: `/${f.segmento}` },
   };
