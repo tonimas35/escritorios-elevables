@@ -166,6 +166,46 @@ Apuntada para la revisión de los 60 días (24–30/11), con estos límites:
 - Consultas genéricas ("escritorio elevable"): no se persiguen de frente; llegan
   con la autoridad (B5).
 
+### Auditoría interna del 23/12
+
+Encargo de Toni: revisar la web entera y dejar resuelto lo pendiente.
+
+**Cómo está** (28 días hasta el 21–22/12). Google: 48 clics y 2.864
+impresiones, con las 29 páginas indexadas; las impresiones diarias bajaron de
+unas 170 a finales de noviembre a 50–107 en diciembre, con los tres últimos
+días subiendo. GA4: 103 sesiones y 48 clics a Amazon (solo cuenta a quien
+acepta cookies desde el 3/12). Google y directo dan casi todos los clics a
+Amazon; los asistentes de IA, 9 de 22 sesiones. **La mitad de las visitas
+pulsa en Amazon: el cuello de botella sigue siendo cuánta gente llega, no la
+web.**
+
+**Hecho**
+
+- Next 16.5.3: la 16.2.1 tenía fallos de seguridad críticos conocidos.
+- Precio de hoy: tope de un día y visita automática cada mañana (la primera
+  persona veía precios de hacía más de 4 horas); los modelos que Amazon no
+  devuelve ya no se enseñan como si tuvieran oferta; todo preparado para
+  cuando Amazon quite la API (`MANTENIMIENTO.md`).
+- Textos que se habían quedado viejos: la página de Black Friday (ahora vale
+  todo el año), metodología, home, garantías de la guía, baratos, Fezibo, aviso
+  legal y cuatro frases del catálogo.
+- Enlaces internos a IKEA (tenía uno) y a ofertas (dos), desde el pie.
+- Imagen para compartir en todas las páginas: no había ninguna.
+- Enlace a respirable.es en el pie, para que Google la rastree.
+- El resumen diario de analítica separa las visitas de asistentes de IA y
+  compara cada página con la semana anterior.
+- `/llms.txt` pide enlazar la ficha al citar.
+
+| Idea | Decisión | Motivo |
+|---|---|---|
+| Medir el CTR de los títulos del 3/12 | **Hacer** (12/1) | El 15/12 no se podía: la ventana de 28 días mezclaba antes y después. Ya hay comparación por semanas; se evita Navidad |
+| Modelos nuevos con Keepa (E7 incluido) | **Hacer** (barrido de enero; la prueba de Keepa acaba el 9/1) | Necesita el PC de Toni encendido |
+| MAIDeSITe S2 Pro | **Hacer** (barrido de enero) | Tiene 73 valoraciones y METODO.md §3 pide 100: sale o se le busca sustituto en la franja C |
+| Subir `REVISION` a 2027 | **Hacer** (revisión del 15/1) | Cambia el año de los títulos; solo con contenido revisado de verdad |
+| Registrar en el servidor las visitas de los bots de IA | **Más adelante** | Pide un secreto nuevo que crea Toni, ensucia GA4 y no trae ventas; los asistentes ya pueden leerlo todo (`robots.txt`) |
+| Vender o cobrar por el tráfico de agentes de IA | **Descartar** | Sin volumen que cobrar; lo que rinde es que citen con enlace a la ficha |
+| Páginas nuevas | **Más adelante** | Sigue la pausa del 24/11 hasta que Toni diga |
+
 ### Auditoría SEO del 3/12, de cara a Navidad y 2027
 
 **Datos:** Search Console a 1/12, GA4 a 2/12, Afiliados a 2/12 y Semrush
