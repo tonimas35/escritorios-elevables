@@ -14,18 +14,21 @@ import { ProsConsBox } from "@/components/ProsConsBox";
 import { CompactRatings } from "@/components/CompactRatings";
 import { FadeIn } from "@/components/FadeIn";
 import { productSchema, itemListSchema } from "@/lib/schema";
+import type { Product } from "@/lib/types";
+
+/** Los de la página: disponibles y por debajo de 220 € de referencia. */
+const esBarato = (p: Product) => p.disponible && p.precio < 220;
 
 export const metadata: Metadata = {
   title: `Mejores escritorios elevables baratos ${ANIO}`,
-  description:
-    "Los 6 mejores escritorios elevables baratos en Amazon. Comparativa actualizada de la gama de entrada. Analizamos calidad, motor, estabilidad y garantía.",
+  description: `Los ${getAllProducts().filter(([, p]) => esBarato(p)).length} escritorios elevables más baratos que recomendamos en Amazon, con y sin tablero: motor, carga, garantía, precio y qué sacrificas en cada uno.`,
   alternates: { canonical: "/escritorio-elevable-barato" },
 };
 
 
 export default function EscritorioBaratoPage() {
   const cheapProducts = getAllProducts()
-    .filter(([, p]) => p.disponible && p.precio < 220)
+    .filter(([, p]) => esBarato(p))
     .sort(([, a], [, b]) => b.puntuacion.total - a.puntuacion.total);
 
   // Las notas de gamas distintas no se comparan (METODO.md §5): el que se
@@ -69,9 +72,9 @@ export default function EscritorioBaratoPage() {
   // el que mas carga aguanta.
   const dobleMasBarato = [...dobles].sort((a, b) => medio(a) - medio(b))[0];
   const hayCompletoDobleBarato = baratos.some((p) => p.incluye_tablero && p.specs.tipo_motor === "doble");
-  const cargaEg1 = todos.find((p) => p.slug === "flexispot-eg1")?.specs.peso_max_carga_kg ?? 0;
+  const cargaMejorMarco = mejorMarco?.specs.peso_max_carga_kg ?? 0;
   const marcoFuerte = baratos
-    .filter((p) => !p.incluye_tablero && p.specs.peso_max_carga_kg > cargaEg1)
+    .filter((p) => !p.incluye_tablero && p.specs.peso_max_carga_kg > cargaMejorMarco)
     .sort((a, b) => b.specs.peso_max_carga_kg - a.specs.peso_max_carga_kg)[0];
 
   const breadcrumbSchema = {
@@ -262,7 +265,7 @@ export default function EscritorioBaratoPage() {
       <FadeIn>
         <div className="mt-12 max-w-3xl" style={{ color: 'var(--text-secondary)' }}>
           <h2 className="text-2xl mb-4 heading-accent" style={{  color: 'var(--text-primary)' }}>
-            Como elegir un escritorio elevable barato (sin arrepentirte)
+            Cómo elegir un escritorio elevable barato (sin arrepentirte)
           </h2>
           <div className="space-y-4 text-sm leading-relaxed">
             <p>
@@ -279,11 +282,11 @@ export default function EscritorioBaratoPage() {
       <FadeIn>
         <div className="mt-8 max-w-3xl p-6 rounded-lg" style={{ background: 'var(--bg-secondary)' }}>
           <h3 className="text-lg font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>
-            Que sacrificas por el precio (hablando claro)
+            Qué sacrificas por el precio (hablando claro)
           </h3>
           <div className="space-y-3 text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
             <p>
-              Motor simple va sobrado para un setup normal. Lo que notas es la estabilidad a máxima altura: si mides 1.85 m, hay algo de vibración lateral al escribir de pie. No dramatica, pero perceptible.
+              Motor simple va sobrado para un setup normal. Lo que notas es la estabilidad a máxima altura: si mides 1,85 m, hay algo de vibración lateral al escribir de pie. No es dramática, pero perceptible.
             </p>
             <p>
               Los tableros baratos son de aglomerado o madera de ingeniería. El ruido{ruidosBaratos.length > 0 && <> (los que lo declaran dan entre {rango(ruidosBaratos)} dB)</>} se nota en una habitación en silencio, pero solo mientras cambias de altura.
@@ -317,7 +320,7 @@ export default function EscritorioBaratoPage() {
                   <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-4">
                     {[
                       { label: "Motor", value: product.specs.tipo_motor === 'doble' ? 'Doble' : 'Simple' },
-                      { label: "Carga max", value: `${product.specs.peso_max_carga_kg} kg` },
+                      { label: "Carga máx.", value: `${product.specs.peso_max_carga_kg} kg` },
                       { label: "Tablero", value: product.incluye_tablero ? `${product.specs.ancho_tablero_cm}x${product.specs.profundidad_tablero_cm} cm` : "Sin tablero" },
                     ].map((spec) => (
                       <div key={spec.label} className="p-2 rounded" style={{ background: 'var(--bg-secondary)' }}>
@@ -371,7 +374,17 @@ export default function EscritorioBaratoPage() {
               <strong style={{ color: 'var(--text-primary)' }}>El punto dulce:</strong> memorias de altura, tableros de 120-140 cm y, si la ficha la declara, anticolisión. Para teletrabajo estándar, cualquiera de estos cumple.
             </p>
             <p>
-              <strong style={{ color: 'var(--text-primary)' }}>Si ya tienes tablero:</strong> el marco Flexispot EG1, con cinco años de garantía en la estructura. {marcoFuerte && (
+              <strong style={{ color: 'var(--text-primary)' }}>Si ya tienes tablero:</strong>{" "}
+              {mejorMarco && (
+                <>
+                  el{" "}
+                  <Link href={rutaFicha(mejorMarco) ?? "/bases-elevables"} className="underline" style={{ color: 'var(--verde-estructura)' }}>
+                    {mejorMarco.marca} {mejorMarco.modelo}
+                  </Link>
+                  , el nº 1 de los {NOMBRE_FRANJA.M1.toLowerCase()}{garantiaFrase(mejorMarco) && `, con ${garantiaFrase(mejorMarco)}`}.
+                </>
+              )}
+              {marcoFuerte && (
                 <>
                   {" "}Y si necesitas más carga, el{" "}
                   <Link href={rutaFicha(marcoFuerte) ?? "/mejor-escritorio-elevable"} className="underline" style={{ color: 'var(--verde-estructura)' }}>
@@ -393,13 +406,16 @@ export default function EscritorioBaratoPage() {
           </h3>
           <div className="space-y-2 text-sm">
             <p>
-              <Link href="/black-friday-escritorio-elevable" className="underline" style={{ color: 'var(--verde-estructura)' }}>Escritorio elevable en Black Friday</Link> — La franja de precio de cada modelo, para saber si una oferta es una rebaja de verdad.
+              <Link href="/black-friday-escritorio-elevable" className="underline" style={{ color: 'var(--verde-estructura)' }}>Ofertas de escritorios elevables</Link> — El precio de hoy de cada modelo frente al habitual, para saber si es una rebaja de verdad.
             </p>
             <p>
               <Link href="/mejor-escritorio-elevable" className="underline" style={{ color: 'var(--verde-estructura)' }}>Los mejores escritorios elevables de {ANIO}</Link> — Incluye modelos premium si decides subir de presupuesto.
             </p>
             <p>
-              <Link href="/flexispot-eg1-opiniones" className="underline" style={{ color: 'var(--verde-estructura)' }}>FLEXISPOT EG1: ficha completa</Link> — Marco con anticolisión, 4 memorias y cinco años de garantía en la estructura.
+              <Link href="/bases-elevables" className="underline" style={{ color: 'var(--verde-estructura)' }}>Bases elevables sin tablero</Link> — Si ya tienes tablero o lo quieres a medida.
+            </p>
+            <p>
+              <Link href="/escritorio-elevable-ikea" className="underline" style={{ color: 'var(--verde-estructura)' }}>Escritorio elevable de IKEA o de Amazon</Link> — Qué te llevas en cada tienda por el mismo dinero.
             </p>
           </div>
         </section>
