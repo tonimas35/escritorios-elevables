@@ -175,8 +175,8 @@ impresiones, con las 29 páginas indexadas; las impresiones diarias bajaron de
 unas 170 a finales de noviembre a 50–107 en diciembre, con los tres últimos
 días subiendo. GA4: 103 sesiones y 48 clics a Amazon (solo cuenta a quien
 acepta cookies desde el 3/12). Google y directo dan casi todos los clics a
-Amazon; los asistentes de IA, 9 de 22 sesiones. **La mitad de las visitas
-pulsa en Amazon: el cuello de botella sigue siendo cuánta gente llega, no la
+Amazon; los asistentes de IA, 9 eventos clave en 22 sesiones. **Casi un clic a
+Amazon por cada dos visitas: el cuello de botella es cuánta gente llega, no la
 web.**
 
 **Hecho**
