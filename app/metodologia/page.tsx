@@ -134,9 +134,10 @@ export default function MetodologiaPage() {
             subir.
           </li>
           <li>
-            <strong style={{ color: "var(--text-primary)" }}>Precios:</strong> una franja
-            amplia comprobada a mano en Amazon, con la fecha de la comprobación. El
-            importe exacto lo ves en Amazon.
+            <strong style={{ color: "var(--text-primary)" }}>Precios:</strong> el de hoy lo da
+            la propia Amazon, con la hora en que lo consultamos. Al lado va la franja
+            en la que suele estar el modelo, según su historial de precios de los
+            últimos meses y con la fecha en que la comprobamos.
           </li>
         </ul>
       </section>
@@ -244,7 +245,8 @@ export default function MetodologiaPage() {
           <li>Especificaciones completas, sacadas de la ficha del fabricante o de Amazon.</li>
           <li>
             En sus reseñas de una y dos estrellas más recientes no se repite ningún
-            fallo de motor, de estabilidad o de piezas rotas.
+            fallo de motor o de estabilidad. Los daños del transporte no excluyen a un modelo, pero
+            lo avisamos en su ficha.
           </li>
           <li>No es un clon de otro modelo del catálogo con las mismas especificaciones.</li>
         </ul>
@@ -297,15 +299,16 @@ export default function MetodologiaPage() {
 
       <section>
         <h2 className="text-xl mb-4" >
-          Por qué no publicamos precios exactos
+          Qué precio publicamos
         </h2>
         <p className="text-sm leading-relaxed" style={{ color: "var(--text-secondary)" }}>
-          Amazon cambia precios a diario. Una cifra escrita hoy está desactualizada
-          en una semana, y mostrar un precio que ya no existe es engañar al lector.
-          Por eso publicamos solo una franja amplia con la
-          fecha en que la comprobamos, que sirve para situar cada modelo, y el
-          importe del día lo ves en Amazon, que es el único sitio donde siempre es
-          correcto. Las franjas se revisan cada mes o mes y medio.
+          Dos cosas. El precio de hoy, que nos da Amazon y va siempre con la hora en
+          que lo consultamos, porque puede cambiar en cualquier momento. Y la franja
+          habitual, que es donde suele moverse ese modelo según su historial de los
+          últimos meses: sirve para saber si hoy está barato, normal o caro. Si
+          Amazon no nos da el precio de hoy, enseñamos solo la franja con su fecha,
+          nunca un precio viejo como si fuera el actual. El que cuenta es el que ves
+          en Amazon al pagar. Las franjas se revisan cada mes o mes y medio.
         </p>
       </section>
 
