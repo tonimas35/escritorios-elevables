@@ -42,6 +42,8 @@ export function Footer() {
                 { label: `Mejores escritorios ${ANIO}`, href: "/mejor-escritorio-elevable" },
                 { label: "Escritorios baratos", href: "/escritorio-elevable-barato" },
                 { label: "Bases elevables", href: "/bases-elevables" },
+                { label: "IKEA o Amazon", href: "/escritorio-elevable-ikea" },
+                { label: "Ofertas y Black Friday", href: "/black-friday-escritorio-elevable" },
                 { label: "Flexispot EG1", href: "/flexispot-eg1-opiniones" },
                 { label: "Flexispot vs Maidesite", href: "/flexispot-vs-maidesite" },
                 { label: "SANODESK vs Flexispot", href: "/sanodesk-vs-flexispot" },
@@ -93,8 +95,13 @@ export function Footer() {
 
         <div className="pt-8">
           <p className="text-xs leading-relaxed" style={{ color: 'rgba(255,255,255,0.4)' }}>
-            Participamos en el Programa de Afiliados de Amazon EU. El detalle
-            completo está en el aviso legal y en la metodología.
+            En calidad de Afiliado de Amazon, obtenemos ingresos por las compras
+            adscritas que cumplen los requisitos aplicables. El detalle completo
+            está en el aviso legal y en la metodología.
+          </p>
+          <p className="text-xs leading-relaxed mt-2" style={{ color: 'rgba(255,255,255,0.4)' }}>
+            Otra web nuestra:{" "}
+            <a href="https://respirable.es" className="underline">purificadores de aire en respirable.es</a>.
           </p>
         </div>
       </div>
