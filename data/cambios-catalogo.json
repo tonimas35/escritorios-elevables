@@ -547,5 +547,11 @@
     "tipo": "correccion",
     "slug": "flexispot-eg1",
     "motivo": "Revisión de precios del 9/12 con el historial de 180 días: todas las variantes del EG1 han subido y su franja de 100–140 € ya no se corresponde con el precio real. Nueva franja 150–210 €; sigue en marcos hasta 250 €, pero vuelve a gama media y su nota baja de 9,1 a 8,2. Ya no es el marco más asequible de los que declaran anticolisión: se corrige esa frase donde aparecía."
+  },
+  {
+    "fecha": "2026-12-23",
+    "tipo": "correccion",
+    "slug": "ergear-160",
+    "motivo": "Auditoría del 23/12, cuatro frases que ya no eran ciertas. ErGear 160: no es el de más valoraciones del catálogo (lo es el SONGMICS 160). SANODESK 140: es el más caro de los completos de motor simple, no de todos (los marcos EG1 y T1 lo superan). FLEXISPOT 140x70: pasó a la gama alta con la franja del 9/12 y seguía diciendo «gama media». FLEXISPOT E1 Pro: sus 5 años de garantía en la estructura, que ya estaban en la ficha, pasan también al dato. Ninguna nota cambia."
   }
 ]
