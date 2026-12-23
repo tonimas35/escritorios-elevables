@@ -114,7 +114,7 @@ export default function BlackFridayPage() {
     },
     {
       q: "¿Cómo sé si una oferta de escritorio elevable es buena?",
-      a: "Compara el precio de hoy con la franja en la que suele estar el modelo: los dos aparecen en esta página. Por debajo de la franja, es una rebaja de verdad. Dentro, es su precio de siempre.",
+      a: "Compara el precio de hoy con la franja en la que suele estar el modelo, que aparece en esta página. Por debajo de la franja, es una rebaja de verdad. Dentro, es su precio de siempre.",
     },
     {
       q: "¿Merece la pena esperar a las rebajas o al Black Friday para comprar un escritorio elevable?",
@@ -229,7 +229,7 @@ export default function BlackFridayPage() {
         <div className="bs-filete-seccion" style={{ paddingTop: 28 }}>
           <p className="bs-kicker">Nº 02 · Precios de referencia</p>
           <h2 className="bs-h2" style={{ marginTop: 12 }}>
-            El precio de hoy y el habitual, modelo a modelo
+            El precio de cada modelo, frente al habitual
           </h2>
           <p className="bs-cuerpo" style={{ marginTop: 12, maxWidth: "62ch", color: "var(--bs-neutro-800)" }}>
             Ordenados por franja y, dentro de cada una, por nota. El precio
