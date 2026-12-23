@@ -310,7 +310,7 @@ export function dudas(catalogo: [string, Product][]): Duda[] {
     {
       pregunta: "¿Marco solo o con tablero?",
       parrafos: [
-        `${conTablero.length} de los ${ps.length} modelos vienen con tablero. Los ${marcos.length} que no —${nombresMarcos}—${marcosArriba ? " son también los más capaces en carga y recorrido:" : ":"} pagas estructura y eliges tú medidas, grosor y acabado.`,
+        `${conTablero.length} de los ${ps.length} modelos vienen con tablero. Con los ${marcos.length} que no (${nombresMarcos}) pagas solo la estructura y eliges tú las medidas, el grosor y el acabado del tablero.${marcosArriba ? " Son también los más capaces en carga y recorrido." : ""}`,
         "El tablero aparte es un coste que no publicamos porque no lo controlamos: depende del tablero que elijas. Súmalo antes de comparar un marco con una mesa completa, o la comparación no es honesta.",
       ],
       enlace: {
