@@ -90,3 +90,28 @@ export function leerItem(item: Item, consultado: string): DatoAmazon {
   };
 }
 
+
+/**
+ * Repite una petición que Amazon rechaza por ir demasiado seguida (429) o por
+ * un fallo suyo (5xx). La API admite más o menos una por segundo, y al
+ * publicar la web se generan casi 40 páginas a la vez: sin esto, alguna se
+ * quedaba sin precio durante una hora. Los demás errores (sin acceso,
+ * credenciales) no se repiten: los decide quien llama.
+ */
+export async function conReintentos(
+  pedir: () => Promise<Response>,
+  esperas = [1200, 2500, 5000],
+): Promise<Response> {
+  for (let i = 0; ; i++) {
+    const r = await pedir();
+    if (r.status !== 429 && r.status < 500) return r;
+    if (i === esperas.length) throw new Error(`Amazon: HTTP ${r.status} tras ${i + 1} intentos`);
+    // Un poco al azar, para que varios procesos no vuelvan a chocar.
+    await new Promise((ok) => setTimeout(ok, esperas[i] * (1 + Math.random() * 0.5)));
+  }
+}
+
+/** Amazon no deja enseñar datos de su API con más de 24 horas. */
+export function vigentes(datos: Record<string, DatoAmazon>, ahora = Date.now()): Record<string, DatoAmazon> {
+  return Object.fromEntries(Object.entries(datos).filter(([, d]) => ahora - Date.parse(d.consultado) < 24 * 3600_000));
+}

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { leerItem, sinOferta, sinStock } from "./amazon-datos.ts";
+import { conReintentos, leerItem, sinOferta, sinStock, vigentes } from "./amazon-datos.ts";
 
 // Forma real de la respuesta de la Creators API (3/12/2026), con importes de ejemplo.
 const item = {
@@ -58,4 +58,24 @@ test("un modelo que Amazon no devuelve, o agotado, cuenta como sin stock; con pr
   assert.equal(sinStock(leerItem(item, "t")), false);
   // Se envía más tarde, pero se puede comprar.
   assert.equal(sinStock({ ...leerItem(item, "t"), stock: "AVAILABLE_DATE" }), false);
+});
+
+test("repite un 429 o un 5xx, pero no una negativa de acceso", async () => {
+  const guion = (codigos: number[]) => {
+    let n = 0;
+    return { pedir: async () => new Response(null, { status: codigos[n++] }), veces: () => n };
+  };
+  const a = guion([429, 503, 200]);
+  assert.equal((await conReintentos(a.pedir, [1, 1, 1])).status, 200);
+  assert.equal(a.veces(), 3);
+  const b = guion([403, 200]);
+  assert.equal((await conReintentos(b.pedir, [1])).status, 403);
+  assert.equal(b.veces(), 1);
+  await assert.rejects(conReintentos(guion([429, 429]).pedir, [1]));
+});
+
+test("un dato de más de 24 horas no se enseña", () => {
+  const ahora = Date.parse("2026-12-23T20:00:00Z");
+  const d = { a: sinOferta("2026-12-23T01:00:00Z"), b: sinOferta("2026-12-22T19:00:00Z") };
+  assert.deepEqual(Object.keys(vigentes(d, ahora)), ["a"]);
 });
