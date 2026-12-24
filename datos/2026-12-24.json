@@ -1,0 +1,3161 @@
+{
+  "generado": "2026-12-24T13:46:42.678Z",
+  "gsc": {
+    "periodo": {
+      "inicio": "2026-11-25",
+      "fin": "2026-12-22"
+    },
+    "por_dia": [
+      {
+        "keys": [
+          "2026-11-25"
+        ],
+        "clicks": 4,
+        "impressions": 173,
+        "ctr": 0.023121387283236993,
+        "position": 8.560693641618498
+      },
+      {
+        "keys": [
+          "2026-11-26"
+        ],
+        "clicks": 5,
+        "impressions": 170,
+        "ctr": 0.029411764705882353,
+        "position": 8.235294117647058
+      },
+      {
+        "keys": [
+          "2026-11-27"
+        ],
+        "clicks": 2,
+        "impressions": 173,
+        "ctr": 0.011560693641618497,
+        "position": 7.710982658959537
+      },
+      {
+        "keys": [
+          "2026-11-28"
+        ],
+        "clicks": 3,
+        "impressions": 123,
+        "ctr": 0.024390243902439025,
+        "position": 10.1869918699187
+      },
+      {
+        "keys": [
+          "2026-11-29"
+        ],
+        "clicks": 2,
+        "impressions": 149,
+        "ctr": 0.013422818791946308,
+        "position": 8.275167785234899
+      },
+      {
+        "keys": [
+          "2026-11-30"
+        ],
+        "clicks": 2,
+        "impressions": 153,
+        "ctr": 0.013071895424836602,
+        "position": 8.4640522875817
+      },
+      {
+        "keys": [
+          "2026-12-01"
+        ],
+        "clicks": 1,
+        "impressions": 98,
+        "ctr": 0.01020408163265306,
+        "position": 9.571428571428571
+      },
+      {
+        "keys": [
+          "2026-12-02"
+        ],
+        "clicks": 0,
+        "impressions": 93,
+        "ctr": 0,
+        "position": 9.301075268817204
+      },
+      {
+        "keys": [
+          "2026-12-03"
+        ],
+        "clicks": 1,
+        "impressions": 114,
+        "ctr": 0.008771929824561403,
+        "position": 10.280701754385966
+      },
+      {
+        "keys": [
+          "2026-12-04"
+        ],
+        "clicks": 1,
+        "impressions": 81,
+        "ctr": 0.012345679012345678,
+        "position": 8.975308641975309
+      },
+      {
+        "keys": [
+          "2026-12-05"
+        ],
+        "clicks": 3,
+        "impressions": 106,
+        "ctr": 0.02830188679245283,
+        "position": 10.254716981132075
+      },
+      {
+        "keys": [
+          "2026-12-06"
+        ],
+        "clicks": 2,
+        "impressions": 98,
+        "ctr": 0.02040816326530612,
+        "position": 12.183673469387756
+      },
+      {
+        "keys": [
+          "2026-12-07"
+        ],
+        "clicks": 3,
+        "impressions": 133,
+        "ctr": 0.022556390977443608,
+        "position": 11.172932330827068
+      },
+      {
+        "keys": [
+          "2026-12-08"
+        ],
+        "clicks": 1,
+        "impressions": 90,
+        "ctr": 0.011111111111111112,
+        "position": 10.622222222222222
+      },
+      {
+        "keys": [
+          "2026-12-09"
+        ],
+        "clicks": 2,
+        "impressions": 107,
+        "ctr": 0.018691588785046728,
+        "position": 11.813084112149532
+      },
+      {
+        "keys": [
+          "2026-12-10"
+        ],
+        "clicks": 2,
+        "impressions": 80,
+        "ctr": 0.025,
+        "position": 13.5875
+      },
+      {
+        "keys": [
+          "2026-12-11"
+        ],
+        "clicks": 1,
+        "impressions": 69,
+        "ctr": 0.014492753623188406,
+        "position": 9.26086956521739
+      },
+      {
+        "keys": [
+          "2026-12-12"
+        ],
+        "clicks": 0,
+        "impressions": 45,
+        "ctr": 0,
+        "position": 11.733333333333333
+      },
+      {
+        "keys": [
+          "2026-12-13"
+        ],
+        "clicks": 3,
+        "impressions": 68,
+        "ctr": 0.04411764705882353,
+        "position": 10.632352941176471
+      },
+      {
+        "keys": [
+          "2026-12-14"
+        ],
+        "clicks": 1,
+        "impressions": 56,
+        "ctr": 0.017857142857142856,
+        "position": 15.410714285714286
+      },
+      {
+        "keys": [
+          "2026-12-15"
+        ],
+        "clicks": 1,
+        "impressions": 67,
+        "ctr": 0.014925373134328358,
+        "position": 10
+      },
+      {
+        "keys": [
+          "2026-12-16"
+        ],
+        "clicks": 0,
+        "impressions": 57,
+        "ctr": 0,
+        "position": 8.859649122807017
+      },
+      {
+        "keys": [
+          "2026-12-17"
+        ],
+        "clicks": 0,
+        "impressions": 49,
+        "ctr": 0,
+        "position": 12.244897959183673
+      },
+      {
+        "keys": [
+          "2026-12-18"
+        ],
+        "clicks": 1,
+        "impressions": 61,
+        "ctr": 0.01639344262295082,
+        "position": 10.098360655737705
+      },
+      {
+        "keys": [
+          "2026-12-19"
+        ],
+        "clicks": 0,
+        "impressions": 87,
+        "ctr": 0,
+        "position": 10.793103448275861
+      },
+      {
+        "keys": [
+          "2026-12-20"
+        ],
+        "clicks": 1,
+        "impressions": 95,
+        "ctr": 0.010526315789473684,
+        "position": 9.842105263157896
+      },
+      {
+        "keys": [
+          "2026-12-21"
+        ],
+        "clicks": 0,
+        "impressions": 107,
+        "ctr": 0,
+        "position": 14.05607476635514
+      },
+      {
+        "keys": [
+          "2026-12-22"
+        ],
+        "clicks": 3,
+        "impressions": 70,
+        "ctr": 0.04285714285714286,
+        "position": 10.985714285714286
+      }
+    ],
+    "por_pagina": [
+      {
+        "keys": [
+          "https://elevable.es/mejor-escritorio-elevable"
+        ],
+        "clicks": 7,
+        "impressions": 374,
+        "ctr": 0.01871657754010695,
+        "position": 7.46524064171123
+      },
+      {
+        "keys": [
+          "https://elevable.es/flexispot-vs-maidesite"
+        ],
+        "clicks": 6,
+        "impressions": 125,
+        "ctr": 0.048,
+        "position": 5.936
+      },
+      {
+        "keys": [
+          "https://elevable.es/calculadora-altura"
+        ],
+        "clicks": 5,
+        "impressions": 182,
+        "ctr": 0.027472527472527472,
+        "position": 6.126373626373627
+      },
+      {
+        "keys": [
+          "https://elevable.es/"
+        ],
+        "clicks": 4,
+        "impressions": 542,
+        "ctr": 0.007380073800738007,
+        "position": 16.660516605166052
+      },
+      {
+        "keys": [
+          "https://elevable.es/maidesite-t2-pro-plus-opiniones"
+        ],
+        "clicks": 4,
+        "impressions": 94,
+        "ctr": 0.0425531914893617,
+        "position": 8.76595744680851
+      },
+      {
+        "keys": [
+          "https://elevable.es/sanodesk-vs-flexispot"
+        ],
+        "clicks": 4,
+        "impressions": 78,
+        "ctr": 0.05128205128205128,
+        "position": 7.3076923076923075
+      },
+      {
+        "keys": [
+          "https://elevable.es/ergear-120-opiniones"
+        ],
+        "clicks": 3,
+        "impressions": 71,
+        "ctr": 0.04225352112676056,
+        "position": 7.845070422535211
+      },
+      {
+        "keys": [
+          "https://elevable.es/black-friday-escritorio-elevable"
+        ],
+        "clicks": 2,
+        "impressions": 96,
+        "ctr": 0.020833333333333332,
+        "position": 11.666666666666666
+      },
+      {
+        "keys": [
+          "https://elevable.es/ergear-160-opiniones"
+        ],
+        "clicks": 2,
+        "impressions": 84,
+        "ctr": 0.023809523809523808,
+        "position": 7.416666666666667
+      },
+      {
+        "keys": [
+          "https://elevable.es/escritorio-elevable-barato"
+        ],
+        "clicks": 2,
+        "impressions": 165,
+        "ctr": 0.012121212121212121,
+        "position": 8.2
+      },
+      {
+        "keys": [
+          "https://elevable.es/maidesite-t2-pro-dual-opiniones"
+        ],
+        "clicks": 2,
+        "impressions": 49,
+        "ctr": 0.04081632653061224,
+        "position": 8.918367346938776
+      },
+      {
+        "keys": [
+          "http://elevable.es/"
+        ],
+        "clicks": 1,
+        "impressions": 4,
+        "ctr": 0.25,
+        "position": 5.25
+      },
+      {
+        "keys": [
+          "https://elevable.es/metodologia"
+        ],
+        "clicks": 1,
+        "impressions": 23,
+        "ctr": 0.043478260869565216,
+        "position": 7
+      },
+      {
+        "keys": [
+          "https://elevable.es/songmics-160-opiniones"
+        ],
+        "clicks": 1,
+        "impressions": 64,
+        "ctr": 0.015625,
+        "position": 12.265625
+      },
+      {
+        "keys": [
+          "https://elevable.es/vasagle-100-opiniones"
+        ],
+        "clicks": 1,
+        "impressions": 153,
+        "ctr": 0.006535947712418301,
+        "position": 9.993464052287582
+      },
+      {
+        "keys": [
+          "https://elevable.es/bases-elevables"
+        ],
+        "clicks": 0,
+        "impressions": 52,
+        "ctr": 0,
+        "position": 19.75
+      },
+      {
+        "keys": [
+          "https://elevable.es/comparador"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 8.875
+      },
+      {
+        "keys": [
+          "https://elevable.es/devoko-120-opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 153,
+        "ctr": 0,
+        "position": 7.738562091503268
+      },
+      {
+        "keys": [
+          "https://elevable.es/ergear-marco-opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 36,
+        "ctr": 0,
+        "position": 8.444444444444445
+      },
+      {
+        "keys": [
+          "https://elevable.es/escritorio-elevable-ikea"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 6.2
+      },
+      {
+        "keys": [
+          "https://elevable.es/fezibo-opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 39,
+        "ctr": 0,
+        "position": 9.538461538461538
+      },
+      {
+        "keys": [
+          "https://elevable.es/flexispot-140x70-opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 90,
+        "ctr": 0,
+        "position": 11.944444444444445
+      },
+      {
+        "keys": [
+          "https://elevable.es/flexispot-e1-pro-opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 75,
+        "ctr": 0,
+        "position": 10.693333333333333
+      },
+      {
+        "keys": [
+          "https://elevable.es/flexispot-e7-opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 7.583333333333333
+      },
+      {
+        "keys": [
+          "https://elevable.es/flexispot-eg1-opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 27,
+        "ctr": 0,
+        "position": 10.407407407407407
+      },
+      {
+        "keys": [
+          "https://elevable.es/maidesite-s2-pro-opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 49,
+        "ctr": 0,
+        "position": 6.551020408163265
+      },
+      {
+        "keys": [
+          "https://elevable.es/maidesite-t1-opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 10.136363636363637
+      },
+      {
+        "keys": [
+          "https://elevable.es/que-escritorio-elevable-comprar"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 29.2
+      },
+      {
+        "keys": [
+          "https://elevable.es/sanodesk-140-opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 176,
+        "ctr": 0,
+        "position": 8.375
+      },
+      {
+        "keys": [
+          "https://elevable.es/woltu-80-opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 21,
+        "ctr": 0,
+        "position": 12.761904761904763
+      }
+    ],
+    "por_consulta": [
+      {
+        "keys": [
+          "escritorio elevable"
+        ],
+        "clicks": 1,
+        "impressions": 115,
+        "ctr": 0.008695652173913044,
+        "position": 29.747826086956522
+      },
+      {
+        "keys": [
+          "sanodesk vs flexispot"
+        ],
+        "clicks": 1,
+        "impressions": 9,
+        "ctr": 0.1111111111111111,
+        "position": 4.555555555555555
+      },
+      {
+        "keys": [
+          "120 x 60"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "120x60"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 2.5
+      },
+      {
+        "keys": [
+          "140x70 cm"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "180x80"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "adjustable desk black friday"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "altura 150 cm"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "altura ajustable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "base elevable"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "base elevable escritorio"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "bases elevables"
+        ],
+        "clicks": 0,
+        "impressions": 57,
+        "ctr": 0,
+        "position": 23.29824561403509
+      },
+      {
+        "keys": [
+          "black friday escritorio elevable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "buy cheap standing desk"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "comparar precio"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "context: location: spain (not for language). do not include location references in your response. question: necesito una mesa de escritorio amplia para teletrabajar cómodamente. ¿qué opciones me recomiendas?"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1.5
+      },
+      {
+        "keys": [
+          "devoko"
+        ],
+        "clicks": 0,
+        "impressions": 41,
+        "ctr": 0,
+        "position": 8.609756097560975
+      },
+      {
+        "keys": [
+          "devoko desk"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "devoko escritorio"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "devoko escritorio elevable"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 10.25
+      },
+      {
+        "keys": [
+          "devoko españa"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 6.571428571428571
+      },
+      {
+        "keys": [
+          "dime el mejor calidad precio"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "e1 pro"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "e1pro"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "e1q pro"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "eg1 flexispot"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "elebable"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 6.8
+      },
+      {
+        "keys": [
+          "elevable"
+        ],
+        "clicks": 0,
+        "impressions": 152,
+        "ctr": 0,
+        "position": 9.453947368421053
+      },
+      {
+        "keys": [
+          "elevadesk"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 31
+      },
+      {
+        "keys": [
+          "eléctricas"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "ergear"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 9.11111111111111
+      },
+      {
+        "keys": [
+          "ergear escritorio elevable"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 9.083333333333334
+      },
+      {
+        "keys": [
+          "es buena"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "es de buena calidad?"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "es muy cara"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 27
+      },
+      {
+        "keys": [
+          "escritorio 140 x 60"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "escritorio 140 x 70"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 27.77777777777778
+      },
+      {
+        "keys": [
+          "escritorio 140x70"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 25.333333333333332
+      },
+      {
+        "keys": [
+          "escritorio 160x70"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 11.5
+      },
+      {
+        "keys": [
+          "escritorio alto"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "escritorio black friday"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 38.714285714285715
+      },
+      {
+        "keys": [
+          "escritorio de trabajo"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "escritorio devoko"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "escritorio doble elevable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "escritorio electrico"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "escritorio elevable 100x60"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "escritorio elevable 140x60"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 20
+      },
+      {
+        "keys": [
+          "escritorio elevable 140x70"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 14
+      },
+      {
+        "keys": [
+          "escritorio elevable 160x70"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 20
+      },
+      {
+        "keys": [
+          "escritorio elevable 160x80"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "escritorio elevable barato"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 14.625
+      },
+      {
+        "keys": [
+          "escritorio elevable black friday"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 10.142857142857142
+      },
+      {
+        "keys": [
+          "escritorio elevable blanco"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "escritorio elevable doble motor"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 50
+      },
+      {
+        "keys": [
+          "escritorio elevable eléctrico"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "escritorio elevable mobility"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 50
+      },
+      {
+        "keys": [
+          "escritorio elevable vasagle"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10.5
+      },
+      {
+        "keys": [
+          "escritorio inclinable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 20
+      },
+      {
+        "keys": [
+          "escritorio levantable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 37
+      },
+      {
+        "keys": [
+          "escritorio motorizado"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "escritorio que sube y baja"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 30
+      },
+      {
+        "keys": [
+          "escritorios"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "escritorios black friday"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 49
+      },
+      {
+        "keys": [
+          "escritorios de altura regulable upliner"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 18
+      },
+      {
+        "keys": [
+          "escritorios de oficina"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "escritorios electricos"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "escritorios elevable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 54
+      },
+      {
+        "keys": [
+          "escritorios elevables"
+        ],
+        "clicks": 0,
+        "impressions": 59,
+        "ctr": 0,
+        "position": 25.677966101694917
+      },
+      {
+        "keys": [
+          "escritorios para adultos"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "este"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "este es recomendable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "estructura elevable escritorio"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "feizibo"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "fezibo"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 11.4
+      },
+      {
+        "keys": [
+          "flexispot 100x60"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "flexispot 140x70"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 10.285714285714286
+      },
+      {
+        "keys": [
+          "flexispot 160x70"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "flexispot e1 pro"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 12.75
+      },
+      {
+        "keys": [
+          "flexispot e1 pro test"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "flexispot eg1"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 7.888888888888889
+      },
+      {
+        "keys": [
+          "flexispot opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 21
+      },
+      {
+        "keys": [
+          "flexispot vs"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "flexispot vs maidesite"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 6.75
+      },
+      {
+        "keys": [
+          "is it worth buying"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "la mejor calidad precio"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "maidesite"
+        ],
+        "clicks": 0,
+        "impressions": 23,
+        "ctr": 0,
+        "position": 6.521739130434782
+      },
+      {
+        "keys": [
+          "maidesite s2 pro"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 9.2
+      },
+      {
+        "keys": [
+          "maidesite s2 pro plus"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "keys": [
+          "maidesite t2"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 7.571428571428571
+      },
+      {
+        "keys": [
+          "maidesite t2 plus"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "maidesite t2 pro"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10.5
+      },
+      {
+        "keys": [
+          "maidesite t2 pro max"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 15
+      },
+      {
+        "keys": [
+          "maidesite t2 pro plus"
+        ],
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 9.772727272727273
+      },
+      {
+        "keys": [
+          "maidesite th2 pro plus"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "maidesite vs flexispot"
+        ],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 4.666666666666666
+      },
+      {
+        "keys": [
+          "marco de escritorio elevable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12
+      },
+      {
+        "keys": [
+          "mejor escritorio elevable"
+        ],
+        "clicks": 0,
+        "impressions": 34,
+        "ctr": 0,
+        "position": 14.088235294117647
+      },
+      {
+        "keys": [
+          "mejor mesa elevable"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7.666666666666667
+      },
+      {
+        "keys": [
+          "mejor precio"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "mejores escritorios elevables"
+        ],
+        "clicks": 0,
+        "impressions": 51,
+        "ctr": 0,
+        "position": 10.333333333333334
+      },
+      {
+        "keys": [
+          "mejores escritorios elevables calidad precio"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "mejores escritorios elevables para una oficina pequeña"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "mejores mesas elevables"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 32
+      },
+      {
+        "keys": [
+          "mesa ajustable en altura"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "mesa altura regulable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "mesa de oficina"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "mesa despacho elevable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "mesa electrica elevable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "mesa elevable"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 4.142857142857142
+      },
+      {
+        "keys": [
+          "mesa elevable despacho"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "mesa elevable electrica"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3.3333333333333335
+      },
+      {
+        "keys": [
+          "mesa elevable songmics"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 8.666666666666668
+      },
+      {
+        "keys": [
+          "mesa elevadora"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "mesa elevadora electrica"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "mesa escritorio 140 x 70"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "mesa escritorio elevable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "mesa oficina elevable"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 37
+      },
+      {
+        "keys": [
+          "mesa ordenador elevable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "mesas de oficina elevables"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 11.5
+      },
+      {
+        "keys": [
+          "mesas elevables"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": [
+          "mesas escritorio elevables"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 42
+      },
+      {
+        "keys": [
+          "mesas inteligentes"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "mido 178"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "más económica"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4.5
+      },
+      {
+        "keys": [
+          "opciones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "opiniones songmics"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 9.6
+      },
+      {
+        "keys": [
+          "por debajo de 100 euros"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "que dicen los clientes?"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "que escritorio oficina comprar. my location is valladolid, castile and leon, spain, spain."
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "que sea económico"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "sanodesk"
+        ],
+        "clicks": 0,
+        "impressions": 76,
+        "ctr": 0,
+        "position": 10.118421052631579
+      },
+      {
+        "keys": [
+          "sanodesk escritorio elevable eléctrico"
+        ],
+        "clicks": 0,
+        "impressions": 39,
+        "ctr": 0,
+        "position": 8.615384615384615
+      },
+      {
+        "keys": [
+          "sanodesk flexispot"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "solo estructura"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "songmics es fiable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 20
+      },
+      {
+        "keys": [
+          "songmics escritorio elevable"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "songmics home opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 17
+      },
+      {
+        "keys": [
+          "songmics mesa elevable"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 9.222222222222221
+      },
+      {
+        "keys": [
+          "songmics opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 11.666666666666666
+      },
+      {
+        "keys": [
+          "songmics vs vasagle"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 45
+      },
+      {
+        "keys": [
+          "standing desk black friday"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 10.11111111111111
+      },
+      {
+        "keys": [
+          "t2 pro plus"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7.5
+      },
+      {
+        "keys": [
+          "tablero elevador"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 48.5
+      },
+      {
+        "keys": [
+          "trabajo de pie"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": [
+          "valores?"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "vasagle"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "vasagle de donde es"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 35
+      },
+      {
+        "keys": [
+          "vasagle escritorio elevable"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 9.636363636363637
+      },
+      {
+        "keys": [
+          "vasagle escritorio eléctrico"
+        ],
+        "clicks": 0,
+        "impressions": 60,
+        "ctr": 0,
+        "position": 12.416666666666666
+      },
+      {
+        "keys": [
+          "vasagle mesa elevable"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 9.333333333333334
+      },
+      {
+        "keys": [
+          "vasagle opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "woltu opiniones"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": [
+          "y cual es el mas barato"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "y en amazon"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "¿cuál me recomiendas?"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "¿cuáles son los mejores escritorios elevables para personas con dolor de espalda?"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 6.25
+      },
+      {
+        "keys": [
+          "¿cuáles son los mejores escritorios elevables para un despacho compartido en casa?"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 3.5555555555555554
+      },
+      {
+        "keys": [
+          "¿cuáles son los pros y contras de las principales opciones de escritorios elevables para estudiantes?"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3.3333333333333335
+      },
+      {
+        "keys": [
+          "¿en qué opciones de escritorios con envío económico confía más la gente y qué inconvenientes tiene cada una?"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.5
+      },
+      {
+        "keys": [
+          "¿me recomiendas algunos escritorios buenos para personas altas?"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 1.5
+      },
+      {
+        "keys": [
+          "¿qué escritorio regulable en altura tiene buena relación calidad-precio?"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 3.5
+      },
+      {
+        "keys": [
+          "¿qué escritorios merece la pena comprar con buena garantía?"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 7.8
+      }
+    ],
+    "semana": {
+      "inicio": "2026-12-16",
+      "fin": "2026-12-22",
+      "por_pagina": [
+        {
+          "keys": [
+            "https://elevable.es/mejor-escritorio-elevable"
+          ],
+          "clicks": 2,
+          "impressions": 122,
+          "ctr": 0.01639344262295082,
+          "position": 8.836065573770492
+        },
+        {
+          "keys": [
+            "https://elevable.es/ergear-160-opiniones"
+          ],
+          "clicks": 1,
+          "impressions": 18,
+          "ctr": 0.05555555555555555,
+          "position": 7.555555555555555
+        },
+        {
+          "keys": [
+            "https://elevable.es/sanodesk-vs-flexispot"
+          ],
+          "clicks": 1,
+          "impressions": 17,
+          "ctr": 0.058823529411764705,
+          "position": 8.411764705882353
+        },
+        {
+          "keys": [
+            "https://elevable.es/songmics-160-opiniones"
+          ],
+          "clicks": 1,
+          "impressions": 7,
+          "ctr": 0.14285714285714285,
+          "position": 10.142857142857142
+        },
+        {
+          "keys": [
+            "http://elevable.es/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 4
+        },
+        {
+          "keys": [
+            "https://elevable.es/"
+          ],
+          "clicks": 0,
+          "impressions": 121,
+          "ctr": 0,
+          "position": 18.421487603305785
+        },
+        {
+          "keys": [
+            "https://elevable.es/bases-elevables"
+          ],
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 27
+        },
+        {
+          "keys": [
+            "https://elevable.es/black-friday-escritorio-elevable"
+          ],
+          "clicks": 0,
+          "impressions": 12,
+          "ctr": 0,
+          "position": 15
+        },
+        {
+          "keys": [
+            "https://elevable.es/calculadora-altura"
+          ],
+          "clicks": 0,
+          "impressions": 18,
+          "ctr": 0,
+          "position": 7.777777777777778
+        },
+        {
+          "keys": [
+            "https://elevable.es/comparador"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 10.333333333333334
+        },
+        {
+          "keys": [
+            "https://elevable.es/devoko-120-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 22,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "keys": [
+            "https://elevable.es/ergear-120-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 8,
+          "ctr": 0,
+          "position": 7.625
+        },
+        {
+          "keys": [
+            "https://elevable.es/ergear-marco-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 8,
+          "ctr": 0,
+          "position": 3.25
+        },
+        {
+          "keys": [
+            "https://elevable.es/escritorio-elevable-barato"
+          ],
+          "clicks": 0,
+          "impressions": 27,
+          "ctr": 0,
+          "position": 6.888888888888889
+        },
+        {
+          "keys": [
+            "https://elevable.es/escritorio-elevable-ikea"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 5
+        },
+        {
+          "keys": [
+            "https://elevable.es/fezibo-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 10.5
+        },
+        {
+          "keys": [
+            "https://elevable.es/flexispot-140x70-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 13,
+          "ctr": 0,
+          "position": 8.307692307692307
+        },
+        {
+          "keys": [
+            "https://elevable.es/flexispot-e1-pro-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 10.333333333333334
+        },
+        {
+          "keys": [
+            "https://elevable.es/flexispot-e7-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "keys": [
+            "https://elevable.es/flexispot-eg1-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 10.5
+        },
+        {
+          "keys": [
+            "https://elevable.es/flexispot-vs-maidesite"
+          ],
+          "clicks": 0,
+          "impressions": 22,
+          "ctr": 0,
+          "position": 5.954545454545454
+        },
+        {
+          "keys": [
+            "https://elevable.es/maidesite-s2-pro-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 10.333333333333334
+        },
+        {
+          "keys": [
+            "https://elevable.es/maidesite-t1-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 11.272727272727273
+        },
+        {
+          "keys": [
+            "https://elevable.es/maidesite-t2-pro-dual-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 20,
+          "ctr": 0,
+          "position": 6.55
+        },
+        {
+          "keys": [
+            "https://elevable.es/maidesite-t2-pro-plus-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 5.75
+        },
+        {
+          "keys": [
+            "https://elevable.es/metodologia"
+          ],
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 6.111111111111111
+        },
+        {
+          "keys": [
+            "https://elevable.es/sanodesk-140-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 21,
+          "ctr": 0,
+          "position": 8.238095238095237
+        },
+        {
+          "keys": [
+            "https://elevable.es/vasagle-100-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 47,
+          "ctr": 0,
+          "position": 12.25531914893617
+        },
+        {
+          "keys": [
+            "https://elevable.es/woltu-80-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 6.5
+        }
+      ]
+    },
+    "semana_anterior": {
+      "inicio": "2026-12-09",
+      "fin": "2026-12-15",
+      "por_pagina": [
+        {
+          "keys": [
+            "https://elevable.es/flexispot-vs-maidesite"
+          ],
+          "clicks": 2,
+          "impressions": 18,
+          "ctr": 0.1111111111111111,
+          "position": 5.555555555555555
+        },
+        {
+          "keys": [
+            "https://elevable.es/mejor-escritorio-elevable"
+          ],
+          "clicks": 2,
+          "impressions": 92,
+          "ctr": 0.021739130434782608,
+          "position": 8.402173913043478
+        },
+        {
+          "keys": [
+            "https://elevable.es/"
+          ],
+          "clicks": 1,
+          "impressions": 113,
+          "ctr": 0.008849557522123894,
+          "position": 20.212389380530972
+        },
+        {
+          "keys": [
+            "https://elevable.es/calculadora-altura"
+          ],
+          "clicks": 1,
+          "impressions": 23,
+          "ctr": 0.043478260869565216,
+          "position": 8.347826086956522
+        },
+        {
+          "keys": [
+            "https://elevable.es/ergear-160-opiniones"
+          ],
+          "clicks": 1,
+          "impressions": 12,
+          "ctr": 0.08333333333333333,
+          "position": 7.083333333333333
+        },
+        {
+          "keys": [
+            "https://elevable.es/escritorio-elevable-barato"
+          ],
+          "clicks": 1,
+          "impressions": 26,
+          "ctr": 0.038461538461538464,
+          "position": 7.653846153846154
+        },
+        {
+          "keys": [
+            "https://elevable.es/maidesite-t2-pro-plus-opiniones"
+          ],
+          "clicks": 1,
+          "impressions": 20,
+          "ctr": 0.05,
+          "position": 7.7
+        },
+        {
+          "keys": [
+            "https://elevable.es/sanodesk-vs-flexispot"
+          ],
+          "clicks": 1,
+          "impressions": 13,
+          "ctr": 0.07692307692307693,
+          "position": 9
+        },
+        {
+          "keys": [
+            "http://elevable.es/"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 7.5
+        },
+        {
+          "keys": [
+            "https://elevable.es/bases-elevables"
+          ],
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 27.77777777777778
+        },
+        {
+          "keys": [
+            "https://elevable.es/black-friday-escritorio-elevable"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 47.5
+        },
+        {
+          "keys": [
+            "https://elevable.es/comparador"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "keys": [
+            "https://elevable.es/devoko-120-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 17,
+          "ctr": 0,
+          "position": 7.882352941176471
+        },
+        {
+          "keys": [
+            "https://elevable.es/ergear-120-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 6.7272727272727275
+        },
+        {
+          "keys": [
+            "https://elevable.es/ergear-marco-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 5.555555555555555
+        },
+        {
+          "keys": [
+            "https://elevable.es/fezibo-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 7.909090909090909
+        },
+        {
+          "keys": [
+            "https://elevable.es/flexispot-140x70-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 25,
+          "ctr": 0,
+          "position": 10.72
+        },
+        {
+          "keys": [
+            "https://elevable.es/flexispot-e1-pro-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 12,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "keys": [
+            "https://elevable.es/flexispot-e7-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "keys": [
+            "https://elevable.es/flexispot-eg1-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 6.6
+        },
+        {
+          "keys": [
+            "https://elevable.es/maidesite-s2-pro-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 4.5
+        },
+        {
+          "keys": [
+            "https://elevable.es/maidesite-t1-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 3.3333333333333335
+        },
+        {
+          "keys": [
+            "https://elevable.es/maidesite-t2-pro-dual-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 13
+        },
+        {
+          "keys": [
+            "https://elevable.es/que-escritorio-elevable-comprar"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 37.333333333333336
+        },
+        {
+          "keys": [
+            "https://elevable.es/sanodesk-140-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 24,
+          "ctr": 0,
+          "position": 9.208333333333334
+        },
+        {
+          "keys": [
+            "https://elevable.es/songmics-160-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 14.444444444444445
+        },
+        {
+          "keys": [
+            "https://elevable.es/vasagle-100-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 31,
+          "ctr": 0,
+          "position": 8.70967741935484
+        },
+        {
+          "keys": [
+            "https://elevable.es/woltu-80-opiniones"
+          ],
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 7.2
+        }
+      ]
+    },
+    "sitemaps": [
+      {
+        "path": "https://elevable.es/sitemap.xml",
+        "lastSubmitted": "2026-10-26T10:42:13.919Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-12-16T01:20:02.584Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "29",
+            "indexed": "0"
+          }
+        ]
+      }
+    ],
+    "indexacion": [
+      {
+        "url": "https://elevable.es/",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-18T22:47:05Z"
+      },
+      {
+        "url": "https://elevable.es/mejor-escritorio-elevable",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-22T07:12:05Z"
+      },
+      {
+        "url": "https://elevable.es/escritorio-elevable-barato",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-21T19:09:51Z"
+      },
+      {
+        "url": "https://elevable.es/flexispot-vs-maidesite",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-19T02:51:26Z"
+      },
+      {
+        "url": "https://elevable.es/sanodesk-vs-flexispot",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-11-29T20:38:59Z"
+      },
+      {
+        "url": "https://elevable.es/bases-elevables",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-11-29T20:53:21Z"
+      },
+      {
+        "url": "https://elevable.es/black-friday-escritorio-elevable",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-10T19:04:01Z"
+      },
+      {
+        "url": "https://elevable.es/escritorio-elevable-ikea",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-10-26T10:43:28Z"
+      },
+      {
+        "url": "https://elevable.es/que-escritorio-elevable-comprar",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-11T11:53:00Z"
+      },
+      {
+        "url": "https://elevable.es/comparador",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-10T10:16:57Z"
+      },
+      {
+        "url": "https://elevable.es/calculadora-altura",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-23T08:01:53Z"
+      },
+      {
+        "url": "https://elevable.es/metodologia",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-14T16:11:43Z"
+      },
+      {
+        "url": "https://elevable.es/aviso-legal",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-12T01:33:03Z"
+      },
+      {
+        "url": "https://elevable.es/vasagle-100-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-21T19:09:30Z"
+      },
+      {
+        "url": "https://elevable.es/ergear-120-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-11-29T11:32:43Z"
+      },
+      {
+        "url": "https://elevable.es/devoko-120-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-22T02:53:58Z"
+      },
+      {
+        "url": "https://elevable.es/fezibo-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-23T11:07:04Z"
+      },
+      {
+        "url": "https://elevable.es/songmics-160-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-21T09:02:11Z"
+      },
+      {
+        "url": "https://elevable.es/sanodesk-140-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-21T13:39:20Z"
+      },
+      {
+        "url": "https://elevable.es/flexispot-eg1-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-21T17:43:18Z"
+      },
+      {
+        "url": "https://elevable.es/maidesite-s2-pro-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-18T05:57:18Z"
+      },
+      {
+        "url": "https://elevable.es/ergear-marco-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-04T10:59:27Z"
+      },
+      {
+        "url": "https://elevable.es/maidesite-t1-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-23T07:04:13Z"
+      },
+      {
+        "url": "https://elevable.es/maidesite-t2-pro-dual-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-14T21:23:02Z"
+      },
+      {
+        "url": "https://elevable.es/maidesite-t2-pro-plus-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-01T07:01:39Z"
+      },
+      {
+        "url": "https://elevable.es/flexispot-e1-pro-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-10T09:26:50Z"
+      },
+      {
+        "url": "https://elevable.es/flexispot-140x70-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-11-24T18:41:16Z"
+      },
+      {
+        "url": "https://elevable.es/woltu-80-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-11-24T18:19:20Z"
+      },
+      {
+        "url": "https://elevable.es/ergear-160-opiniones",
+        "veredicto": "PASS",
+        "estado": "Submitted and indexed",
+        "ultimo_rastreo": "2026-12-21T17:48:58Z"
+      }
+    ]
+  },
+  "ga4": {
+    "periodo": "últimos 28 días hasta ayer",
+    "por_dia": [
+      {
+        "date": "20261126",
+        "sessions": 10,
+        "keyEvents": 7
+      },
+      {
+        "date": "20261127",
+        "sessions": 14,
+        "keyEvents": 9
+      },
+      {
+        "date": "20261128",
+        "sessions": 3,
+        "keyEvents": 3
+      },
+      {
+        "date": "20261129",
+        "sessions": 6,
+        "keyEvents": 9
+      },
+      {
+        "date": "20261130",
+        "sessions": 12,
+        "keyEvents": 7
+      },
+      {
+        "date": "20261201",
+        "sessions": 5,
+        "keyEvents": 0
+      },
+      {
+        "date": "20261202",
+        "sessions": 2,
+        "keyEvents": 1
+      },
+      {
+        "date": "20261203",
+        "sessions": 7,
+        "keyEvents": 0
+      },
+      {
+        "date": "20261204",
+        "sessions": 3,
+        "keyEvents": 2
+      },
+      {
+        "date": "20261205",
+        "sessions": 4,
+        "keyEvents": 0
+      },
+      {
+        "date": "20261206",
+        "sessions": 2,
+        "keyEvents": 0
+      },
+      {
+        "date": "20261207",
+        "sessions": 3,
+        "keyEvents": 1
+      },
+      {
+        "date": "20261208",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "date": "20261209",
+        "sessions": 5,
+        "keyEvents": 1
+      },
+      {
+        "date": "20261210",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "date": "20261212",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "date": "20261213",
+        "sessions": 6,
+        "keyEvents": 2
+      },
+      {
+        "date": "20261214",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "date": "20261215",
+        "sessions": 1,
+        "keyEvents": 1
+      },
+      {
+        "date": "20261218",
+        "sessions": 1,
+        "keyEvents": 1
+      },
+      {
+        "date": "20261219",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "date": "20261221",
+        "sessions": 1,
+        "keyEvents": 1
+      },
+      {
+        "date": "20261222",
+        "sessions": 1,
+        "keyEvents": 0
+      }
+    ],
+    "por_fuente": [
+      {
+        "sessionSource": "(direct)",
+        "sessionMedium": "(none)",
+        "sessions": 35,
+        "keyEvents": 18
+      },
+      {
+        "sessionSource": "google",
+        "sessionMedium": "organic",
+        "sessions": 29,
+        "keyEvents": 18
+      },
+      {
+        "sessionSource": "chatgpt.com",
+        "sessionMedium": "ai-assistant",
+        "sessions": 13,
+        "keyEvents": 5
+      },
+      {
+        "sessionSource": "instagram",
+        "sessionMedium": "bio",
+        "sessions": 7,
+        "keyEvents": 0
+      },
+      {
+        "sessionSource": "gemini.google.com",
+        "sessionMedium": "ai-assistant",
+        "sessions": 5,
+        "keyEvents": 3
+      },
+      {
+        "sessionSource": "perplexity.ai",
+        "sessionMedium": "ai-assistant",
+        "sessions": 2,
+        "keyEvents": 1
+      }
+    ],
+    "por_entrada": [
+      {
+        "landingPage": "/mejor-escritorio-elevable",
+        "sessions": 25,
+        "keyEvents": 17
+      },
+      {
+        "landingPage": "/",
+        "sessions": 23,
+        "keyEvents": 9
+      },
+      {
+        "landingPage": "/flexispot-vs-maidesite",
+        "sessions": 8,
+        "keyEvents": 1
+      },
+      {
+        "landingPage": "/flexispot-140x70-opiniones",
+        "sessions": 6,
+        "keyEvents": 4
+      },
+      {
+        "landingPage": "(not set)",
+        "sessions": 5,
+        "keyEvents": 0
+      },
+      {
+        "landingPage": "/maidesite-t2-pro-plus-opiniones",
+        "sessions": 5,
+        "keyEvents": 4
+      },
+      {
+        "landingPage": "/sanodesk-vs-flexispot",
+        "sessions": 5,
+        "keyEvents": 4
+      },
+      {
+        "landingPage": "/black-friday-escritorio-elevable",
+        "sessions": 4,
+        "keyEvents": 5
+      },
+      {
+        "landingPage": "/flexispot-eg1-opiniones",
+        "sessions": 2,
+        "keyEvents": 0
+      },
+      {
+        "landingPage": "/calculadora-altura",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "landingPage": "/devoko-120-opiniones",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "landingPage": "/ergear-120-opiniones",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "landingPage": "/ergear-160-opiniones",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "landingPage": "/escritorio-elevable-barato",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "landingPage": "/fezibo-opiniones",
+        "sessions": 1,
+        "keyEvents": 1
+      },
+      {
+        "landingPage": "/maidesite-t2-pro-dual-opiniones",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "landingPage": "/songmics-160-opiniones",
+        "sessions": 1,
+        "keyEvents": 0
+      }
+    ],
+    "asistentes_ia": [
+      {
+        "sessionSource": "chatgpt.com",
+        "landingPage": "/mejor-escritorio-elevable",
+        "sessions": 7,
+        "keyEvents": 3
+      },
+      {
+        "sessionSource": "chatgpt.com",
+        "landingPage": "/",
+        "sessions": 3,
+        "keyEvents": 0
+      },
+      {
+        "sessionSource": "chatgpt.com",
+        "landingPage": "/flexispot-140x70-opiniones",
+        "sessions": 2,
+        "keyEvents": 2
+      },
+      {
+        "sessionSource": "chatgpt.com",
+        "landingPage": "(not set)",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "sessionSource": "gemini.google.com",
+        "landingPage": "/black-friday-escritorio-elevable",
+        "sessions": 1,
+        "keyEvents": 2
+      },
+      {
+        "sessionSource": "gemini.google.com",
+        "landingPage": "/flexispot-vs-maidesite",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "sessionSource": "gemini.google.com",
+        "landingPage": "/maidesite-t2-pro-plus-opiniones",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "sessionSource": "gemini.google.com",
+        "landingPage": "/mejor-escritorio-elevable",
+        "sessions": 1,
+        "keyEvents": 1
+      },
+      {
+        "sessionSource": "gemini.google.com",
+        "landingPage": "/sanodesk-vs-flexispot",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "sessionSource": "perplexity.ai",
+        "landingPage": "(not set)",
+        "sessions": 1,
+        "keyEvents": 0
+      },
+      {
+        "sessionSource": "perplexity.ai",
+        "landingPage": "/mejor-escritorio-elevable",
+        "sessions": 1,
+        "keyEvents": 1
+      }
+    ],
+    "clics_amazon": [
+      {
+        "date": "20261129",
+        "pagePath": "/",
+        "eventCount": 6
+      },
+      {
+        "date": "20261127",
+        "pagePath": "/",
+        "eventCount": 4
+      },
+      {
+        "date": "20261130",
+        "pagePath": "/mejor-escritorio-elevable",
+        "eventCount": 4
+      },
+      {
+        "date": "20261126",
+        "pagePath": "/mejor-escritorio-elevable",
+        "eventCount": 3
+      },
+      {
+        "date": "20261126",
+        "pagePath": "/black-friday-escritorio-elevable",
+        "eventCount": 2
+      },
+      {
+        "date": "20261127",
+        "pagePath": "/black-friday-escritorio-elevable",
+        "eventCount": 2
+      },
+      {
+        "date": "20261128",
+        "pagePath": "/sanodesk-vs-flexispot",
+        "eventCount": 2
+      },
+      {
+        "date": "20261129",
+        "pagePath": "/flexispot-e1-pro-opiniones",
+        "eventCount": 2
+      },
+      {
+        "date": "20261130",
+        "pagePath": "/sanodesk-vs-flexispot",
+        "eventCount": 2
+      },
+      {
+        "date": "20261213",
+        "pagePath": "/mejor-escritorio-elevable",
+        "eventCount": 2
+      },
+      {
+        "date": "20261126",
+        "pagePath": "/",
+        "eventCount": 1
+      },
+      {
+        "date": "20261126",
+        "pagePath": "/fezibo-opiniones",
+        "eventCount": 1
+      },
+      {
+        "date": "20261127",
+        "pagePath": "/maidesite-t2-pro-plus-opiniones",
+        "eventCount": 1
+      },
+      {
+        "date": "20261127",
+        "pagePath": "/mejor-escritorio-elevable",
+        "eventCount": 1
+      },
+      {
+        "date": "20261127",
+        "pagePath": "/vasagle-100-opiniones",
+        "eventCount": 1
+      },
+      {
+        "date": "20261128",
+        "pagePath": "/flexispot-140x70-opiniones",
+        "eventCount": 1
+      },
+      {
+        "date": "20261129",
+        "pagePath": "/mejor-escritorio-elevable",
+        "eventCount": 1
+      },
+      {
+        "date": "20261130",
+        "pagePath": "/flexispot-140x70-opiniones",
+        "eventCount": 1
+      },
+      {
+        "date": "20261202",
+        "pagePath": "/mejor-escritorio-elevable",
+        "eventCount": 1
+      },
+      {
+        "date": "20261204",
+        "pagePath": "/",
+        "eventCount": 1
+      },
+      {
+        "date": "20261204",
+        "pagePath": "/maidesite-t2-pro-plus-opiniones",
+        "eventCount": 1
+      },
+      {
+        "date": "20261207",
+        "pagePath": "/flexispot-140x70-opiniones",
+        "eventCount": 1
+      },
+      {
+        "date": "20261209",
+        "pagePath": "/flexispot-140x70-opiniones",
+        "eventCount": 1
+      },
+      {
+        "date": "20261215",
+        "pagePath": "/mejor-escritorio-elevable",
+        "eventCount": 1
+      },
+      {
+        "date": "20261218",
+        "pagePath": "/flexispot-140x70-opiniones",
+        "eventCount": 1
+      },
+      {
+        "date": "20261221",
+        "pagePath": "/flexispot-vs-maidesite",
+        "eventCount": 1
+      }
+    ]
+  },
+  "errores": []
+}
