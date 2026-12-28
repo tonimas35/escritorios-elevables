@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-27",
+  "fecha": "2026-12-28",
   "acceso": true,
   "modelos": [
     {
@@ -61,7 +61,7 @@
       "nombre": "FLEXISPOT EG1 Marco de Escritorio Elevable Eléctrico",
       "franja": "150-210",
       "franja_verificada": "2026-12-09",
-      "estado": "dentro",
+      "estado": "debajo",
       "stock": "IN_STOCK",
       "vendedor": "FLEXISPOT GmbH"
     },
