@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
   "acceso": true,
   "modelos": [
     {
@@ -7,7 +7,7 @@
       "nombre": "VASAGLE Escritorio Elevable Eléctrico 100x60cm",
       "franja": "70-90",
       "franja_verificada": "2026-12-09",
-      "estado": "dentro",
+      "estado": "encima",
       "stock": "IN_STOCK",
       "vendedor": "Amazon"
     },
@@ -89,7 +89,7 @@
       "franja": "150-200",
       "franja_verificada": "2026-12-09",
       "estado": "dentro",
-      "stock": "LEADTIME",
+      "stock": "AVAILABLE_DATE",
       "vendedor": "Maidesite Office"
     },
     {
